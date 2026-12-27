@@ -1,0 +1,2880 @@
+UTC 2026-12-27T04:41:17.671541+00:00
+Isolated empty temporary build. LF-normalized SHA-256. Lean threads 1.
+ec43eac65ea7add9b3f988ee6390eb6bf259e73f82920ce33cc0a05b5f47e673  Assembly.lean
+4ea89ab55d1370673d1820f91af02b3f1054a62f01b2d7db8f7c427c0e85e746  Capacity.lean
+8458c2a32e3d5fc57eca6aa69c82eb2410fd6ccd5b43835ef7603b149012b109  CapacityCount.lean
+ff1a18026a37f9fb9830a4b9e5f65e85f45919542a842ba6011009f81494b92a  Classification.lean
+963283a8ac70244ab95f630f43e2ec0689146ddd18fa8f8e6ca4fb2a9f47f70e  Common.lean
+594e103748e4ebf0b3b226886f5e001800a0007427547604e7955609ad62276e  Coordinates.lean
+a5b20af8a642607544cd270f1590c17c7049021ba95023f0d53e7c562585cf8a  FiniteCase.lean
+08a262d7f492b0476e12e9cc97942c12c822c61467f8c46b489c7b5afdd69dfa  FiniteIff.lean
+df802944fe63516c483bc31cf00564bfcee82fa8d47d88de26070f0bc42830c7  Green.lean
+0926103918dc5cc5093339474e36ef694ab60672643ff5b2c3983ed853a7cfe0  Grid.lean
+815bbc3a651fdf4ef0c21f6ac242bfaea47dbf13fbb145731a60f33a8ae67cb4  Main.lean
+67448fd9e3aec74fa05ac56abe2e461746931182665a36852c73c9c48ae71ced  Rect.lean
+485228e8290009f56cc89a22c4738886c4d5cc92fd3e6fbc9e5c337226d151c6  RightFill.lean
+cc8046b441a4c79a73b3c96c6e1ff037ec1e4576f60a6178ccdecbcb477c705f  Routing.lean
+43c97614805bcea5717840894e63063f330e3d2f8aa27d317ffc627227807555  Spread.lean
+937c429a07bc06146fd6675f768999c9c58655485f3b3670e405e0c4bc3b380d  Vertical.lean
+163f3375dd89818a70f7e4cd208e36fe2a11a686db8347a9ce36839437579b65  VerticalBase.lean
+5a2f73a57a33e337691c51c015aea28c2586fc405fc8c9cd86026921c18e2274  VerticalNeed.lean
+488b3f3d0cbe645c4aa739340d3246f0713bd3ea4e1df50d5384221261dffde7  VerticalPairs.lean
+da0af6b068c13db2743b775b7f91b49915abaede7e8f3252e7a7936d8ea631d6  audit/Replay.lean
+582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a  lean-toolchain
+ee072d10b90528622c264483b26f5907d0b5fcd94eb3e01bc593c7f3742f38ef  verify.py
+MODULE ORDER Common Green Grid Capacity CapacityCount Routing VerticalBase Spread Assembly VerticalPairs VerticalNeed Vertical RightFill Classification FiniteCase Coordinates FiniteIff Rect Main
+BINARY PIN 9f479da1ca1612222259abfd8f590a785dbdfb2dc72e29b63b156c773c4302f2
+> lean --version
+min free MiB=14527 peak sampled private MiB=0
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+exit=0 seconds=0.06
+> lean -j1 -M4300 -DwarningAsError=true -o Common.olean Common.lean
+min free MiB=14278 peak sampled private MiB=744
+exit=0 seconds=1.26
+> lean -j1 -M4300 -DwarningAsError=true -o Green.olean Green.lean
+min free MiB=14211 peak sampled private MiB=746
+exit=0 seconds=1.42
+> lean -j1 -M4300 -DwarningAsError=true -o Grid.olean Grid.lean
+min free MiB=14124 peak sampled private MiB=746
+exit=0 seconds=1.92
+> lean -j1 -M4300 -DwarningAsError=true -o Capacity.olean Capacity.lean
+min free MiB=14243 peak sampled private MiB=734
+exit=0 seconds=1.73
+> lean -j1 -M4300 -DwarningAsError=true -o CapacityCount.olean CapacityCount.lean
+min free MiB=14046 peak sampled private MiB=638
+exit=0 seconds=1.83
+> lean -j1 -M4300 -DwarningAsError=true -o Routing.olean Routing.lean
+min free MiB=14038 peak sampled private MiB=731
+exit=0 seconds=1.62
+> lean -j1 -M4300 -DwarningAsError=true -o VerticalBase.olean VerticalBase.lean
+min free MiB=14271 peak sampled private MiB=735
+exit=0 seconds=1.42
+> lean -j1 -M4300 -DwarningAsError=true -o Spread.olean Spread.lean
+min free MiB=14241 peak sampled private MiB=745
+exit=0 seconds=1.31
+> lean -j1 -M4300 -DwarningAsError=true -o Assembly.olean Assembly.lean
+min free MiB=14189 peak sampled private MiB=745
+exit=0 seconds=1.62
+> lean -j1 -M4300 -DwarningAsError=true -o VerticalPairs.olean VerticalPairs.lean
+min free MiB=14488 peak sampled private MiB=582
+exit=0 seconds=1.83
+> lean -j1 -M4300 -DwarningAsError=true -o VerticalNeed.olean VerticalNeed.lean
+min free MiB=14030 peak sampled private MiB=735
+exit=0 seconds=1.64
+> lean -j1 -M4300 -DwarningAsError=true -o Vertical.olean Vertical.lean
+min free MiB=13920 peak sampled private MiB=744
+exit=0 seconds=1.39
+> lean -j1 -M4300 -DwarningAsError=true -o RightFill.olean RightFill.lean
+min free MiB=14186 peak sampled private MiB=743
+exit=0 seconds=1.45
+> lean -j1 -M4300 -DwarningAsError=true -o Classification.olean Classification.lean
+min free MiB=14224 peak sampled private MiB=745
+exit=0 seconds=1.41
+> lean -j1 -M4300 -DwarningAsError=true -o FiniteCase.olean FiniteCase.lean
+min free MiB=14207 peak sampled private MiB=743
+exit=0 seconds=1.94
+> lean -j1 -M4300 -DwarningAsError=true -o Coordinates.olean Coordinates.lean
+min free MiB=14253 peak sampled private MiB=736
+exit=0 seconds=1.72
+> lean -j1 -M4300 -DwarningAsError=true -o FiniteIff.olean FiniteIff.lean
+min free MiB=13958 peak sampled private MiB=736
+exit=0 seconds=1.92
+> lean -j1 -M4300 -DwarningAsError=true -o Rect.olean Rect.lean
+min free MiB=14030 peak sampled private MiB=785
+exit=0 seconds=2.12
+> lean -j1 -M4300 -DwarningAsError=true -o Main.olean Main.lean
+min free MiB=14113 peak sampled private MiB=750
+exit=0 seconds=1.31
+PROBE d8b12d21d353581203a49b66c9fc85adb14b2cf5d1c64751b805e354febf4659  Private/Common.lean
+> lean -j1 -M4300 -DwarningAsError=true --root=Private Private/Common.lean
+min free MiB=14208 peak sampled private MiB=740
+Layers.codeLt {p q : Nat × Nat} (h : p.fst + p.snd < q.fst + q.snd) : Layers.code p < Layers.code q
+'_private.Common.0.Layers.codeLt' depends on axioms: [propext, Quot.sound]
+exit=0 seconds=1.39
+PROBE 8ffc223791f16b216bdb22d714070367477172a16b122c7197c8432b4a444937  Private/Rect.lean
+> lean -j1 -M4300 -DwarningAsError=true --root=Private Private/Rect.lean
+min free MiB=14276 peak sampled private MiB=743
+Rect.nodupMap {A : Type} {f : A → A} (h : Function.Injective f) (xs : List A) (d : xs.Nodup) : (List.map f xs).Nodup
+'_private.Rect.0.Rect.nodupMap' depends on axioms: [propext, Quot.sound]
+Rect.parityPerm {A : Type} (χ : A → Bool) (xs : List A) (d : xs.Nodup) (full : ∀ (x : A), x ∈ xs) {f : A → A}
+  (h : Function.Bijective f) : Rect.parity χ (List.map f xs) = Rect.parity χ xs
+'_private.Rect.0.Rect.parityPerm' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rect.parityProduct {A : Type} (m : A → A → A) (χ : A → Bool) (hom : ∀ (x y : A), χ (m x y) = (χ x ^^ χ y)) (f : A → A)
+  (xs : List A) : Rect.parity χ (List.map (fun x => m x (f x)) xs) = (Rect.parity χ xs ^^ Rect.parity χ (List.map f xs))
+'_private.Rect.0.Rect.parityProduct' does not depend on any axioms
+exit=0 seconds=1.98
+PROBE ba067c0c93ff8761a6294a5e62ff6405caf9fcf1d96ec2a6eac784317bac6612  Public.lean
+> lean -j1 -M4300 -DwarningAsError=true Public.lean
+min free MiB=14180 peak sampled private MiB=747
+Layers.codeInjective : Function.Injective Layers.code
+'Layers.codeInjective' depends on axioms: [propext, Quot.sound]
+Layers.gradedMin.{u} {S : Type u} {op : S → S → S} {rank : S → Nat}
+  (assoc : ∀ (x y z : S), op (op x y) z = op x (op y z)) (level : ∀ (x y : S), rank (op x y) = min (rank x) (rank y))
+  (within : ∀ (x y : S), rank x = rank y → ∃ a b, op (op a y) b = x) : Layers.Graded op rank
+'Layers.gradedMin' does not depend on any axioms
+Layers.unitsOfRegular.{u} {S : Type u} {op : S → S → S} {rank : S → Nat} (g : Layers.Graded op rank)
+  (regular : ∀ (x : S), ∃ y, op (op x y) x = x) : Layers.LocalUnits op rank
+'Layers.unitsOfRegular' depends on axioms: [propext, Quot.sound]
+Layers.idealIff.{u} {S : Type u} {op : S → S → S} {rank : S → Nat} (g : Layers.Graded op rank) (x z : S) :
+  Layers.ideal op x z ↔ rank z ≤ rank x
+'Layers.idealIff' depends on axioms: [propext, Quot.sound]
+Layers.jLeIff.{u} {S : Type u} {op : S → S → S} {rank : S → Nat} (g : Layers.Graded op rank) (x y : S) :
+  Layers.JLe op x y ↔ rank x ≤ rank y
+'Layers.jLeIff' depends on axioms: [propext, Quot.sound]
+Layers.jIff.{u} {S : Type u} {op : S → S → S} {rank : S → Nat} (g : Layers.Graded op rank) (x y : S) :
+  Layers.J op x y ↔ rank x = rank y
+'Layers.jIff' depends on axioms: [propext, Quot.sound]
+Layers.idealsAgree.{u} {S : Type u} {op alt : S → S → S} {rank : S → Nat} (g : Layers.Graded op rank)
+  (k : Layers.Graded alt rank) : Layers.ideal op = Layers.ideal alt
+'Layers.idealsAgree' depends on axioms: [propext, Quot.sound]
+Layers.sameCellsOfEqual.{u} {S : Type u} {op alt : S → S → S} {rank : S → Nat}
+  (h : ∀ (x y : S), rank x = rank y → op x y = alt x y) : Layers.SameCells op alt rank
+'Layers.sameCellsOfEqual' does not depend on any axioms
+Layers.cellsSymm.{u} {S : Type u} {op alt : S → S → S} {rank : S → Nat} (h : Layers.SameCells op alt rank) :
+  Layers.SameCells alt op rank
+'Layers.cellsSymm' does not depend on any axioms
+Layers.factorEq.{u} {S : Type u} {op alt : S → S → S} {rank : S → Nat} (g : Layers.Graded op rank)
+  (h : Layers.SameCells op alt rank) (x : S) :
+  Layers.factorOp (Layers.ideal op) op x = Layers.factorOp (Layers.ideal op) alt x
+'Layers.factorEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+Layers.factorsAgree.{u} {S : Type u} {op alt : S → S → S} {rank : S → Nat} (g : Layers.Graded op rank)
+  (k : Layers.Graded alt rank) (h : Layers.SameCells op alt rank) (x : S) :
+  Layers.factorOp (Layers.ideal op) op x ≍ Layers.factorOp (Layers.ideal alt) alt x
+'Layers.factorsAgree' depends on axioms: [propext, Classical.choice, Quot.sound]
+Layers.rightTrans.{u} {S : Type u} {op : S → S → S} {rank : S → Nat} (g : Layers.Graded op rank) {x y z : S}
+  (a : Layers.rightIdeal op x y) (b : Layers.rightIdeal op y z) : Layers.rightIdeal op x z
+'Layers.rightTrans' does not depend on any axioms
+Layers.leftTrans.{u} {S : Type u} {op : S → S → S} {rank : S → Nat} (g : Layers.Graded op rank) {x y z : S}
+  (a : Layers.leftIdeal op x y) (b : Layers.leftIdeal op y z) : Layers.leftIdeal op x z
+'Layers.leftTrans' does not depend on any axioms
+Layers.rightLocal.{u} {S : Type u} {op : S → S → S} {rank : S → Nat} (g : Layers.Graded op rank)
+  (u : Layers.LocalUnits op rank) {x y : S} (e : rank x = rank y) (h : Layers.rightIdeal op x y) :
+  ∃ b, rank b = rank x ∧ op x b = y
+'Layers.rightLocal' depends on axioms: [propext, Quot.sound]
+Layers.leftLocal.{u} {S : Type u} {op : S → S → S} {rank : S → Nat} (g : Layers.Graded op rank)
+  (u : Layers.LocalUnits op rank) {x y : S} (e : rank x = rank y) (h : Layers.leftIdeal op x y) :
+  ∃ a, rank a = rank x ∧ op a x = y
+'Layers.leftLocal' depends on axioms: [propext, Quot.sound]
+Layers.rightRank.{u} {S : Type u} {op : S → S → S} {rank : S → Nat} (g : Layers.Graded op rank) {x y : S}
+  (h : Layers.rightIdeal op x y) : rank y ≤ rank x
+'Layers.rightRank' depends on axioms: [propext]
+Layers.leftRank.{u} {S : Type u} {op : S → S → S} {rank : S → Nat} (g : Layers.Graded op rank) {x y : S}
+  (h : Layers.leftIdeal op x y) : rank y ≤ rank x
+'Layers.leftRank' depends on axioms: [propext]
+Layers.rIff.{u} {S : Type u} {op : S → S → S} {rank : S → Nat} (g : Layers.Graded op rank)
+  (u : Layers.LocalUnits op rank) (x y : S) :
+  Layers.R op x y ↔ rank x = rank y ∧ (∃ b, rank b = rank x ∧ op x b = y) ∧ ∃ b, rank b = rank y ∧ op y b = x
+'Layers.rIff' depends on axioms: [propext, Quot.sound]
+Layers.lIff.{u} {S : Type u} {op : S → S → S} {rank : S → Nat} (g : Layers.Graded op rank)
+  (u : Layers.LocalUnits op rank) (x y : S) :
+  Layers.L op x y ↔ rank x = rank y ∧ (∃ a, rank a = rank x ∧ op a x = y) ∧ ∃ a, rank a = rank y ∧ op a y = x
+'Layers.lIff' depends on axioms: [propext, Quot.sound]
+Layers.rTransfer.{u} {S : Type u} {op alt : S → S → S} {rank : S → Nat} (g : Layers.Graded op rank)
+  (k : Layers.Graded alt rank) (u : Layers.LocalUnits op rank) (v : Layers.LocalUnits alt rank)
+  (h : Layers.SameCells op alt rank) {x y : S} (a : Layers.R op x y) : Layers.R alt x y
+'Layers.rTransfer' depends on axioms: [propext, Quot.sound]
+Layers.lTransfer.{u} {S : Type u} {op alt : S → S → S} {rank : S → Nat} (g : Layers.Graded op rank)
+  (k : Layers.Graded alt rank) (u : Layers.LocalUnits op rank) (v : Layers.LocalUnits alt rank)
+  (h : Layers.SameCells op alt rank) {x y : S} (a : Layers.L op x y) : Layers.L alt x y
+'Layers.lTransfer' depends on axioms: [propext, Quot.sound]
+Layers.greenAgree.{u} {S : Type u} {op alt : S → S → S} {rank : S → Nat} (g : Layers.Graded op rank)
+  (k : Layers.Graded alt rank) (u : Layers.LocalUnits op rank) (v : Layers.LocalUnits alt rank)
+  (h : Layers.SameCells op alt rank) :
+  Layers.R op = Layers.R alt ∧ Layers.L op = Layers.L alt ∧ Layers.H op = Layers.H alt ∧ Layers.D op = Layers.D alt
+'Layers.greenAgree' depends on axioms: [propext, Quot.sound]
+Grid.countablyInfinite : Layers.Denumerable Grid.S
+'Grid.countablyInfinite' depends on axioms: [propext, Classical.choice, Quot.sound]
+Grid.assoc {P : Nat → Nat → Prop} (a : Nat → Nat) (b : Nat → Nat → Nat) (h : Grid.Linked P a b) (x y z : Grid.S) :
+  Grid.op P a b (Grid.op P a b x y) z = Grid.op P a b x (Grid.op P a b y z)
+'Grid.assoc' depends on axioms: [propext, Classical.choice, Quot.sound]
+Grid.connection {P : Nat → Nat → Prop} (a : Nat → Nat) (b : Nat → Nat → Nat) (h : Grid.Linked P a b) (x y : Grid.S) :
+  Grid.project a b (Grid.op P a b x y) = Grid.op P a b (Grid.project a b x) (Grid.project a b y)
+'Grid.connection' depends on axioms: [propext, Classical.choice, Quot.sound]
+Grid.regular {P : Nat → Nat → Prop} (a : Nat → Nat) (b : Nat → Nat → Nat) (h : Grid.Support P) :
+  Layers.Regular (Grid.op P a b)
+'Grid.regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+Grid.nonInverse {P : Nat → Nat → Prop} (a : Nat → Nat) (b : Nat → Nat → Nat) : Layers.NonInverse (Grid.op P a b)
+'Grid.nonInverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+Grid.graded {P : Nat → Nat → Prop} (a : Nat → Nat) (b : Nat → Nat → Nat) (h : Grid.Support P) (c : Grid.Linked P a b) :
+  Layers.Graded (Grid.op P a b) Grid.rank
+'Grid.graded' depends on axioms: [propext, Classical.choice, Quot.sound]
+Grid.sameLevel {P : Nat → Nat → Prop} (a : Nat → Nat) (b : Nat → Nat → Nat) (a' : Nat → Nat) (b' : Nat → Nat → Nat)
+  (x y : Grid.S) (e : Grid.rank x = Grid.rank y) : Grid.op P a b x y = Grid.op P a' b' x y
+'Grid.sameLevel' depends on axioms: [propext, Classical.choice, Quot.sound]
+Grid.finiteBound (f : Nat → Nat) (n : Nat) : ∃ b, ∀ (i : Nat), i ≤ n → f i ≤ b
+'Grid.finiteBound' depends on axioms: [propext, Quot.sound]
+Grid.swapBij (p q : Nat) : Function.Bijective (Grid.swap p q)
+'Grid.swapBij' depends on axioms: [propext, Classical.choice, Quot.sound]
+Grid.finiteSlots (k : Nat) (A : Nat → Prop)
+  (h : ∀ (n : Nat), ∃ π, Function.Injective π ∧ ∀ (i : Nat), i ≤ n → A i → π i < k) : ∃ n, ∀ (i : Nat), A i → i ≤ n
+'Grid.finiteSlots' depends on axioms: [propext, Classical.choice, Quot.sound]
+Grid.narrow {P : Nat → Nat → Prop} (h : ¬Grid.Wide P) :
+  ∃ b k, (∀ (l j : Nat), b < l → P l j → Grid.Deep P j) ∧ ∀ (j : Nat), Grid.Deep P j → j < k
+'Grid.narrow' depends on axioms: [propext, Classical.choice, Quot.sound]
+Grid.preimage {P : Nat → Nat → Prop} {a : Nat → Nat} {b : Nat → Nat → Nat} {x y : Grid.S} {i m : Nat}
+  (hm : ∀ (s n : Nat), b s n ≠ m) (z : Grid.op P a b x y = Grid.S.mid i m) :
+  ∃ j, y = Grid.S.mid j m ∧ (Grid.Miss a i → ∃ l, x = Grid.S.mid i l ∧ P l j)
+'Grid.preimage' depends on axioms: [propext, Classical.choice, Quot.sound]
+Grid.forcedBottom {P : Nat → Nat → Prop} {a : Nat → Nat} {b : Nat → Nat → Nat} {f : Grid.S → Grid.S}
+  (hf : Function.Surjective f) (hp : Function.Injective fun x => Grid.op P a b x (f x)) (x : Grid.S)
+  (e : Grid.op P a b x (f x) = Grid.base) : f x = Grid.base
+'Grid.forcedBottom' depends on axioms: [propext, Classical.choice, Quot.sound]
+Grid.slice {P : Nat → Nat → Prop} {a : Nat → Nat} {b : Nat → Nat → Nat} {f : Grid.S → Grid.S}
+  (hf : Function.Bijective f) (hp : Function.Bijective fun x => Grid.op P a b x (f x)) (m : Nat)
+  (hm : ∀ (s n : Nat), b s n ≠ m) :
+  ∃ π,
+    Function.Bijective π ∧
+      ∀ (i : Nat), Grid.Miss a i → ∃ l, Grid.op P a b (Grid.S.mid i l) (f (Grid.S.mid i l)) = Grid.S.mid i m ∧ P l (π i)
+'Grid.slice' depends on axioms: [propext, Classical.choice, Quot.sound]
+Grid.necessary {P : Nat → Nat → Prop} {a : Nat → Nat} {b : Nat → Nat → Nat} (om : Grid.Omits b)
+  (h : Layers.HasCM (Grid.op P a b)) : Grid.Capacity P a
+'Grid.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+Grid.extendPrefix (A : Nat → Prop) (f : Nat → Nat) (inj : ∀ (i j : Nat), A i → A j → f i = f j → i = j) (n : Nat) :
+  ∃ π, Function.Bijective π ∧ ∀ (i : Nat), i < n → A i → π i = f i
+'Grid.extendPrefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+Grid.capacityIff {P : Nat → Nat → Prop} {a : Nat → Nat} : Grid.Capacity P a ↔ Grid.Wide P ∨ Grid.Fits P a
+'Grid.capacityIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Grid.crossSupport {k : Nat} (hk : 0 < k) : Grid.Support (Grid.Cross k)
+'Grid.crossSupport' does not depend on any axioms
+Grid.crossNarrow (k : Nat) : ¬Grid.Wide (Grid.Cross k)
+'Grid.crossNarrow' depends on axioms: [propext, Quot.sound]
+Grid.crossDeep (k j : Nat) : Grid.Deep (Grid.Cross k) j ↔ j < k
+'Grid.crossDeep' does not depend on any axioms
+Grid.shiftMiss (m i : Nat) : Grid.Miss (Grid.shift m) i ↔ i < m
+'Grid.shiftMiss' depends on axioms: [propext, Quot.sound]
+Grid.sizeBound (m k : Nat) (f : Nat → Nat) (small : ∀ (i : Nat), i < m → f i < k)
+  (inj : ∀ (i j : Nat), i < m → j < m → f i = f j → i = j) : m ≤ k
+'Grid.sizeBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Grid.threshold (k m : Nat) : Grid.Capacity (Grid.Cross k) (Grid.shift m) ↔ m ≤ k
+'Grid.threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+Grid.crossId : Grid.Capacity (Grid.Cross 1) id
+'Grid.crossId' depends on axioms: [propext, Classical.choice, Quot.sound]
+Grid.crossZero : ¬Grid.Capacity (Grid.Cross 1) fun x => 0
+'Grid.crossZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+Grid.crossSucc : Grid.Capacity (Grid.Cross 1) Nat.succ
+'Grid.crossSucc' depends on axioms: [propext, Classical.choice, Quot.sound]
+Grid.crossTwo : ¬Grid.Capacity (Grid.Cross 1) fun t => t + 2
+'Grid.crossTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+Route.insertGood {P : Nat → Nat → Prop} {r : Route.Graph} (h : Route.Good P r) (i μ j l : Nat) (ok : P l j)
+  (row : ∀ (k d : Nat), ¬r i μ k d) (col : ∀ (a d : Nat), ¬r a μ j d) (lab : ∀ (t k : Nat), ¬r i t k l) :
+  Route.Good P (Route.insertEdge r i μ j l)
+'Route.insertGood' depends on axioms: [propext, Classical.choice, Quot.sound]
+Route.fillRow {P : Nat → Nat → Prop} {r : Route.Graph} (wide : ∀ (n : Nat), ∃ l j, n < l ∧ n < j ∧ P l j)
+  (h : Route.Good P r) (i μ : Nat) : ∃ s, Route.Good P s ∧ Route.Ext r s ∧ ∃ j l, s i μ j l
+'Route.fillRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+Route.fillCol {P : Nat → Nat → Prop} {r : Route.Graph} (cols : ∀ (j : Nat), ∃ l, P l j) (h : Route.Good P r)
+  (j μ : Nat) : ∃ s, Route.Good P s ∧ Route.Ext r s ∧ ∃ i l, s i μ j l
+'Route.fillCol' depends on axioms: [propext, Classical.choice, Quot.sound]
+Route.decodeCode (a : Nat × Nat) : Route.decode (Layers.code a) = a
+'Route.decodeCode' depends on axioms: [propext, Classical.choice, Quot.sound]
+Route.extendBoth {P : Nat → Nat → Prop} (cols : ∀ (j : Nat), ∃ l, P l j)
+  (wide : ∀ (n : Nat), ∃ l j, n < l ∧ n < j ∧ P l j) (a : Nat × Nat) (g : { r // Route.Good P r }) :
+  ∃ t, Route.Ext g.val t.val ∧ Route.Covers t.val a
+'Route.extendBoth' depends on axioms: [propext, Classical.choice, Quot.sound]
+Route.history {P : Nat → Nat → Prop} (cols : ∀ (j : Nat), ∃ l, P l j)
+  (wide : ∀ (n : Nat), ∃ l j, n < l ∧ n < j ∧ P l j) :
+  ∃ f,
+    (∀ (n : Nat), Route.Good P (f n)) ∧
+      (∀ (m n : Nat), m ≤ n → Route.Ext (f m) (f n)) ∧ ∀ (a : Nat × Nat), Route.Covers (f (Layers.code a + 1)) a
+'Route.history' depends on axioms: [propext, Classical.choice, Quot.sound]
+Route.infiniteRoute {P : Nat → Nat → Prop} (cols : ∀ (j : Nat), ∃ l, P l j)
+  (wide : ∀ (n : Nat), ∃ l j, n < l ∧ n < j ∧ P l j) :
+  ∃ π w,
+    (∀ (μ : Nat), Function.Bijective (π μ)) ∧ (∀ (i : Nat), Function.Injective (w i)) ∧ ∀ (i μ : Nat), P (w i μ) (π μ i)
+'Route.infiniteRoute' depends on axioms: [propext, Classical.choice, Quot.sound]
+Grid.spread (P : Nat → Nat → Prop) (a : Nat → Nat) (nw : ¬Grid.Wide P) (π : Nat → Nat) (bij : Function.Bijective π)
+  (d : ∀ (i : Nat), Grid.Miss a i → Grid.Deep P (π i)) :
+  ∃ q,
+    (∀ (m : Nat), Function.Bijective (q m)) ∧
+      (∀ (i m : Nat), Grid.Miss a i → q m i = π i) ∧
+        ∀ (i m n : Nat), ¬Grid.Miss a i → Grid.Miss a (q m i) → Grid.Miss a (q n i) → m = n
+'Grid.spread' depends on axioms: [propext, Classical.choice, Quot.sound]
+Grid.increasing {g : Nat → Nat} (h : ∀ (n : Nat), g n < g (n + 1)) : Function.Injective g
+'Grid.increasing' does not depend on any axioms
+Grid.pick {P : Nat → Nat → Prop} {j : Nat} (h : Grid.Deep P j) : ∃ g, Function.Injective g ∧ ∀ (m : Nat), P (g m) j
+'Grid.pick' depends on axioms: [Classical.choice]
+Grid.makePlan {P : Nat → Nat → Prop} {a : Nat → Nat} (h : Grid.Support P) (d : Grid.Capacity P a) : Grid.Plan P a
+'Grid.makePlan' depends on axioms: [propext, Classical.choice, Quot.sound]
+Grid.requestInj {a : Nat → Nat} {π w : Nat → Nat → Nat}
+  (hw : ∀ (i m n : Nat), Grid.Need a i (π m i) → Grid.Need a i (π n i) → w i m = w i n → m = n) {i m j n : Nat}
+  (e : Grid.request a π w i m = Grid.request a π w j n) : i = j ∧ m = n
+'Grid.requestInj' depends on axioms: [propext, Classical.choice, Quot.sound]
+Grid.spareTop {r : Nat → Nat → Grid.S}
+  (shape : ∀ (i m : Nat), (∃ t, r i m = Grid.S.top t m 0) ∨ ∃ l, r i m = Grid.S.mid i l) (t m n : Nat) :
+  ¬Grid.Used r (Grid.left r (Grid.S.top t m n))
+'Grid.spareTop' depends on axioms: [propext, Classical.choice, Quot.sound]
+Grid.spareBot {r : Nat → Nat → Grid.S}
+  (shape : ∀ (i m : Nat), (∃ t, r i m = Grid.S.top t m 0) ∨ ∃ l, r i m = Grid.S.mid i l) (i l n : Nat) :
+  ¬Grid.Used r (Grid.left r (Grid.S.bot i l n))
+'Grid.spareBot' depends on axioms: [propext, Classical.choice, Quot.sound]
+Grid.leftBij {r : Nat → Nat → Grid.S}
+  (shape : ∀ (i m : Nat), (∃ t, r i m = Grid.S.top t m 0) ∨ ∃ l, r i m = Grid.S.mid i l)
+  (inj : ∀ {i m j n : Nat}, r i m = r j n → i = j ∧ m = n) : Function.Bijective (Grid.left r)
+'Grid.leftBij' depends on axioms: [propext, Classical.choice, Quot.sound]
+Grid.rightBij {π : Nat → Nat → Nat} (h : ∀ (m : Nat), Function.Bijective (π m)) : Function.Bijective (Grid.right π)
+'Grid.rightBij' depends on axioms: [propext]
+Grid.assemble {X : Type} {mul : X → X → X} {L R : X → X} (hl : Function.Bijective L) (hr : Function.Bijective R)
+  (e : ∀ (z : X), mul (L z) (R z) = z) : Layers.HasCM mul
+'Grid.assemble' depends on axioms: [Classical.choice, Quot.sound]
+Grid.sufficient {P : Nat → Nat → Prop} {a : Nat → Nat} {b : Nat → Nat → Nat} (c : Grid.Linked P a b)
+  (d : Grid.Plan P a) : Layers.HasCM (Grid.op P a b)
+'Grid.sufficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+Grid.criterion {P : Nat → Nat → Prop} {a : Nat → Nat} {b : Nat → Nat → Nat} (h : Grid.Support P) (c : Grid.Linked P a b)
+  (om : Grid.Omits b) : Layers.HasCM (Grid.op P a b) ↔ Grid.Capacity P a
+'Grid.criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+Grid.cofinalImage {b : Nat → Nat → Nat} (hb : ¬Grid.Omits b) : ∃ d, ∀ (m : Nat), d < m → ∃ u v, b u v = m
+'Grid.cofinalImage' depends on axioms: [propext, Classical.choice, Quot.sound]
+Grid.labelBound {P : Nat → Nat → Prop} {b : Nat → Nat → Nat} {E : Route.Graph} (hb : ¬Grid.Omits b)
+  (g : Grid.Vertical P b E) (i : Nat) : ∃ d, ∀ (m j l : Nat), E i m j l → l ≤ d
+'Grid.labelBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Grid.middleChoices {P : Nat → Nat → Prop} {b : Nat → Nat → Nat} {E : Route.Graph} (hb : ¬Grid.Omits b)
+  (g : Grid.Vertical P b E) :
+  ∃ d,
+    (∀ (i m j l : Nat), E i m j l → l ≤ d i) ∧
+      (∀ (i l : Nat), d i < l → ∃ u v, b u v = l) ∧
+        ∃ f,
+          ∀ (i m : Nat),
+            (∃ j l, E i m j l ∧ f i m = (l, Grid.S.mid j m)) ∨
+              (¬∃ j l, E i m j l) ∧ ∃ u v, b u v = m ∧ f i m = (d i + m + 1, Grid.S.top (2 * i) u v)
+'Grid.middleChoices' depends on axioms: [propext, Classical.choice, Quot.sound]
+Grid.makePairs {P : Nat → Nat → Prop} {a : Nat → Nat} {b : Nat → Nat → Nat} {E : Route.Graph} (c : Grid.Linked P a b)
+  (hb : ¬Grid.Omits b) (g : Grid.Vertical P b E) : ∃ l r, Grid.GoodPair P a b l r
+'Grid.makePairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+Grid.boundOmissions {b : Nat → Nat → Nat} (hb : ¬Grid.Omits b) : ∃ d, ∀ (u : Nat), (∀ (m n : Nat), b m n ≠ u) → u ≤ d
+'Grid.boundOmissions' depends on axioms: [propext, Classical.choice, Quot.sound]
+Grid.imageBound {P : Nat → Nat → Prop} {a : Nat → Nat} {b : Nat → Nat → Nat} (nw : ¬Grid.Wide P) (hb : ¬Grid.Omits b)
+  (c : Grid.Linked P a b) : ∃ k, ∀ (i : Nat), k < i → Grid.Miss a i
+'Grid.imageBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Grid.middleRight {P : Nat → Nat → Prop} {a : Nat → Nat} {b : Nat → Nat → Nat} {f : Grid.S → Grid.S}
+  (hf : Function.Bijective f) (hp : Function.Bijective fun x => Grid.op P a b x (f x)) :
+  ∃ g,
+    (∀ (u : Nat), Function.Injective (g u)) ∧
+      (∀ (u : Nat), (∀ (s t : Nat), b s t ≠ u) → Function.Surjective (g u)) ∧
+        ∀ (u j : Nat),
+          Grid.Miss a (g u j) →
+            ∃ l, Grid.op P a b (Grid.S.mid (g u j) l) (f (Grid.S.mid (g u j) l)) = Grid.S.mid (g u j) u ∧ P l j
+'Grid.middleRight' depends on axioms: [propext, Classical.choice, Quot.sound]
+Grid.escapeBoth (g : Nat → Nat) (h : Function.Injective g) (B D : Nat) : ∃ j, B < j ∧ D < g j
+'Grid.escapeBoth' depends on axioms: [propext, Classical.choice, Quot.sound]
+Grid.transposeNarrow {P : Nat → Nat → Prop} (nw : ¬Grid.Wide P) : ¬Grid.Wide fun j l => P l j
+'Grid.transposeNarrow' does not depend on any axioms
+Grid.fewGaps {P : Nat → Nat → Prop} {b : Nat → Nat → Nat} (nw : ¬Grid.Wide P) (e : Grid.Extra P b) : ¬Grid.Omits b
+'Grid.fewGaps' depends on axioms: [propext, Classical.choice, Quot.sound]
+Grid.verticalNecessary {P : Nat → Nat → Prop} {a : Nat → Nat} {b : Nat → Nat → Nat} (nw : ¬Grid.Wide P)
+  (hb : ¬Grid.Omits b) (c : Grid.Linked P a b) (cm : Layers.HasCM (Grid.op P a b)) : Grid.Extra P b
+'Grid.verticalNecessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+Grid.Vert.avoid {P : Nat → Nat → Prop} {b : Nat → Nat → Nat} (e : Grid.Extra P b) (l : Nat) :
+  ∃ f, Grid.Vert.Supply P b f ∧ ∀ (m : Nat), Grid.Gap b m → f m ≠ l
+'Grid.Vert.avoid' depends on axioms: [propext, Classical.choice, Quot.sound]
+Grid.Vert.emptyValid {P : Nat → Nat → Prop} {b : Nat → Nat → Nat} (e : Grid.Extra P b) :
+  Grid.Vert.Valid P b fun x x_1 x_2 x_3 => False
+'Grid.Vert.emptyValid' depends on axioms: [propext, Classical.choice, Quot.sound]
+Grid.Vert.addGap {P : Nat → Nat → Prop} {b : Nat → Nat → Nat} {r : Route.Graph} (h : Grid.Vert.Valid P b r)
+  (i m : Nat) : ∃ s, Grid.Vert.Valid P b s ∧ Route.Ext r s ∧ (Grid.Gap b m → ∃ j l, s i m j l)
+'Grid.Vert.addGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Grid.Vert.addColumn {P : Nat → Nat → Prop} {b : Nat → Nat → Nat} {r : Route.Graph} (cols : ∀ (j : Nat), ∃ l, P l j)
+  (e : Grid.Extra P b) (h : Grid.Vert.Valid P b r) (j m : Nat) :
+  ∃ s, Grid.Vert.Valid P b s ∧ Route.Ext r s ∧ ∃ i l, s i m j l
+'Grid.Vert.addColumn' depends on axioms: [propext, Classical.choice, Quot.sound]
+Grid.Vert.extendPair {P : Nat → Nat → Prop} {b : Nat → Nat → Nat} (h : Grid.Support P) (e : Grid.Extra P b)
+  (a : Nat × Nat) (g : { r // Grid.Vert.Valid P b r }) : ∃ t, Route.Ext g.val t.val ∧ Grid.Vert.Done b t.val a
+'Grid.Vert.extendPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+Grid.Vert.stages {P : Nat → Nat → Prop} {b : Nat → Nat → Nat} (h : Grid.Support P) (e : Grid.Extra P b) :
+  ∃ f,
+    (∀ (n : Nat), Grid.Vert.Valid P b (f n)) ∧
+      (∀ (m n : Nat), m ≤ n → Route.Ext (f m) (f n)) ∧ ∀ (a : Nat × Nat), Grid.Vert.Done b (f (Layers.code a + 1)) a
+'Grid.Vert.stages' depends on axioms: [propext, Classical.choice, Quot.sound]
+Grid.verticalRoute {P : Nat → Nat → Prop} {b : Nat → Nat → Nat} (h : Grid.Support P) (e : Grid.Extra P b) :
+  ∃ E, Grid.Vertical P b E
+'Grid.verticalRoute' depends on axioms: [propext, Classical.choice, Quot.sound]
+Grid.fillOdds (P : Nat → Prop) (odd : ∀ (i : Nat), P (2 * i + 1)) :
+  ∃ g, Function.Injective g ∧ (∀ (i : Nat), P (g i)) ∧ ∀ (j : Nat), P j → ∃ i, g i = j
+'Grid.fillOdds' depends on axioms: [propext, Classical.choice, Quot.sound]
+Grid.rightFill (r : Nat → Nat → Grid.S) (inj : ∀ ⦃i m j n : Nat⦄, r i m = r j n → i = j ∧ m = n)
+  (shape : ∀ (i m : Nat), (∃ j, r i m = Grid.S.mid j m) ∨ ∃ u v, r i m = Grid.S.top (2 * i) u v)
+  (sur : ∀ (j m : Nat), ∃ i, r i m = Grid.S.mid j m) :
+  ∃ R,
+    Function.Bijective R ∧
+      (∀ (i m : Nat), R (Grid.S.mid i m) = r i m) ∧
+        (∀ (i m n : Nat), ∃ t, R (Grid.S.top i m n) = Grid.S.top t m n) ∧
+          ∀ (i l n : Nat), R (Grid.S.bot i l n) = Grid.S.bot i l n
+'Grid.rightFill' depends on axioms: [propext, Classical.choice, Quot.sound]
+Grid.verticalSufficient {P : Nat → Nat → Prop} {a : Nat → Nat} {b : Nat → Nat → Nat} (h : Grid.Support P)
+  (c : Grid.Linked P a b) (hb : ¬Grid.Omits b) (e : Grid.Extra P b) : Layers.HasCM (Grid.op P a b)
+'Grid.verticalSufficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+Grid.classification {P : Nat → Nat → Prop} {a : Nat → Nat} {b : Nat → Nat → Nat} (h : Grid.Support P)
+  (c : Grid.Linked P a b) : Layers.HasCM (Grid.op P a b) ↔ Grid.Wide P ∨ Grid.Fits P a ∨ Grid.Extra P b
+'Grid.classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+Grid.homIff {P : Nat → Nat → Prop} (d : Nat → Nat → Nat → Nat × Nat) :
+  Grid.Hom P d ↔ ∃ a b, Grid.Linked P a b ∧ ∀ (i m n : Nat), d i m n = (a i, b m n)
+'Grid.homIff' does not depend on any axioms
+Grid.fixedOmits : Grid.Omits Grid.fixed
+'Grid.fixedOmits' depends on axioms: [propext]
+Grid.horizontalThreshold {k : Nat} (hk : 0 < k) (m : Nat) :
+  Layers.HasCM (Grid.op (Grid.Cross k) (Grid.shift m) Grid.fixed) ↔ m ≤ k
+'Grid.horizontalThreshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+Grid.dualSupport {k : Nat} (hk : 0 < k) : Grid.Support (Grid.dual k)
+'Grid.dualSupport' does not depend on any axioms
+Grid.tailKey (r m : Nat) : Grid.Key (Grid.tailMap r) m ↔ m < r + 1
+'Grid.tailKey' depends on axioms: [propext, Quot.sound]
+Grid.dualNoFit (k : Nat) : ¬Grid.Fits (Grid.dual k) Grid.constant
+'Grid.dualNoFit' depends on axioms: [propext, Quot.sound]
+Grid.verticalThreshold {k : Nat} (hk : 0 < k) (r : Nat) :
+  Layers.HasCM (Grid.op (Grid.dual k) Grid.constant (Grid.tailMap r)) ↔ r + 1 ≤ k
+'Grid.verticalThreshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+Small.compatible (σ : Fin 4 → Fin 4) :
+  (∀ (p q : Small.T), Small.down σ (Small.upperOp p q) = Small.rees (Small.down σ p) (Small.down σ q)) ∧
+    (∀ (x y : Small.M), Small.low (Small.rees x y) = Small.lowerOp (Small.low x) (Small.low y)) ∧
+      (∀ (p q : Small.T), Small.direct (Small.upperOp p q) = Small.lowerOp (Small.direct p) (Small.direct q)) ∧
+        ∀ (p : Small.T), Small.low (Small.down σ p) = Small.direct p
+'Small.compatible' depends on axioms: [propext]
+Small.reesAssoc (x y z : Small.M) : Small.rees (Small.rees x y) z = Small.rees x (Small.rees y z)
+'Small.reesAssoc' depends on axioms: [propext, Quot.sound]
+Small.assoc (σ : Fin 4 → Fin 4) (x y z : Small.S) : Small.op σ (Small.op σ x y) z = Small.op σ x (Small.op σ y z)
+'Small.assoc' depends on axioms: [propext, Quot.sound]
+Small.regular (σ : Fin 4 → Fin 4) : Layers.Regular (Small.op σ)
+'Small.regular' depends on axioms: [propext]
+Small.nonInverse (σ : Fin 4 → Fin 4) : Layers.NonInverse (Small.op σ)
+'Small.nonInverse' depends on axioms: [propext]
+Small.bound (σ : Fin 4 → Fin 4) (x y : Small.S) : Small.rank (Small.op σ x y) ≤ min (Small.rank x) (Small.rank y)
+'Small.bound' depends on axioms: [propext, Quot.sound]
+Small.generate (σ : Fin 4 → Fin 4) (x y : Small.S) (h : Small.rank x ≤ Small.rank y) :
+  ∃ a b, Small.op σ (Small.op σ a y) b = x
+'Small.generate' depends on axioms: [propext]
+Small.graded (σ : Fin 4 → Fin 4) : Layers.Graded (Small.op σ) Small.rank
+'Small.graded' depends on axioms: [propext, Quot.sound]
+Small.units (σ : Fin 4 → Fin 4) : Layers.LocalUnits (Small.op σ) Small.rank
+'Small.units' depends on axioms: [propext, Quot.sound]
+Small.within (σ τ : Fin 4 → Fin 4) (x y : Small.S) (h : Small.rank x = Small.rank y) : Small.op σ x y = Small.op τ x y
+'Small.within' depends on axioms: [propext]
+Small.denumerable : Layers.Denumerable Small.S
+'Small.denumerable' depends on axioms: [propext, Classical.choice, Quot.sound]
+Small.backForward (x : Small.S) : Small.back (Small.forward x) = x
+'Small.backForward' depends on axioms: [propext, Quot.sound]
+Small.forwardBack (x : Small.S) : Small.forward (Small.back x) = x
+'Small.forwardBack' depends on axioms: [propext]
+Small.forwardBij : Function.Bijective Small.forward
+'Small.forwardBij' depends on axioms: [propext, Quot.sound]
+Small.output (x : Small.S) : Small.op id x (Small.forward x) = Small.forward x
+'Small.output' depends on axioms: [propext]
+Small.positive : Layers.HasCM (Small.op id)
+'Small.positive' depends on axioms: [propext, Quot.sound]
+Small.badConstant (p : Small.T) :
+  Small.down Small.bad p = Small.M.cell 3 false ∧
+    Small.rees (Small.down Small.bad p) (Small.down Small.bad p) = Small.down Small.bad p
+'Small.badConstant' depends on axioms: [propext]
+Small.forced (i : Fin 4) (hi : i ≠ 3) (a : Bool) (x y : Small.S)
+  (h : Small.op Small.bad x y = Small.S.mid (Small.M.cell i a)) :
+  x = Small.S.mid (Small.M.cell i false) ∨
+    x = Small.S.mid (Small.M.cell i true) ∧ ∃ b, y = Small.S.mid (Small.M.cell 0 b)
+'Small.forced' depends on axioms: [propext]
+Small.competition {f : Small.S → Small.S} (h : Function.Surjective fun x => Small.op Small.bad x (f x)) (i : Fin 4)
+  (hi : i ≠ 3) : ∃ b, f (Small.S.mid (Small.M.cell i true)) = Small.S.mid (Small.M.cell 0 b)
+'Small.competition' depends on axioms: [propext]
+Small.negative : ¬Layers.HasCM (Small.op Small.bad)
+'Small.negative' depends on axioms: [propext]
+Layers.linesOfGrid {S : Type} {op : S → S → S} {rank row col : S → Nat} (g : Layers.Graded op rank)
+  (u : Layers.LocalUnits op rank) (unique : ∀ (x y : S), rank x = rank y → row x = row y → col x = col y → x = y)
+  (project : ∀ (x y : S), rank x = rank y → rank (op x y) = rank x → row (op x y) = row x ∧ col (op x y) = col y)
+  (reach :
+    ∀ (x y : S),
+      rank x = rank y →
+        ∃ z, rank z = rank x ∧ row z = row x ∧ col z = col y ∧ Layers.rightIdeal op x z ∧ Layers.leftIdeal op y z) :
+  Layers.Lines op rank row col
+'Layers.linesOfGrid' depends on axioms: [propext, Quot.sound]
+Small.coordinates (σ : Fin 4 → Fin 4) : Layers.Lines (Small.op σ) Small.rank Small.row Small.col
+'Small.coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+Grid.coordinates {P : Nat → Nat → Prop} (a : Nat → Nat) (b : Nat → Nat → Nat) (h : Grid.Support P)
+  (c : Grid.Linked P a b) : Layers.Lines (Grid.op P a b) Grid.rank Grid.row Grid.col
+'Grid.coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+Small.fill (a b : Fin 4) : a ≠ b → ∃ c d, Small.Four a b c d
+'Small.fill' depends on axioms: [propext, Quot.sound]
+Small.cover (a b c d : Fin 4) : Small.Four a b c d → ∀ (i : Fin 4), i = a ∨ i = b ∨ i = c ∨ i = d
+'Small.cover' does not depend on any axioms
+Small.complement (a : Fin 4) : ∃ b c d, Small.Four a b c d
+'Small.complement' depends on axioms: [propext, Quot.sound]
+Small.fourSurj (g : Fin 4 → Fin 4) (h : Function.Injective g) : Function.Surjective g
+'Small.fourSurj' depends on axioms: [propext]
+Small.topSupply {σ : Fin 4 → Fin 4} {f : Small.S → Small.S} (h : Function.Surjective fun x => Small.op σ x (f x))
+  (n : Nat) (i : Fin 4) : ∃ j m, f (Small.S.top (i, m)) = Small.S.top (j, n)
+'Small.topSupply' depends on axioms: [propext]
+Small.topOccupied {σ : Fin 4 → Fin 4} {f : Small.S → Small.S} (hf : Function.Injective f)
+  (h : Function.Surjective fun x => Small.op σ x (f x)) (u : Small.M) (p : Small.T) : f (Small.S.mid u) ≠ Small.S.top p
+'Small.topOccupied' depends on axioms: [propext, Classical.choice]
+Small.forceOutside {σ : Fin 4 → Fin 4} {f : Small.S → Small.S} (hf : Function.Injective f)
+  (h : Function.Surjective fun x => Small.op σ x (f x)) (i : Fin 4) (hi : ∀ (j : Fin 4), σ j ≠ i) (a : Bool)
+  (x : Small.S) (hx : Small.op σ x (f x) = Small.S.mid (Small.M.cell i a)) :
+  x = Small.S.mid (Small.M.cell i false) ∨
+    x = Small.S.mid (Small.M.cell i true) ∧ ∃ b, f x = Small.S.mid (Small.M.cell 0 b)
+'Small.forceOutside' depends on axioms: [propext, Classical.choice]
+Small.outside {σ : Fin 4 → Fin 4} {f : Small.S → Small.S} (hf : Function.Injective f)
+  (h : Function.Surjective fun x => Small.op σ x (f x)) (i : Fin 4) (hi : ∀ (j : Fin 4), σ j ≠ i) :
+  ∃ b, f (Small.S.mid (Small.M.cell i true)) = Small.S.mid (Small.M.cell 0 b)
+'Small.outside' depends on axioms: [propext, Classical.choice]
+Small.twoNecessary (σ : Fin 4 → Fin 4) (cm : Layers.HasCM (Small.op σ)) : ∃ a b, σ a ≠ σ b
+'Small.twoNecessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+Small.unrouteRoute {a b A B : Fin 4} (C : Fin 4) (h : a ≠ b) (e : A ≠ B) (x : Small.S) :
+  Small.unroute a b A B C (Small.route a b A B C x) = x
+'Small.unrouteRoute' depends on axioms: [propext]
+Small.routeUnroute {a b A B : Fin 4} (C : Fin 4) (h : a ≠ b) (e : A ≠ B) (x : Small.S) :
+  Small.route a b A B C (Small.unroute a b A B C x) = x
+'Small.routeUnroute' depends on axioms: [propext]
+Small.fromInverse {f : Small.S → Small.S} (r : Small.S → Small.S) (hr : ∀ (x : Small.S), r (f x) = x)
+  (hf : ∀ (x : Small.S), f (r x) = x) : Function.Bijective f
+'Small.fromInverse' does not depend on any axioms
+Small.routeBij {a b A B : Fin 4} (C : Fin 4) (h : a ≠ b) (e : A ≠ B) : Function.Bijective (Small.route a b A B C)
+'Small.routeBij' depends on axioms: [propext]
+Small.columnBij {A B C D : Fin 4} (h : Small.Four A B C D) : Function.Bijective (Small.column A B C)
+'Small.columnBij' depends on axioms: [propext]
+Small.routeProduct (σ : Fin 4 → Fin 4) {a b : Fin 4} (C : Fin 4) (h : σ a ≠ σ b) (x : Small.S) :
+  Small.op σ x (Small.column (σ a) (σ b) C (Small.route a b (σ a) (σ b) C x)) = Small.route a b (σ a) (σ b) C x
+'Small.routeProduct' depends on axioms: [propext]
+Small.twoSufficient (σ : Fin 4 → Fin 4) (h : ∃ a b, σ a ≠ σ b) : Layers.HasCM (Small.op σ)
+'Small.twoSufficient' depends on axioms: [propext, Quot.sound]
+Small.finiteIff (σ : Fin 4 → Fin 4) : Layers.HasCM (Small.op σ) ↔ ∃ a b, σ a ≠ σ b
+'Small.finiteIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rect.compatible (σ : Fin 4 → Fin 3) :
+  (∀ (p q : Rect.T), Rect.down σ (Rect.upperOp p q) = Rect.midOp (Rect.down σ p) (Rect.down σ q)) ∧
+    (∀ (x y : Rect.M), Rect.low (Rect.midOp x y) = Rect.lowerOp (Rect.low x) (Rect.low y)) ∧
+      (∀ (p q : Rect.T), Rect.direct (Rect.upperOp p q) = Rect.lowerOp (Rect.direct p) (Rect.direct q)) ∧
+        ∀ (p : Rect.T), Rect.low (Rect.down σ p) = Rect.direct p
+'Rect.compatible' does not depend on any axioms
+Rect.allUpperMaps (d : Rect.T → Rect.M) (h : ∀ (p q : Rect.T), d (Rect.upperOp p q) = Rect.midOp (d p) (d q)) :
+  ∃ σ, d = Rect.down σ
+'Rect.allUpperMaps' depends on axioms: [Quot.sound]
+Rect.assoc (σ : Fin 4 → Fin 3) (x y z : Rect.S) : Rect.op σ (Rect.op σ x y) z = Rect.op σ x (Rect.op σ y z)
+'Rect.assoc' depends on axioms: [propext]
+Rect.regular (σ : Fin 4 → Fin 3) : Layers.Regular (Rect.op σ)
+'Rect.regular' depends on axioms: [propext]
+Rect.nonInverse (σ : Fin 4 → Fin 3) : Layers.NonInverse (Rect.op σ)
+'Rect.nonInverse' depends on axioms: [propext]
+Rect.level (σ : Fin 4 → Fin 3) (x y : Rect.S) : Rect.rank (Rect.op σ x y) = min (Rect.rank x) (Rect.rank y)
+'Rect.level' does not depend on any axioms
+Rect.graded (σ : Fin 4 → Fin 3) : Layers.Graded (Rect.op σ) Rect.rank
+'Rect.graded' depends on axioms: [propext]
+Rect.within (σ τ : Fin 4 → Fin 3) (x y : Rect.S) (h : Rect.rank x = Rect.rank y) : Rect.op σ x y = Rect.op τ x y
+'Rect.within' depends on axioms: [propext]
+Rect.denumerable : Layers.Denumerable Rect.S
+'Rect.denumerable' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rect.xorObstruction {A : Type} (m : A → A → A) (χ : A → Bool) (hom : ∀ (x y : A), χ (m x y) = (χ x ^^ χ y))
+  (xs : List A) (d : xs.Nodup) (full : ∀ (x : A), x ∈ xs) (odd : Rect.parity χ xs = true) : ¬Layers.HasCM m
+'Rect.xorObstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rect.noMiddle : ¬Layers.HasCM Rect.midOp
+'Rect.noMiddle' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rect.pullPush (out : Bool) (x : Rect.S) : Rect.pull out (Rect.push out x) = x
+'Rect.pullPush' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rect.pushPull (out : Bool) (x : Rect.S) : Rect.push out (Rect.pull out x) = x
+'Rect.pushPull' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rect.pushBij (out : Bool) : Function.Bijective (Rect.push out)
+'Rect.pushBij' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rect.pushProduct {σ : Fin 4 → Fin 3} (h : σ 0 = 0) (x : Rect.S) : Rect.op σ x (Rect.push false x) = Rect.push true x
+'Rect.pushProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rect.flipTwice (a i : Fin 3) : Rect.swap a (Rect.swap a i) = i
+'Rect.flipTwice' depends on axioms: [propext]
+Rect.twice (a : Fin 3) (x : Rect.S) : Rect.relabel a (Rect.relabel a x) = x
+'Rect.twice' depends on axioms: [propext]
+Rect.intertwine (a : Fin 3) (σ : Fin 4 → Fin 3) (x y : Rect.S) :
+  Rect.relabel a (Rect.op σ x y) = Rect.op (fun i => Rect.swap a (σ i)) (Rect.relabel a x) (Rect.relabel a y)
+'Rect.intertwine' depends on axioms: [propext]
+Rect.forwardBij (a : Fin 3) (out : Bool) : Function.Bijective (Rect.forward a out)
+'Rect.forwardBij' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rect.product (σ : Fin 4 → Fin 3) (x : Rect.S) : Rect.op σ x (Rect.forward (σ 0) false x) = Rect.forward (σ 0) true x
+'Rect.product' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rect.positive (σ : Fin 4 → Fin 3) : Layers.HasCM (Rect.op σ)
+'Rect.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rect.allLowerMaps (e : Rect.M → Nat) (h : ∀ (x y : Rect.M), e (Rect.midOp x y) = Rect.lowerOp (e x) (e y)) :
+  ∃ k, ∀ (m : Rect.M), e m = k
+'Rect.allLowerMaps' depends on axioms: [propext]
+Rect.anyConnections (d : Rect.T → Rect.M) (e : Rect.M → Nat) (v : Rect.T → Nat)
+  (h : ∀ (p q : Rect.T), d (Rect.upperOp p q) = Rect.midOp (d p) (d q)) : Layers.HasCM (Rect.joined d e v)
+'Rect.anyConnections' depends on axioms: [propext, Classical.choice, Quot.sound]
+Research.sameData {S : Type} {p q : S → S → S} {rank : S → Nat} (g : Layers.Graded p rank) (k : Layers.Graded q rank)
+  (r : Layers.Regular p) (s : Layers.Regular q) (w : ∀ (x y : S), rank x = rank y → p x y = q x y) :
+  Research.SameData p q rank
+'Research.sameData' depends on axioms: [propext, Classical.choice, Quot.sound]
+Research.rectangular :
+  ¬Layers.HasCM Rect.midOp ∧
+    ∀ (σ : Fin 4 → Fin 3),
+      Layers.Denumerable Rect.S ∧
+        Layers.Graded (Rect.op σ) Rect.rank ∧
+          Layers.Regular (Rect.op σ) ∧
+            Layers.NonInverse (Rect.op σ) ∧ ∃ f, Function.Bijective f ∧ Function.Bijective fun x => Rect.op σ x (f x)
+'Research.rectangular' depends on axioms: [propext, Classical.choice, Quot.sound]
+Research.finiteMiddle (σ : Fin 4 → Fin 4) :
+  Layers.Denumerable Small.S ∧
+    Layers.Graded (Small.op σ) Small.rank ∧
+      Layers.Regular (Small.op σ) ∧
+        Layers.NonInverse (Small.op σ) ∧
+          Layers.Lines (Small.op σ) Small.rank Small.row Small.col ∧
+            ((∃ f, Function.Bijective f ∧ Function.Bijective fun x => Small.op σ x (f x)) ↔ ∃ s t, σ s ≠ σ t)
+'Research.finiteMiddle' depends on axioms: [propext, Classical.choice, Quot.sound]
+Research.finiteTwins :
+  Research.SameData (Small.op id) (Small.op Small.bad) Small.rank ∧
+    Layers.HasCM (Small.op id) ∧ ¬Layers.HasCM (Small.op Small.bad)
+'Research.finiteTwins' depends on axioms: [propext, Classical.choice, Quot.sound]
+Research.classesInfinite (P : Nat → Nat → Prop) (a : Nat → Nat) (b : Nat → Nat → Nat) (h : Grid.Support P)
+  (c : Grid.Linked P a b) (x : Grid.S) :
+  ∃ u, Function.Injective u ∧ ∀ (n : Nat), Layers.D (Grid.op P a b) x (u n) ∧ Layers.J (Grid.op P a b) x (u n)
+'Research.classesInfinite' depends on axioms: [propext, Classical.choice, Quot.sound]
+Research.problem15_2_subclass (P : Nat → Nat → Prop) (a : Nat → Nat) (b : Nat → Nat → Nat)
+  (rows : ∀ (l : Nat), ∃ j, P l j) (cols : ∀ (j : Nat), ∃ l, P l j) (c : ∀ (m n t : Nat), P (b m n) (a t)) :
+  Layers.Denumerable Grid.S ∧
+    Layers.Regular (Grid.op P a b) ∧
+      Layers.NonInverse (Grid.op P a b) ∧
+        (∀ (x y z : Grid.S), Grid.op P a b (Grid.op P a b x y) z = Grid.op P a b x (Grid.op P a b y z)) ∧
+          Layers.Lines (Grid.op P a b) Grid.rank Grid.row Grid.col ∧
+            ((∃ f, Function.Bijective f ∧ Function.Bijective fun x => Grid.op P a b x (f x)) ↔
+              (∀ (n : Nat), ∃ l j, n < l ∧ n < j ∧ P l j) ∨
+                (∃ u,
+                    (∀ (i : Nat), (¬∃ t, a t = i) → ∀ (n : Nat), ∃ l, n < l ∧ P l (u i)) ∧
+                      ∀ (i j : Nat), (¬∃ t, a t = i) → (¬∃ t, a t = j) → u i = u j → i = j) ∨
+                  ∃ v,
+                    (∀ (m : Nat), (∀ (s t : Nat), b s t ≠ m) ∨ m = b 0 0 → ∀ (n : Nat), ∃ j, n < j ∧ P (v m) j) ∧
+                      ∀ (m n : Nat),
+                        (∀ (s t : Nat), b s t ≠ m) ∨ m = b 0 0 →
+                          (∀ (s t : Nat), b s t ≠ n) ∨ n = b 0 0 → v m = v n → m = n)
+'Research.problem15_2_subclass' depends on axioms: [propext, Classical.choice, Quot.sound]
+Research.sameGrid {P : Nat → Nat → Prop} {a a' : Nat → Nat} {b b' : Nat → Nat → Nat} (h : Grid.Support P)
+  (c : Grid.Linked P a b) (c' : Grid.Linked P a' b') : Research.SameData (Grid.op P a b) (Grid.op P a' b') Grid.rank
+'Research.sameGrid' depends on axioms: [propext, Classical.choice, Quot.sound]
+Research.crossTwins :
+  Research.SameData (Grid.op (Grid.Cross 1) id Grid.fixed) (Grid.op (Grid.Cross 1) Grid.constant Grid.fixed) Grid.rank ∧
+    Layers.HasCM (Grid.op (Grid.Cross 1) id Grid.fixed) ∧
+      ¬Layers.HasCM (Grid.op (Grid.Cross 1) Grid.constant Grid.fixed)
+'Research.crossTwins' depends on axioms: [propext, Classical.choice, Quot.sound]
+Research.sharpTwins (k : Nat) (hk : 0 < k) :
+  Research.SameData (Grid.op (Grid.Cross k) (Grid.shift k) Grid.fixed)
+      (Grid.op (Grid.Cross k) (Grid.shift (k + 1)) Grid.fixed) Grid.rank ∧
+    Layers.HasCM (Grid.op (Grid.Cross k) (Grid.shift k) Grid.fixed) ∧
+      ¬Layers.HasCM (Grid.op (Grid.Cross k) (Grid.shift (k + 1)) Grid.fixed)
+'Research.sharpTwins' depends on axioms: [propext, Classical.choice, Quot.sound]
+Research.imageBand (k m : Nat) :
+  (Function.Injective fun t => Grid.S.mid (Grid.shift m t) 0) ∧
+    (∀ (t u : Nat),
+        Grid.op (Grid.Cross k) (Grid.shift m) Grid.fixed (Grid.S.mid (Grid.shift m t) 0)
+            (Grid.S.mid (Grid.shift m u) 0) =
+          Grid.S.mid (Grid.shift m t) 0) ∧
+      ∀ (t i j : Nat), Grid.project (Grid.shift m) Grid.fixed (Grid.S.top t i j) = Grid.S.mid (Grid.shift m t) 0
+'Research.imageBand' depends on axioms: [propext, Classical.choice, Quot.sound]
+Research.twoThresholds (k m : Nat) (hk : 0 < k) :
+  (Layers.HasCM (Grid.op (Grid.Cross k) (Grid.shift m) Grid.fixed) ↔ m ≤ k) ∧
+    (Layers.HasCM (Grid.op (Grid.dual k) Grid.constant (Grid.tailMap m)) ↔ m + 1 ≤ k)
+'Research.twoThresholds' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0 seconds=1.45
+> lean -j1 -M7400 -DwarningAsError=true --run Replay.lean Main Common Green Grid Capacity CapacityCount Routing VerticalBase Spread Assembly VerticalPairs VerticalNeed Vertical RightFill Classification FiniteCase Coordinates FiniteIff Rect Main
+min free MiB=12079 peak sampled private MiB=3513
+MODULE Common 12
+AX Common _private.Common.0.Layers.codeLt._proof_1_1 #[Quot.sound, propext]
+THM Common _private.Common.0.Layers.codeLt._proof_1_1 #[Quot.sound, propext]
+AX Common Function.Bijective #[]
+AX Common Layers.NonInverse #[]
+AX Common Layers.Denumerable #[]
+AX Common Layers.codeInjective._proof_1_1 #[Quot.sound, propext]
+THM Common Layers.codeInjective._proof_1_1 #[Quot.sound, propext]
+AX Common Layers.Mutual #[]
+AX Common Layers.HasCM #[]
+AX Common _private.Common.0.Layers.codeLt #[Quot.sound, propext]
+THM Common _private.Common.0.Layers.codeLt #[Quot.sound, propext]
+AX Common Layers.codeInjective._proof_1_2 #[Quot.sound, propext]
+THM Common Layers.codeInjective._proof_1_2 #[Quot.sound, propext]
+AX Common Layers.Regular #[]
+AX Common Layers.code #[]
+AX Common Layers.codeInjective #[Quot.sound, propext]
+THM Common Layers.codeInjective #[Quot.sound, propext]
+MODULE Green 49
+AX Green Layers.L #[]
+AX Green Layers.H #[]
+AX Green Layers.Graded.bound #[]
+THM Green Layers.Graded.bound #[]
+AX Green Layers.LocalUnits #[]
+AX Green Layers.unitsOfRegular #[Quot.sound, propext]
+THM Green Layers.unitsOfRegular #[Quot.sound, propext]
+AX Green Layers.leftRank #[propext]
+THM Green Layers.leftRank #[propext]
+AX Green Layers.Graded.mk #[]
+AX Green Layers.unitsOfRegular._proof_1_1 #[Quot.sound, propext]
+THM Green Layers.unitsOfRegular._proof_1_1 #[Quot.sound, propext]
+AX Green Layers.jIff #[Quot.sound, propext]
+THM Green Layers.jIff #[Quot.sound, propext]
+AX Green Layers.Graded.casesOn #[]
+AX Green Layers.rightRank #[propext]
+THM Green Layers.rightRank #[propext]
+AX Green Layers.Graded.assoc #[]
+THM Green Layers.Graded.assoc #[]
+AX Green Layers.factorOp #[Quot.sound, Classical.choice, propext]
+AX Green Layers.jLeIff #[Quot.sound, propext]
+THM Green Layers.jLeIff #[Quot.sound, propext]
+AX Green Layers.rightIdeal #[]
+AX Green Layers.rightTrans #[]
+THM Green Layers.rightTrans #[]
+AX Green Layers.idealIff #[Quot.sound, propext]
+THM Green Layers.idealIff #[Quot.sound, propext]
+AX Green Layers.leftIdeal #[]
+AX Green Layers.cellsSymm #[]
+THM Green Layers.cellsSymm #[]
+AX Green Layers.sameCellsOfEqual #[]
+THM Green Layers.sameCellsOfEqual #[]
+AX Green Layers.rightLocal #[Quot.sound, propext]
+THM Green Layers.rightLocal #[Quot.sound, propext]
+AX Green Layers.JFiber #[]
+AX Green Layers.Graded.recOn #[]
+AX Green Layers.idealsAgree #[Quot.sound, propext]
+THM Green Layers.idealsAgree #[Quot.sound, propext]
+AX Green Layers.Graded.rec #[]
+AX Green Layers.Graded.generate #[]
+THM Green Layers.Graded.generate #[]
+AX Green Layers.factorsAgree #[Quot.sound, Classical.choice, propext]
+THM Green Layers.factorsAgree #[Quot.sound, Classical.choice, propext]
+AX Green Layers.factorEq #[Quot.sound, Classical.choice, propext]
+THM Green Layers.factorEq #[Quot.sound, Classical.choice, propext]
+AX Green Layers.leftTrans #[]
+THM Green Layers.leftTrans #[]
+AX Green Layers.ideal #[]
+AX Green Layers.leftLocal #[Quot.sound, propext]
+THM Green Layers.leftLocal #[Quot.sound, propext]
+AX Green Layers.unitsOfRegular._proof_1_2 #[Quot.sound, propext]
+THM Green Layers.unitsOfRegular._proof_1_2 #[Quot.sound, propext]
+AX Green Layers.gradedMin #[]
+THM Green Layers.gradedMin #[]
+AX Green Layers.Graded #[]
+AX Green Layers.J #[]
+AX Green Layers.JLe #[]
+AX Green Layers.greenAgree #[Quot.sound, propext]
+THM Green Layers.greenAgree #[Quot.sound, propext]
+AX Green Layers.factorOp.eq_1 #[Quot.sound, Classical.choice, propext]
+THM Green Layers.factorOp.eq_1 #[Quot.sound, Classical.choice, propext]
+AX Green Layers.leftLocal._proof_1_1 #[Quot.sound, propext]
+THM Green Layers.leftLocal._proof_1_1 #[Quot.sound, propext]
+AX Green Layers.Graded.mk._flat_ctor #[]
+AX Green Layers.R #[]
+AX Green Layers.lIff #[Quot.sound, propext]
+THM Green Layers.lIff #[Quot.sound, propext]
+AX Green Layers.lTransfer #[Quot.sound, propext]
+THM Green Layers.lTransfer #[Quot.sound, propext]
+AX Green Layers.SameCells #[]
+AX Green Layers.D #[]
+AX Green Layers.idealIff._proof_1_1 #[Quot.sound, propext]
+THM Green Layers.idealIff._proof_1_1 #[Quot.sound, propext]
+AX Green Layers.rIff #[Quot.sound, propext]
+THM Green Layers.rIff #[Quot.sound, propext]
+AX Green Layers.rightLocal._proof_1_1 #[Quot.sound, propext]
+THM Green Layers.rightLocal._proof_1_1 #[Quot.sound, propext]
+AX Green Layers.rTransfer #[Quot.sound, propext]
+THM Green Layers.rTransfer #[Quot.sound, propext]
+MODULE Grid 123
+AX Grid Grid.op.match_1 #[]
+AX Grid Grid.assoc._proof_1_25 #[Quot.sound, Classical.choice, propext]
+THM Grid Grid.assoc._proof_1_25 #[Quot.sound, Classical.choice, propext]
+AX Grid Grid.countablyInfinite._proof_1_7 #[propext]
+THM Grid Grid.countablyInfinite._proof_1_7 #[propext]
+AX Grid Grid.S.mid.injEq #[propext]
+THM Grid Grid.S.mid.injEq #[propext]
+AX Grid Grid.S._sizeOf_1 #[]
+AX Grid Grid.op.eq_3 #[Quot.sound, Classical.choice, propext]
+THM Grid Grid.op.eq_3 #[Quot.sound, Classical.choice, propext]
+AX Grid Grid.S._sizeOf_inst #[]
+AX Grid Grid.S.top.inj #[]
+THM Grid Grid.S.top.inj #[]
+AX Grid Grid.S.ctorIdx #[]
+AX Grid Grid.encode.eq_3 #[]
+THM Grid Grid.encode.eq_3 #[]
+AX Grid Grid.project.eq_3 #[]
+THM Grid Grid.project.eq_3 #[]
+AX Grid Grid.S.mid #[]
+AX Grid Grid.S.bot.sizeOf_spec #[]
+THM Grid Grid.S.bot.sizeOf_spec #[]
+AX Grid Grid.rank.eq_2 #[]
+THM Grid Grid.rank.eq_2 #[]
+AX Grid Grid.S.mid.inj #[]
+THM Grid Grid.S.mid.inj #[]
+AX Grid Grid.regular #[Quot.sound, Classical.choice, propext]
+THM Grid Grid.regular #[Quot.sound, Classical.choice, propext]
+AX Grid Grid.Support.mk #[]
+AX Grid Grid.op.eq_1 #[Quot.sound, Classical.choice, propext]
+THM Grid Grid.op.eq_1 #[Quot.sound, Classical.choice, propext]
+AX Grid Grid.encode.eq_2 #[]
+THM Grid Grid.encode.eq_2 #[]
+AX Grid Grid.op.match_1.congr_eq_1 #[]
+THM Grid Grid.op.match_1.congr_eq_1 #[]
+AX Grid Grid.project.eq_2 #[]
+THM Grid Grid.project.eq_2 #[]
+AX Grid Grid.Omits #[]
+AX Grid Grid.S.casesOn #[]
+AX Grid Grid.Support.casesOn #[]
+AX Grid Grid.S.top.injEq #[propext]
+THM Grid Grid.S.top.injEq #[propext]
+AX Grid Grid.countablyInfinite._proof_1_5 #[propext]
+THM Grid Grid.countablyInfinite._proof_1_5 #[propext]
+AX Grid Grid.Support.rows #[]
+THM Grid Grid.Support.rows #[]
+AX Grid Grid.S.bot.inj #[]
+THM Grid Grid.S.bot.inj #[]
+AX Grid Grid.connection._proof_1_18 #[Quot.sound, Classical.choice, propext]
+THM Grid Grid.connection._proof_1_18 #[Quot.sound, Classical.choice, propext]
+AX Grid Grid.graded._proof_1_16 #[Quot.sound, Classical.choice, propext]
+THM Grid Grid.graded._proof_1_16 #[Quot.sound, Classical.choice, propext]
+AX Grid Grid.S.rec #[]
+AX Grid _private.Grid.0.Grid.op.match_1.splitter #[]
+AX Grid Grid.S.noConfusionType #[]
+AX Grid Grid.countablyInfinite._proof_1_6 #[propext]
+THM Grid Grid.countablyInfinite._proof_1_6 #[propext]
+AX Grid _private.Grid.0.Grid.encode.match_1.eq_1 #[]
+THM Grid _private.Grid.0.Grid.encode.match_1.eq_1 #[]
+AX Grid Grid.assoc._proof_1_20 #[Quot.sound, Classical.choice, propext]
+THM Grid Grid.assoc._proof_1_20 #[Quot.sound, Classical.choice, propext]
+AX Grid Grid.connection._proof_1_19 #[Quot.sound, Classical.choice, propext]
+THM Grid Grid.connection._proof_1_19 #[Quot.sound, Classical.choice, propext]
+AX Grid Grid.encode.match_1.congr_eq_1 #[]
+THM Grid Grid.encode.match_1.congr_eq_1 #[]
+AX Grid Grid.countablyInfinite._proof_1_8 #[Quot.sound, Classical.choice, propext]
+THM Grid Grid.countablyInfinite._proof_1_8 #[Quot.sound, Classical.choice, propext]
+AX Grid Grid.S.bot.injEq #[propext]
+THM Grid Grid.S.bot.injEq #[propext]
+AX Grid _private.Grid.0.Grid.op.match_1.eq_4 #[]
+THM Grid _private.Grid.0.Grid.op.match_1.eq_4 #[]
+AX Grid _private.Grid.0.Grid.op.match_1.eq_8 #[]
+THM Grid _private.Grid.0.Grid.op.match_1.eq_8 #[]
+AX Grid Grid.graded #[Quot.sound, Classical.choice, propext]
+THM Grid Grid.graded #[Quot.sound, Classical.choice, propext]
+AX Grid Grid.rank #[]
+AX Grid Grid.countablyInfinite._proof_1_10 #[propext]
+THM Grid Grid.countablyInfinite._proof_1_10 #[propext]
+AX Grid _private.Grid.0.Grid.op.match_1.eq_6 #[]
+THM Grid _private.Grid.0.Grid.op.match_1.eq_6 #[]
+AX Grid Grid.encode.match_1.congr_eq_3 #[]
+THM Grid Grid.encode.match_1.congr_eq_3 #[]
+AX Grid Grid.S.top #[]
+AX Grid Grid.countablyInfinite._proof_1_12 #[Quot.sound, Classical.choice, propext]
+THM Grid Grid.countablyInfinite._proof_1_12 #[Quot.sound, Classical.choice, propext]
+AX Grid Grid.assoc._proof_1_15 #[Quot.sound, Classical.choice, propext]
+THM Grid Grid.assoc._proof_1_15 #[Quot.sound, Classical.choice, propext]
+AX Grid Grid.op.eq_6 #[Quot.sound, Classical.choice, propext]
+THM Grid Grid.op.eq_6 #[Quot.sound, Classical.choice, propext]
+AX Grid Grid.graded._proof_1_18 #[Quot.sound, Classical.choice, propext]
+THM Grid Grid.graded._proof_1_18 #[Quot.sound, Classical.choice, propext]
+AX Grid Grid.countablyInfinite._proof_1_9 #[propext]
+THM Grid Grid.countablyInfinite._proof_1_9 #[propext]
+AX Grid _private.Grid.0.Grid.encode.match_1.splitter #[]
+AX Grid Grid.connection._proof_1_16 #[Quot.sound, Classical.choice, propext]
+THM Grid Grid.connection._proof_1_16 #[Quot.sound, Classical.choice, propext]
+AX Grid _private.Grid.0.Grid.op.match_1.eq_1 #[]
+THM Grid _private.Grid.0.Grid.op.match_1.eq_1 #[]
+AX Grid Grid.S.mid.sizeOf_spec #[]
+THM Grid Grid.S.mid.sizeOf_spec #[]
+AX Grid Grid.op.match_1.congr_eq_7 #[]
+THM Grid Grid.op.match_1.congr_eq_7 #[]
+AX Grid Grid.rank.eq_3 #[]
+THM Grid Grid.rank.eq_3 #[]
+AX Grid Grid.nonInverse #[Quot.sound, Classical.choice, propext]
+THM Grid Grid.nonInverse #[Quot.sound, Classical.choice, propext]
+AX Grid Grid.assoc._proof_1_23 #[Quot.sound, Classical.choice, propext]
+THM Grid Grid.assoc._proof_1_23 #[Quot.sound, Classical.choice, propext]
+AX Grid Grid.Support.recOn #[]
+AX Grid _private.Grid.0.Grid.op.match_1.eq_5 #[]
+THM Grid _private.Grid.0.Grid.op.match_1.eq_5 #[]
+AX Grid Grid.encode.match_1 #[]
+AX Grid Grid.assoc._proof_1_18 #[Quot.sound, Classical.choice, propext]
+THM Grid Grid.assoc._proof_1_18 #[Quot.sound, Classical.choice, propext]
+AX Grid Grid.S #[]
+AX Grid Grid.Support.rec #[]
+AX Grid Grid.op.match_1.congr_eq_5 #[]
+THM Grid Grid.op.match_1.congr_eq_5 #[]
+AX Grid Grid.Linked.eq_1 #[]
+THM Grid Grid.Linked.eq_1 #[]
+AX Grid _private.Grid.0.Grid.op.match_1.eq_2 #[]
+THM Grid _private.Grid.0.Grid.op.match_1.eq_2 #[]
+AX Grid Grid.S.bot.noConfusion #[]
+AX Grid Grid.base.eq_1 #[]
+THM Grid Grid.base.eq_1 #[]
+AX Grid Grid.assoc #[Quot.sound, Classical.choice, propext]
+THM Grid Grid.assoc #[Quot.sound, Classical.choice, propext]
+AX Grid Grid.op.match_1.congr_eq_6 #[]
+THM Grid Grid.op.match_1.congr_eq_6 #[]
+AX Grid Grid.project.eq_1 #[]
+THM Grid Grid.project.eq_1 #[]
+AX Grid Grid.op.eq_2 #[Quot.sound, Classical.choice, propext]
+THM Grid Grid.op.eq_2 #[Quot.sound, Classical.choice, propext]
+AX Grid Grid.encode.eq_1 #[]
+THM Grid Grid.encode.eq_1 #[]
+AX Grid Grid.op.match_1.congr_eq_3 #[]
+THM Grid Grid.op.match_1.congr_eq_3 #[]
+AX Grid Grid.project #[]
+AX Grid Grid.encode #[]
+AX Grid Grid.countablyInfinite #[Quot.sound, Classical.choice, propext]
+THM Grid Grid.countablyInfinite #[Quot.sound, Classical.choice, propext]
+AX Grid Grid.assoc._proof_1_17 #[Quot.sound, Classical.choice, propext]
+THM Grid Grid.assoc._proof_1_17 #[Quot.sound, Classical.choice, propext]
+AX Grid Grid.S.mid.noConfusion #[]
+AX Grid Grid.countablyInfinite._proof_1_4 #[Quot.sound, Classical.choice, propext]
+THM Grid Grid.countablyInfinite._proof_1_4 #[Quot.sound, Classical.choice, propext]
+AX Grid Grid.rank.eq_1 #[]
+THM Grid Grid.rank.eq_1 #[]
+AX Grid Grid.Support #[]
+AX Grid Grid.connection #[Quot.sound, Classical.choice, propext]
+THM Grid Grid.connection #[Quot.sound, Classical.choice, propext]
+AX Grid Grid.encode.match_1.congr_eq_2 #[]
+THM Grid Grid.encode.match_1.congr_eq_2 #[]
+AX Grid Grid.base #[]
+AX Grid Grid.assoc._proof_1_19 #[Quot.sound, Classical.choice, propext]
+THM Grid Grid.assoc._proof_1_19 #[Quot.sound, Classical.choice, propext]
+AX Grid Grid.connection._proof_1_20 #[Quot.sound, Classical.choice, propext]
+THM Grid Grid.connection._proof_1_20 #[Quot.sound, Classical.choice, propext]
+AX Grid Grid.Linked #[]
+AX Grid _private.Grid.0.Grid.op.match_1.eq_3 #[]
+THM Grid _private.Grid.0.Grid.op.match_1.eq_3 #[]
+AX Grid Grid.assoc._proof_1_14 #[Quot.sound, Classical.choice, propext]
+THM Grid Grid.assoc._proof_1_14 #[Quot.sound, Classical.choice, propext]
+AX Grid Grid.graded._proof_1_17 #[Quot.sound, Classical.choice, propext]
+THM Grid Grid.graded._proof_1_17 #[Quot.sound, Classical.choice, propext]
+AX Grid Grid.sameLevel #[Quot.sound, Classical.choice, propext]
+THM Grid Grid.sameLevel #[Quot.sound, Classical.choice, propext]
+AX Grid Grid.assoc._proof_1_26 #[Quot.sound, Classical.choice, propext]
+THM Grid Grid.assoc._proof_1_26 #[Quot.sound, Classical.choice, propext]
+AX Grid Grid.Support.mk._flat_ctor #[]
+AX Grid Grid.countablyInfinite._proof_1_11 #[propext]
+THM Grid Grid.countablyInfinite._proof_1_11 #[propext]
+AX Grid Grid.op.eq_4 #[Quot.sound, Classical.choice, propext]
+THM Grid Grid.op.eq_4 #[Quot.sound, Classical.choice, propext]
+AX Grid Grid.S.top.noConfusion #[]
+AX Grid _private.Grid.0.Grid.encode.match_1.eq_2 #[]
+THM Grid _private.Grid.0.Grid.encode.match_1.eq_2 #[]
+AX Grid Grid.op.eq_8 #[Quot.sound, Classical.choice, propext]
+THM Grid Grid.op.eq_8 #[Quot.sound, Classical.choice, propext]
+AX Grid Grid.op.match_1.congr_eq_8 #[]
+THM Grid Grid.op.match_1.congr_eq_8 #[]
+AX Grid Grid.assoc._proof_1_16 #[Quot.sound, Classical.choice, propext]
+THM Grid Grid.assoc._proof_1_16 #[Quot.sound, Classical.choice, propext]
+AX Grid Grid.Support.cols #[]
+THM Grid Grid.Support.cols #[]
+AX Grid _private.Grid.0.Grid.op.match_1.eq_9 #[]
+THM Grid _private.Grid.0.Grid.op.match_1.eq_9 #[]
+AX Grid Grid.S.recOn #[]
+AX Grid _private.Grid.0.Grid.op.match_1.eq_7 #[]
+THM Grid _private.Grid.0.Grid.op.match_1.eq_7 #[]
+AX Grid Grid.assoc._proof_1_21 #[Quot.sound, Classical.choice, propext]
+THM Grid Grid.assoc._proof_1_21 #[Quot.sound, Classical.choice, propext]
+AX Grid Grid.op.match_1.congr_eq_4 #[]
+THM Grid Grid.op.match_1.congr_eq_4 #[]
+AX Grid Grid.op.eq_7 #[Quot.sound, Classical.choice, propext]
+THM Grid Grid.op.eq_7 #[Quot.sound, Classical.choice, propext]
+AX Grid Grid.op.eq_9 #[Quot.sound, Classical.choice, propext]
+THM Grid Grid.op.eq_9 #[Quot.sound, Classical.choice, propext]
+AX Grid _private.Grid.0.Grid.encode.match_1.eq_3 #[]
+THM Grid _private.Grid.0.Grid.encode.match_1.eq_3 #[]
+AX Grid Grid.op.match_1.congr_eq_2 #[]
+THM Grid Grid.op.match_1.congr_eq_2 #[]
+AX Grid Grid.S.bot #[]
+AX Grid Grid.S.noConfusion #[]
+AX Grid Grid.op.eq_5 #[Quot.sound, Classical.choice, propext]
+THM Grid Grid.op.eq_5 #[Quot.sound, Classical.choice, propext]
+AX Grid Grid.assoc._proof_1_24 #[Quot.sound, Classical.choice, propext]
+THM Grid Grid.assoc._proof_1_24 #[Quot.sound, Classical.choice, propext]
+AX Grid Grid.assoc._proof_1_22 #[Quot.sound, Classical.choice, propext]
+THM Grid Grid.assoc._proof_1_22 #[Quot.sound, Classical.choice, propext]
+AX Grid Grid.op.match_1.congr_eq_9 #[]
+THM Grid Grid.op.match_1.congr_eq_9 #[]
+AX Grid Grid.S.top.sizeOf_spec #[]
+THM Grid Grid.S.top.sizeOf_spec #[]
+AX Grid Grid.op #[Quot.sound, Classical.choice, propext]
+MODULE Capacity 33
+AX Capacity Grid.forcedBottom #[Quot.sound, Classical.choice, propext]
+THM Capacity Grid.forcedBottom #[Quot.sound, Classical.choice, propext]
+AX Capacity Grid.slice._proof_1_1 #[Quot.sound, Classical.choice, propext]
+THM Capacity Grid.slice._proof_1_1 #[Quot.sound, Classical.choice, propext]
+AX Capacity Grid.narrow #[Quot.sound, Classical.choice, propext]
+THM Capacity Grid.narrow #[Quot.sound, Classical.choice, propext]
+AX Capacity Grid.necessary #[Quot.sound, Classical.choice, propext]
+THM Capacity Grid.necessary #[Quot.sound, Classical.choice, propext]
+AX Capacity Grid.finiteBound #[Quot.sound, propext]
+THM Capacity Grid.finiteBound #[Quot.sound, propext]
+AX Capacity Grid.finiteBound._proof_1_1 #[Quot.sound, propext]
+THM Capacity Grid.finiteBound._proof_1_1 #[Quot.sound, propext]
+AX Capacity Grid.preimage._proof_1_3 #[Quot.sound, Classical.choice, propext]
+THM Capacity Grid.preimage._proof_1_3 #[Quot.sound, Classical.choice, propext]
+AX Capacity Grid.Capacity #[]
+AX Capacity Grid.preimage._proof_1_2 #[Quot.sound, Classical.choice, propext]
+THM Capacity Grid.preimage._proof_1_2 #[Quot.sound, Classical.choice, propext]
+AX Capacity Grid.preimage #[Quot.sound, Classical.choice, propext]
+THM Capacity Grid.preimage #[Quot.sound, Classical.choice, propext]
+AX Capacity Grid.suffix.match_1 #[]
+AX Capacity Grid.swap.eq_1 #[]
+THM Capacity Grid.swap.eq_1 #[]
+AX Capacity Grid.Wide #[]
+AX Capacity Grid.swap #[]
+AX Capacity Grid.swapBij #[Quot.sound, Classical.choice, propext]
+THM Capacity Grid.swapBij #[Quot.sound, Classical.choice, propext]
+AX Capacity Grid.finiteSlots._proof_1_2 #[Quot.sound, propext]
+THM Capacity Grid.finiteSlots._proof_1_2 #[Quot.sound, propext]
+AX Capacity Grid.finiteSlots._proof_1_3 #[Quot.sound, propext]
+THM Capacity Grid.finiteSlots._proof_1_3 #[Quot.sound, propext]
+AX Capacity Grid.finiteSlots #[Quot.sound, Classical.choice, propext]
+THM Capacity Grid.finiteSlots #[Quot.sound, Classical.choice, propext]
+AX Capacity Grid.slice._proof_1_4 #[Quot.sound, Classical.choice, propext]
+THM Capacity Grid.slice._proof_1_4 #[Quot.sound, Classical.choice, propext]
+AX Capacity Grid.necessary._proof_1_1 #[Quot.sound, Classical.choice, propext]
+THM Capacity Grid.necessary._proof_1_1 #[Quot.sound, Classical.choice, propext]
+AX Capacity Grid.Miss.eq_1 #[]
+THM Capacity Grid.Miss.eq_1 #[]
+AX Capacity Grid.finiteBound._proof_1_2 #[Quot.sound, propext]
+THM Capacity Grid.finiteBound._proof_1_2 #[Quot.sound, propext]
+AX Capacity Grid.Miss #[]
+AX Capacity Grid.finiteSlots._proof_1_4 #[Quot.sound, propext]
+THM Capacity Grid.finiteSlots._proof_1_4 #[Quot.sound, propext]
+AX Capacity Grid.suffix #[]
+AX Capacity Grid.Deep #[]
+AX Capacity Grid.slice._proof_1_2 #[Quot.sound, Classical.choice, propext]
+THM Capacity Grid.slice._proof_1_2 #[Quot.sound, Classical.choice, propext]
+AX Capacity Grid.slice._proof_1_3 #[Quot.sound, Classical.choice, propext]
+THM Capacity Grid.slice._proof_1_3 #[Quot.sound, Classical.choice, propext]
+AX Capacity Grid.slice #[Quot.sound, Classical.choice, propext]
+THM Capacity Grid.slice #[Quot.sound, Classical.choice, propext]
+AX Capacity Grid.narrow._proof_1_1 #[Quot.sound, propext]
+THM Capacity Grid.narrow._proof_1_1 #[Quot.sound, propext]
+AX Capacity Grid.narrow._proof_1_2 #[Quot.sound, Classical.choice, propext]
+THM Capacity Grid.narrow._proof_1_2 #[Quot.sound, Classical.choice, propext]
+AX Capacity Grid.swapBij._proof_1_1 #[Quot.sound, Classical.choice, propext]
+THM Capacity Grid.swapBij._proof_1_1 #[Quot.sound, Classical.choice, propext]
+AX Capacity Grid.preimage._proof_1_4 #[Quot.sound, Classical.choice, propext]
+THM Capacity Grid.preimage._proof_1_4 #[Quot.sound, Classical.choice, propext]
+MODULE CapacityCount 31
+AX CapacityCount Grid.extendPrefix #[Quot.sound, Classical.choice, propext]
+THM CapacityCount Grid.extendPrefix #[Quot.sound, Classical.choice, propext]
+AX CapacityCount Grid.sizeBound #[Quot.sound, Classical.choice, propext]
+THM CapacityCount Grid.sizeBound #[Quot.sound, Classical.choice, propext]
+AX CapacityCount Grid.crossSucc #[Quot.sound, Classical.choice, propext]
+THM CapacityCount Grid.crossSucc #[Quot.sound, Classical.choice, propext]
+AX CapacityCount Grid.crossZero.match_1_1 #[]
+AX CapacityCount Grid.capacityIff._proof_1_1 #[Quot.sound, propext]
+THM CapacityCount Grid.capacityIff._proof_1_1 #[Quot.sound, propext]
+AX CapacityCount Grid.crossZero._proof_1_4 #[Quot.sound, propext]
+THM CapacityCount Grid.crossZero._proof_1_4 #[Quot.sound, propext]
+AX CapacityCount Grid.shift #[]
+AX CapacityCount Grid.sizeBound._proof_1_4 #[Quot.sound, propext]
+THM CapacityCount Grid.sizeBound._proof_1_4 #[Quot.sound, propext]
+AX CapacityCount Grid.Fits #[]
+AX CapacityCount Grid.crossNarrow._proof_1_1 #[Quot.sound, propext]
+THM CapacityCount Grid.crossNarrow._proof_1_1 #[Quot.sound, propext]
+AX CapacityCount Grid.crossZero._proof_1_3 #[Quot.sound, propext]
+THM CapacityCount Grid.crossZero._proof_1_3 #[Quot.sound, propext]
+AX CapacityCount Grid.crossNarrow #[Quot.sound, propext]
+THM CapacityCount Grid.crossNarrow #[Quot.sound, propext]
+AX CapacityCount Grid.shiftMiss._proof_1_1 #[Quot.sound, propext]
+THM CapacityCount Grid.shiftMiss._proof_1_1 #[Quot.sound, propext]
+AX CapacityCount Grid.crossDeep #[]
+THM CapacityCount Grid.crossDeep #[]
+AX CapacityCount Grid.sizeBound._proof_1_6 #[Quot.sound, propext]
+THM CapacityCount Grid.sizeBound._proof_1_6 #[Quot.sound, propext]
+AX CapacityCount Grid.crossTwo #[Quot.sound, Classical.choice, propext]
+THM CapacityCount Grid.crossTwo #[Quot.sound, Classical.choice, propext]
+AX CapacityCount Grid.crossId #[Quot.sound, Classical.choice, propext]
+THM CapacityCount Grid.crossId #[Quot.sound, Classical.choice, propext]
+AX CapacityCount Grid.crossZero._proof_1_5 #[Quot.sound, propext]
+THM CapacityCount Grid.crossZero._proof_1_5 #[Quot.sound, propext]
+AX CapacityCount Grid.sizeBound._proof_1_5 #[Quot.sound, propext]
+THM CapacityCount Grid.sizeBound._proof_1_5 #[Quot.sound, propext]
+AX CapacityCount Grid.crossZero._proof_1_6 #[Quot.sound, propext]
+THM CapacityCount Grid.crossZero._proof_1_6 #[Quot.sound, propext]
+AX CapacityCount Grid.capacityIff #[Quot.sound, Classical.choice, propext]
+THM CapacityCount Grid.capacityIff #[Quot.sound, Classical.choice, propext]
+AX CapacityCount Grid.extendPrefix._proof_1_1 #[Quot.sound, propext]
+THM CapacityCount Grid.extendPrefix._proof_1_1 #[Quot.sound, propext]
+AX CapacityCount Grid.shiftMiss #[Quot.sound, propext]
+THM CapacityCount Grid.shiftMiss #[Quot.sound, propext]
+AX CapacityCount Grid.sizeBound._proof_1_1 #[Quot.sound, propext]
+THM CapacityCount Grid.sizeBound._proof_1_1 #[Quot.sound, propext]
+AX CapacityCount Grid.Cross #[]
+AX CapacityCount Grid.threshold #[Quot.sound, Classical.choice, propext]
+THM CapacityCount Grid.threshold #[Quot.sound, Classical.choice, propext]
+AX CapacityCount Grid.crossZero #[Quot.sound, Classical.choice, propext]
+THM CapacityCount Grid.crossZero #[Quot.sound, Classical.choice, propext]
+AX CapacityCount Grid.sizeBound._proof_1_3 #[Quot.sound, propext]
+THM CapacityCount Grid.sizeBound._proof_1_3 #[Quot.sound, propext]
+AX CapacityCount Grid.sizeBound._proof_1_2 #[Quot.sound, propext]
+THM CapacityCount Grid.sizeBound._proof_1_2 #[Quot.sound, propext]
+AX CapacityCount Grid.crossSupport #[]
+THM CapacityCount Grid.crossSupport #[]
+AX CapacityCount Grid.extendPrefix._proof_1_2 #[Quot.sound, propext]
+THM CapacityCount Grid.extendPrefix._proof_1_2 #[Quot.sound, propext]
+MODULE Routing 25
+AX Routing Route.Good.row #[]
+THM Routing Route.Good.row #[]
+AX Routing Route.insertGood._proof_1_1 #[Quot.sound, Classical.choice, propext]
+THM Routing Route.insertGood._proof_1_1 #[Quot.sound, Classical.choice, propext]
+AX Routing Route.Good.bounded #[]
+THM Routing Route.Good.bounded #[]
+AX Routing Route.Ext #[]
+AX Routing Route.Graph #[]
+AX Routing Route.history #[Quot.sound, Classical.choice, propext]
+THM Routing Route.history #[Quot.sound, Classical.choice, propext]
+AX Routing Route.Good.rec #[]
+AX Routing Route.Good.mk #[]
+AX Routing Route.Good.mk._flat_ctor #[]
+AX Routing Route.Good.ok #[]
+THM Routing Route.Good.ok #[]
+AX Routing Route.Good.lab #[]
+THM Routing Route.Good.lab #[]
+AX Routing Route.decode #[Quot.sound, Classical.choice, propext]
+AX Routing Route.Good.col #[]
+THM Routing Route.Good.col #[]
+AX Routing Route.insertGood #[Quot.sound, Classical.choice, propext]
+THM Routing Route.insertGood #[Quot.sound, Classical.choice, propext]
+AX Routing Route.fillRow #[Quot.sound, Classical.choice, propext]
+THM Routing Route.fillRow #[Quot.sound, Classical.choice, propext]
+AX Routing Route.Good.casesOn #[]
+AX Routing Route.decodeCode #[Quot.sound, Classical.choice, propext]
+THM Routing Route.decodeCode #[Quot.sound, Classical.choice, propext]
+AX Routing Route.extendBoth #[Quot.sound, Classical.choice, propext]
+THM Routing Route.extendBoth #[Quot.sound, Classical.choice, propext]
+AX Routing Route.fillCol #[Quot.sound, Classical.choice, propext]
+THM Routing Route.fillCol #[Quot.sound, Classical.choice, propext]
+AX Routing Route.insertEdge #[]
+AX Routing Route.Covers #[]
+AX Routing Route.Good #[]
+AX Routing Route.insertGood._proof_1_2 #[Quot.sound, Classical.choice, propext]
+THM Routing Route.insertGood._proof_1_2 #[Quot.sound, Classical.choice, propext]
+AX Routing Route.Good.recOn #[]
+AX Routing Route.infiniteRoute #[Quot.sound, Classical.choice, propext]
+THM Routing Route.infiniteRoute #[Quot.sound, Classical.choice, propext]
+MODULE VerticalBase 5
+AX VerticalBase Grid.Rich #[]
+AX VerticalBase Grid.Vertical #[]
+AX VerticalBase Grid.Gap #[]
+AX VerticalBase Grid.Extra #[]
+AX VerticalBase Grid.Key #[]
+MODULE Spread 3
+AX Spread Grid.spread #[Quot.sound, Classical.choice, propext]
+THM Spread Grid.spread #[Quot.sound, Classical.choice, propext]
+AX Spread Grid.spread._proof_1_1 #[Quot.sound, propext]
+THM Spread Grid.spread._proof_1_1 #[Quot.sound, propext]
+AX Spread Grid.spread._proof_1_2 #[Quot.sound, propext]
+THM Spread Grid.spread._proof_1_2 #[Quot.sound, propext]
+MODULE Assembly 33
+AX Assembly Grid.leftBij._proof_1_6 #[Quot.sound, Classical.choice, propext]
+THM Assembly Grid.leftBij._proof_1_6 #[Quot.sound, Classical.choice, propext]
+AX Assembly Grid.pick #[Classical.choice]
+THM Assembly Grid.pick #[Classical.choice]
+AX Assembly Grid.left #[Quot.sound, Classical.choice, propext]
+AX Assembly Grid.right.eq_3 #[]
+THM Assembly Grid.right.eq_3 #[]
+AX Assembly Grid.leftBij._proof_1_5 #[Quot.sound, Classical.choice, propext]
+THM Assembly Grid.leftBij._proof_1_5 #[Quot.sound, Classical.choice, propext]
+AX Assembly Grid.right.eq_2 #[]
+THM Assembly Grid.right.eq_2 #[]
+AX Assembly Grid.criterion #[Quot.sound, Classical.choice, propext]
+THM Assembly Grid.criterion #[Quot.sound, Classical.choice, propext]
+AX Assembly Grid.requestInj #[Quot.sound, Classical.choice, propext]
+THM Assembly Grid.requestInj #[Quot.sound, Classical.choice, propext]
+AX Assembly Grid.leftBij #[Quot.sound, Classical.choice, propext]
+THM Assembly Grid.leftBij #[Quot.sound, Classical.choice, propext]
+AX Assembly Grid.leftBij._proof_1_7 #[Quot.sound, Classical.choice, propext]
+THM Assembly Grid.leftBij._proof_1_7 #[Quot.sound, Classical.choice, propext]
+AX Assembly Grid.left.match_1 #[]
+AX Assembly Grid.assemble #[Quot.sound, Classical.choice]
+THM Assembly Grid.assemble #[Quot.sound, Classical.choice]
+AX Assembly Grid.spareTop #[Quot.sound, Classical.choice, propext]
+THM Assembly Grid.spareTop #[Quot.sound, Classical.choice, propext]
+AX Assembly Grid.rightBij #[propext]
+THM Assembly Grid.rightBij #[propext]
+AX Assembly Grid.spareTop._proof_1_5 #[Quot.sound, Classical.choice, propext]
+THM Assembly Grid.spareTop._proof_1_5 #[Quot.sound, Classical.choice, propext]
+AX Assembly Grid.spareBot._proof_1_5 #[Quot.sound, Classical.choice, propext]
+THM Assembly Grid.spareBot._proof_1_5 #[Quot.sound, Classical.choice, propext]
+AX Assembly Grid.spareBot #[Quot.sound, Classical.choice, propext]
+THM Assembly Grid.spareBot #[Quot.sound, Classical.choice, propext]
+AX Assembly Grid.Plan #[]
+AX Assembly Grid.makePlan #[Quot.sound, Classical.choice, propext]
+THM Assembly Grid.makePlan #[Quot.sound, Classical.choice, propext]
+AX Assembly Grid.right.eq_1 #[]
+THM Assembly Grid.right.eq_1 #[]
+AX Assembly Grid.left.eq_3 #[Quot.sound, Classical.choice, propext]
+THM Assembly Grid.left.eq_3 #[Quot.sound, Classical.choice, propext]
+AX Assembly Grid.leftBij._proof_1_4 #[Quot.sound, Classical.choice, propext]
+THM Assembly Grid.leftBij._proof_1_4 #[Quot.sound, Classical.choice, propext]
+AX Assembly Grid.right #[]
+AX Assembly Grid.request #[Quot.sound, Classical.choice, propext]
+AX Assembly Grid.left.eq_2 #[Quot.sound, Classical.choice, propext]
+THM Assembly Grid.left.eq_2 #[Quot.sound, Classical.choice, propext]
+AX Assembly Grid.spareBot._proof_1_4 #[Quot.sound, Classical.choice, propext]
+THM Assembly Grid.spareBot._proof_1_4 #[Quot.sound, Classical.choice, propext]
+AX Assembly Grid.left.eq_1 #[Quot.sound, Classical.choice, propext]
+THM Assembly Grid.left.eq_1 #[Quot.sound, Classical.choice, propext]
+AX Assembly Grid.increasing #[]
+THM Assembly Grid.increasing #[]
+AX Assembly Grid.Used #[]
+AX Assembly Grid.request._proof_1 #[Quot.sound, Classical.choice, propext]
+THM Assembly Grid.request._proof_1 #[Quot.sound, Classical.choice, propext]
+AX Assembly Grid.sufficient #[Quot.sound, Classical.choice, propext]
+THM Assembly Grid.sufficient #[Quot.sound, Classical.choice, propext]
+AX Assembly Grid.Need #[]
+AX Assembly Grid.spareTop._proof_1_4 #[Quot.sound, Classical.choice, propext]
+THM Assembly Grid.spareTop._proof_1_4 #[Quot.sound, Classical.choice, propext]
+MODULE VerticalPairs 12
+AX VerticalPairs Grid.labelBound._proof_1_1 #[Quot.sound, propext]
+THM VerticalPairs Grid.labelBound._proof_1_1 #[Quot.sound, propext]
+AX VerticalPairs Grid.GoodPair #[Quot.sound, Classical.choice, propext]
+AX VerticalPairs Grid.middleChoices #[Quot.sound, Classical.choice, propext]
+THM VerticalPairs Grid.middleChoices #[Quot.sound, Classical.choice, propext]
+AX VerticalPairs Grid.makePairs._proof_1_1 #[Quot.sound, propext]
+THM VerticalPairs Grid.makePairs._proof_1_1 #[Quot.sound, propext]
+AX VerticalPairs Grid.makePairs #[Quot.sound, Classical.choice, propext]
+THM VerticalPairs Grid.makePairs #[Quot.sound, Classical.choice, propext]
+AX VerticalPairs Grid.cofinalImage #[Quot.sound, Classical.choice, propext]
+THM VerticalPairs Grid.cofinalImage #[Quot.sound, Classical.choice, propext]
+AX VerticalPairs Grid.makePairs._proof_1_5 #[Quot.sound, propext]
+THM VerticalPairs Grid.makePairs._proof_1_5 #[Quot.sound, propext]
+AX VerticalPairs Grid.labelBound #[Quot.sound, Classical.choice, propext]
+THM VerticalPairs Grid.labelBound #[Quot.sound, Classical.choice, propext]
+AX VerticalPairs Grid.makePairs._proof_1_2 #[Quot.sound, propext]
+THM VerticalPairs Grid.makePairs._proof_1_2 #[Quot.sound, propext]
+AX VerticalPairs Grid.makePairs._proof_1_3 #[Quot.sound, propext]
+THM VerticalPairs Grid.makePairs._proof_1_3 #[Quot.sound, propext]
+AX VerticalPairs Grid.labelBound._proof_1_2 #[Quot.sound, propext]
+THM VerticalPairs Grid.labelBound._proof_1_2 #[Quot.sound, propext]
+AX VerticalPairs Grid.makePairs._proof_1_4 #[Quot.sound, Classical.choice, propext]
+THM VerticalPairs Grid.makePairs._proof_1_4 #[Quot.sound, Classical.choice, propext]
+MODULE VerticalNeed 18
+AX VerticalNeed Grid.middleRight #[Quot.sound, Classical.choice, propext]
+THM VerticalNeed Grid.middleRight #[Quot.sound, Classical.choice, propext]
+AX VerticalNeed Grid.transposeNarrow #[]
+THM VerticalNeed Grid.transposeNarrow #[]
+AX VerticalNeed Grid.fewGaps #[Quot.sound, Classical.choice, propext]
+THM VerticalNeed Grid.fewGaps #[Quot.sound, Classical.choice, propext]
+AX VerticalNeed Grid.verticalNecessary #[Quot.sound, Classical.choice, propext]
+THM VerticalNeed Grid.verticalNecessary #[Quot.sound, Classical.choice, propext]
+AX VerticalNeed Grid.escapeBoth._proof_1_2 #[Quot.sound, propext]
+THM VerticalNeed Grid.escapeBoth._proof_1_2 #[Quot.sound, propext]
+AX VerticalNeed Grid.imageBound._proof_1_2 #[Quot.sound, propext]
+THM VerticalNeed Grid.imageBound._proof_1_2 #[Quot.sound, propext]
+AX VerticalNeed Grid.imageBound._proof_1_3 #[Quot.sound, propext]
+THM VerticalNeed Grid.imageBound._proof_1_3 #[Quot.sound, propext]
+AX VerticalNeed Grid.escapeBoth #[Quot.sound, Classical.choice, propext]
+THM VerticalNeed Grid.escapeBoth #[Quot.sound, Classical.choice, propext]
+AX VerticalNeed Grid.imageBound._proof_1_1 #[Quot.sound, propext]
+THM VerticalNeed Grid.imageBound._proof_1_1 #[Quot.sound, propext]
+AX VerticalNeed Grid.boundOmissions #[Quot.sound, Classical.choice, propext]
+THM VerticalNeed Grid.boundOmissions #[Quot.sound, Classical.choice, propext]
+AX VerticalNeed Grid.escapeBoth._proof_1_1 #[Quot.sound, propext]
+THM VerticalNeed Grid.escapeBoth._proof_1_1 #[Quot.sound, propext]
+AX VerticalNeed Grid.imageBound #[Quot.sound, Classical.choice, propext]
+THM VerticalNeed Grid.imageBound #[Quot.sound, Classical.choice, propext]
+AX VerticalNeed Grid.middleRight._proof_1_1 #[Quot.sound, Classical.choice, propext]
+THM VerticalNeed Grid.middleRight._proof_1_1 #[Quot.sound, Classical.choice, propext]
+AX VerticalNeed Grid.fewGaps._proof_1_1 #[Quot.sound, propext]
+THM VerticalNeed Grid.fewGaps._proof_1_1 #[Quot.sound, propext]
+AX VerticalNeed Grid.verticalNecessary._proof_1_1 #[Quot.sound, propext]
+THM VerticalNeed Grid.verticalNecessary._proof_1_1 #[Quot.sound, propext]
+AX VerticalNeed Grid.verticalNecessary._proof_1_2 #[Quot.sound, propext]
+THM VerticalNeed Grid.verticalNecessary._proof_1_2 #[Quot.sound, propext]
+AX VerticalNeed Grid.middleRight._proof_1_2 #[Quot.sound, Classical.choice, propext]
+THM VerticalNeed Grid.middleRight._proof_1_2 #[Quot.sound, Classical.choice, propext]
+AX VerticalNeed Grid.middleRight._proof_1_3 #[Quot.sound, Classical.choice, propext]
+THM VerticalNeed Grid.middleRight._proof_1_3 #[Quot.sound, Classical.choice, propext]
+MODULE Vertical 19
+AX Vertical Grid.Vert.Valid.good #[]
+THM Vertical Grid.Vert.Valid.good #[]
+AX Vertical Grid.Vert.Valid.spare #[]
+THM Vertical Grid.Vert.Valid.spare #[]
+AX Vertical Grid.Vert.Valid.recOn #[]
+AX Vertical Grid.Vert.Valid.rare #[]
+THM Vertical Grid.Vert.Valid.rare #[]
+AX Vertical Grid.Vert.avoid #[Quot.sound, Classical.choice, propext]
+THM Vertical Grid.Vert.avoid #[Quot.sound, Classical.choice, propext]
+AX Vertical Grid.Vert.stages #[Quot.sound, Classical.choice, propext]
+THM Vertical Grid.Vert.stages #[Quot.sound, Classical.choice, propext]
+AX Vertical Grid.Vert.addColumn #[Quot.sound, Classical.choice, propext]
+THM Vertical Grid.Vert.addColumn #[Quot.sound, Classical.choice, propext]
+AX Vertical Grid.Vert.Valid.mk._flat_ctor #[]
+AX Vertical Grid.verticalRoute #[Quot.sound, Classical.choice, propext]
+THM Vertical Grid.verticalRoute #[Quot.sound, Classical.choice, propext]
+AX Vertical Grid.Vert.Done #[]
+AX Vertical Grid.Vert.extendPair #[Quot.sound, Classical.choice, propext]
+THM Vertical Grid.Vert.extendPair #[Quot.sound, Classical.choice, propext]
+AX Vertical Grid.Vert.emptyValid #[Quot.sound, Classical.choice, propext]
+THM Vertical Grid.Vert.emptyValid #[Quot.sound, Classical.choice, propext]
+AX Vertical Grid.Vert.Supply #[]
+AX Vertical Grid.Vert.Valid.rec #[]
+AX Vertical Grid.Vert.Reserved #[]
+AX Vertical Grid.Vert.addGap #[Quot.sound, Classical.choice, propext]
+THM Vertical Grid.Vert.addGap #[Quot.sound, Classical.choice, propext]
+AX Vertical Grid.Vert.Valid #[]
+AX Vertical Grid.Vert.Valid.mk #[]
+AX Vertical Grid.Vert.Valid.casesOn #[]
+MODULE RightFill 5
+AX RightFill Grid.rightFill._proof_1_1 #[Quot.sound, propext]
+THM RightFill Grid.rightFill._proof_1_1 #[Quot.sound, propext]
+AX RightFill Grid.rightFill #[Quot.sound, Classical.choice, propext]
+THM RightFill Grid.rightFill #[Quot.sound, Classical.choice, propext]
+AX RightFill Grid.fillOdds._proof_1_1 #[Quot.sound, propext]
+THM RightFill Grid.fillOdds._proof_1_1 #[Quot.sound, propext]
+AX RightFill Grid.rightFill.match_1_2 #[]
+AX RightFill Grid.fillOdds #[Quot.sound, Classical.choice, propext]
+THM RightFill Grid.fillOdds #[Quot.sound, Classical.choice, propext]
+MODULE Classification 23
+AX Classification Grid.fixed #[]
+AX Classification Grid.dual #[]
+AX Classification Grid.Hom #[]
+AX Classification Grid.dualNoFit._proof_1_6 #[Quot.sound, propext]
+THM Classification Grid.dualNoFit._proof_1_6 #[Quot.sound, propext]
+AX Classification Grid.tailMap.eq_1 #[]
+THM Classification Grid.tailMap.eq_1 #[]
+AX Classification Grid.verticalSufficient #[Quot.sound, Classical.choice, propext]
+THM Classification Grid.verticalSufficient #[Quot.sound, Classical.choice, propext]
+AX Classification Grid.dualSupport #[]
+THM Classification Grid.dualSupport #[]
+AX Classification Grid.tailKey._proof_1_1 #[Quot.sound, propext]
+THM Classification Grid.tailKey._proof_1_1 #[Quot.sound, propext]
+AX Classification Grid.dualNoFit._proof_1_4 #[Quot.sound, propext]
+THM Classification Grid.dualNoFit._proof_1_4 #[Quot.sound, propext]
+AX Classification Grid.tailKey._proof_1_2 #[Quot.sound, propext]
+THM Classification Grid.tailKey._proof_1_2 #[Quot.sound, propext]
+AX Classification Grid.tailKey #[Quot.sound, propext]
+THM Classification Grid.tailKey #[Quot.sound, propext]
+AX Classification Grid.verticalThreshold #[Quot.sound, Classical.choice, propext]
+THM Classification Grid.verticalThreshold #[Quot.sound, Classical.choice, propext]
+AX Classification Grid.horizontalThreshold #[Quot.sound, Classical.choice, propext]
+THM Classification Grid.horizontalThreshold #[Quot.sound, Classical.choice, propext]
+AX Classification Grid.tailMap #[]
+AX Classification Grid.dualNoFit._proof_1_3 #[Quot.sound, propext]
+THM Classification Grid.dualNoFit._proof_1_3 #[Quot.sound, propext]
+AX Classification Grid.tailKey._proof_1_4 #[Quot.sound, propext]
+THM Classification Grid.tailKey._proof_1_4 #[Quot.sound, propext]
+AX Classification Grid.dualNoFit.match_1_1 #[]
+AX Classification Grid.fixedOmits #[propext]
+THM Classification Grid.fixedOmits #[propext]
+AX Classification Grid.classification #[Quot.sound, Classical.choice, propext]
+THM Classification Grid.classification #[Quot.sound, Classical.choice, propext]
+AX Classification Grid.homIff #[]
+THM Classification Grid.homIff #[]
+AX Classification Grid.dualNoFit #[Quot.sound, propext]
+THM Classification Grid.dualNoFit #[Quot.sound, propext]
+AX Classification Grid.constant #[]
+AX Classification Grid.dualNoFit._proof_1_5 #[Quot.sound, propext]
+THM Classification Grid.dualNoFit._proof_1_5 #[Quot.sound, propext]
+MODULE FiniteCase 146
+AX FiniteCase Small.badConstant #[propext]
+THM FiniteCase Small.badConstant #[propext]
+AX FiniteCase Small.inv.match_1 #[propext]
+AX FiniteCase Small.low #[]
+AX FiniteCase Small.lowerOp #[]
+AX FiniteCase Small.S.bot.injEq #[propext]
+THM FiniteCase Small.S.bot.injEq #[propext]
+AX FiniteCase Small.denumerable._proof_1_6 #[Quot.sound, propext]
+THM FiniteCase Small.denumerable._proof_1_6 #[Quot.sound, propext]
+AX FiniteCase Small.M.cell.injEq #[propext]
+THM FiniteCase Small.M.cell.injEq #[propext]
+AX FiniteCase Small.S.mid.inj #[]
+THM FiniteCase Small.S.mid.inj #[]
+AX FiniteCase Small.denumerable._proof_1_19 #[Quot.sound, propext]
+THM FiniteCase Small.denumerable._proof_1_19 #[Quot.sound, propext]
+AX FiniteCase Small.competition #[propext]
+THM FiniteCase Small.competition #[propext]
+AX FiniteCase _private.FiniteCase.0.Small.inv.match_1.splitter #[propext]
+AX FiniteCase Small.regular #[propext]
+THM FiniteCase Small.regular #[propext]
+AX FiniteCase Small.upperOp.eq_1 #[]
+THM FiniteCase Small.upperOp.eq_1 #[]
+AX FiniteCase Small.reesAssoc #[Quot.sound, propext]
+THM FiniteCase Small.reesAssoc #[Quot.sound, propext]
+AX FiniteCase Small.rees._proof_1 #[propext]
+THM FiniteCase Small.rees._proof_1 #[propext]
+AX FiniteCase Small.forwardBij #[Quot.sound, propext]
+THM FiniteCase Small.forwardBij #[Quot.sound, propext]
+AX FiniteCase Small.op #[propext]
+AX FiniteCase Small.denumerable._proof_1_11 #[Quot.sound, propext]
+THM FiniteCase Small.denumerable._proof_1_11 #[Quot.sound, propext]
+AX FiniteCase Small.rees #[propext]
+AX FiniteCase Small.output.match_1_1 #[]
+AX FiniteCase Small.inv._sparseCasesOn_1.else_eq #[propext]
+THM FiniteCase Small.inv._sparseCasesOn_1.else_eq #[propext]
+AX FiniteCase Small.rank.eq_3 #[]
+THM FiniteCase Small.rank.eq_3 #[]
+AX FiniteCase Small.lowerOp.eq_1 #[]
+THM FiniteCase Small.lowerOp.eq_1 #[]
+AX FiniteCase Small.denumerable._proof_1_12 #[Quot.sound, propext]
+THM FiniteCase Small.denumerable._proof_1_12 #[Quot.sound, propext]
+AX FiniteCase Small.denumerable._proof_1_10 #[Quot.sound, propext]
+THM FiniteCase Small.denumerable._proof_1_10 #[Quot.sound, propext]
+AX FiniteCase Small.denumerable._proof_1_16 #[Quot.sound, propext]
+THM FiniteCase Small.denumerable._proof_1_16 #[Quot.sound, propext]
+AX FiniteCase Small.negative._proof_1_3 #[propext]
+THM FiniteCase Small.negative._proof_1_3 #[propext]
+AX FiniteCase Small.forwardBack.match_1_1 #[]
+AX FiniteCase Small.negative._proof_1_2 #[propext]
+THM FiniteCase Small.negative._proof_1_2 #[propext]
+AX FiniteCase Small.M.recOn #[]
+AX FiniteCase Small.M.zero #[]
+AX FiniteCase Small.S.top.inj #[]
+THM FiniteCase Small.S.top.inj #[]
+AX FiniteCase Small.inv.eq_1 #[propext]
+THM FiniteCase Small.inv.eq_1 #[propext]
+AX FiniteCase Small.down #[]
+AX FiniteCase Small.S.mid #[]
+AX FiniteCase Small.encode.eq_1 #[]
+THM FiniteCase Small.encode.eq_1 #[]
+AX FiniteCase Small.rank.eq_2 #[]
+THM FiniteCase Small.rank.eq_2 #[]
+AX FiniteCase Small.M.noConfusion #[]
+AX FiniteCase Small.rees._sparseCasesOn_1 #[propext]
+AX FiniteCase Small.back.match_1 #[]
+AX FiniteCase Small.bound #[Quot.sound, propext]
+THM FiniteCase Small.bound #[Quot.sound, propext]
+AX FiniteCase Small.encode.eq_2 #[]
+THM FiniteCase Small.encode.eq_2 #[]
+AX FiniteCase Small.bad.eq_1 #[propext]
+THM FiniteCase Small.bad.eq_1 #[propext]
+AX FiniteCase _private.FiniteCase.0.Small.rank.match_1.eq_4 #[]
+THM FiniteCase _private.FiniteCase.0.Small.rank.match_1.eq_4 #[]
+AX FiniteCase Small.graded #[Quot.sound, propext]
+THM FiniteCase Small.graded #[Quot.sound, propext]
+AX FiniteCase Small.rank.eq_1 #[]
+THM FiniteCase Small.rank.eq_1 #[]
+AX FiniteCase Small.denumerable._proof_1_17 #[Quot.sound, propext]
+THM FiniteCase Small.denumerable._proof_1_17 #[Quot.sound, propext]
+AX FiniteCase Small.denumerable._proof_1_7 #[Quot.sound, propext]
+THM FiniteCase Small.denumerable._proof_1_7 #[Quot.sound, propext]
+AX FiniteCase Small.denumerable._proof_1_20 #[Quot.sound, propext]
+THM FiniteCase Small.denumerable._proof_1_20 #[Quot.sound, propext]
+AX FiniteCase Small.upperOp #[]
+AX FiniteCase Small.units #[Quot.sound, propext]
+THM FiniteCase Small.units #[Quot.sound, propext]
+AX FiniteCase Small.generate #[propext]
+THM FiniteCase Small.generate #[propext]
+AX FiniteCase _private.FiniteCase.0.Small.inv.match_1.eq_2 #[propext]
+THM FiniteCase _private.FiniteCase.0.Small.inv.match_1.eq_2 #[propext]
+AX FiniteCase Small.S.top.injEq #[propext]
+THM FiniteCase Small.S.top.injEq #[propext]
+AX FiniteCase Small.M._sizeOf_1 #[]
+AX FiniteCase Small.forced #[propext]
+THM FiniteCase Small.forced #[propext]
+AX FiniteCase Small.rees.match_1 #[propext]
+AX FiniteCase Small.op.match_1 #[]
+AX FiniteCase Small.rank.eq_4 #[]
+THM FiniteCase Small.rank.eq_4 #[]
+AX FiniteCase Small.down.eq_1 #[]
+THM FiniteCase Small.down.eq_1 #[]
+AX FiniteCase _private.FiniteCase.0.Small.rank.match_1.eq_1 #[]
+THM FiniteCase _private.FiniteCase.0.Small.rank.match_1.eq_1 #[]
+AX FiniteCase Small.inv._sparseCasesOn_1 #[propext]
+AX FiniteCase Small.nonInverse #[propext]
+THM FiniteCase Small.nonInverse #[propext]
+AX FiniteCase _private.FiniteCase.0.Small.rank.match_1.splitter #[]
+AX FiniteCase _private.FiniteCase.0.Small.rank.match_1.eq_2 #[]
+THM FiniteCase _private.FiniteCase.0.Small.rank.match_1.eq_2 #[]
+AX FiniteCase Small.encode.eq_4 #[]
+THM FiniteCase Small.encode.eq_4 #[]
+AX FiniteCase Small.backForward #[Quot.sound, propext]
+THM FiniteCase Small.backForward #[Quot.sound, propext]
+AX FiniteCase Small.S #[]
+AX FiniteCase Small.compatible #[propext]
+THM FiniteCase Small.compatible #[propext]
+AX FiniteCase Small.denumerable._proof_1_15 #[Quot.sound, propext]
+THM FiniteCase Small.denumerable._proof_1_15 #[Quot.sound, propext]
+AX FiniteCase Small.S.recOn #[]
+AX FiniteCase Small.op.eq_9 #[propext]
+THM FiniteCase Small.op.eq_9 #[propext]
+AX FiniteCase Small.op.eq_7 #[propext]
+THM FiniteCase Small.op.eq_7 #[propext]
+AX FiniteCase Small.assoc #[Quot.sound, propext]
+THM FiniteCase Small.assoc #[Quot.sound, propext]
+AX FiniteCase Small.S.bot.sizeOf_spec #[]
+THM FiniteCase Small.S.bot.sizeOf_spec #[]
+AX FiniteCase Small.M.cell.sizeOf_spec #[]
+THM FiniteCase Small.M.cell.sizeOf_spec #[]
+AX FiniteCase Small.output #[propext]
+THM FiniteCase Small.output #[propext]
+AX FiniteCase _private.FiniteCase.0.Small.rank.match_1.eq_3 #[]
+THM FiniteCase _private.FiniteCase.0.Small.rank.match_1.eq_3 #[]
+AX FiniteCase Small.backForward.match_1_1 #[]
+AX FiniteCase Small.negative #[propext]
+THM FiniteCase Small.negative #[propext]
+AX FiniteCase Small.M #[]
+AX FiniteCase Small.rank #[]
+AX FiniteCase Small.bad #[propext]
+AX FiniteCase Small.inv.eq_2 #[propext]
+THM FiniteCase Small.inv.eq_2 #[propext]
+AX FiniteCase Small.forwardBack #[propext]
+THM FiniteCase Small.forwardBack #[propext]
+AX FiniteCase Small.S.mid.sizeOf_spec #[]
+THM FiniteCase Small.S.mid.sizeOf_spec #[]
+AX FiniteCase Small.S._sizeOf_1 #[]
+AX FiniteCase Small.op.eq_3 #[propext]
+THM FiniteCase Small.op.eq_3 #[propext]
+AX FiniteCase Small.S.top.noConfusion #[]
+AX FiniteCase Small.S.rec #[]
+AX FiniteCase Small.denumerable._proof_1_8 #[Quot.sound, propext]
+THM FiniteCase Small.denumerable._proof_1_8 #[Quot.sound, propext]
+AX FiniteCase Small.direct #[]
+AX FiniteCase Small.T #[]
+AX FiniteCase Small.forward #[]
+AX FiniteCase Small.M.noConfusionType #[]
+AX FiniteCase Small.negative._proof_1_1 #[propext]
+THM FiniteCase Small.negative._proof_1_1 #[propext]
+AX FiniteCase Small.M._sizeOf_inst #[]
+AX FiniteCase Small.M.ctorIdx #[]
+AX FiniteCase Small.encode.eq_3 #[]
+THM FiniteCase Small.encode.eq_3 #[]
+AX FiniteCase Small.denumerable #[Quot.sound, Classical.choice, propext]
+THM FiniteCase Small.denumerable #[Quot.sound, Classical.choice, propext]
+AX FiniteCase Small.rees.eq_2 #[propext]
+THM FiniteCase Small.rees.eq_2 #[propext]
+AX FiniteCase Small.op.eq_2 #[propext]
+THM FiniteCase Small.op.eq_2 #[propext]
+AX FiniteCase Small.denumerable._proof_1_14 #[Quot.sound, propext]
+THM FiniteCase Small.denumerable._proof_1_14 #[Quot.sound, propext]
+AX FiniteCase Small.S.noConfusion #[]
+AX FiniteCase _private.FiniteCase.0.Small.inv.match_1.eq_1 #[propext]
+THM FiniteCase _private.FiniteCase.0.Small.inv.match_1.eq_1 #[propext]
+AX FiniteCase Small.M.cell #[]
+AX FiniteCase Small.op.eq_5 #[propext]
+THM FiniteCase Small.op.eq_5 #[propext]
+AX FiniteCase Small.encode #[]
+AX FiniteCase Small.S.bot #[]
+AX FiniteCase Small.rees._sparseCasesOn_1.else_eq #[propext]
+THM FiniteCase Small.rees._sparseCasesOn_1.else_eq #[propext]
+AX FiniteCase Small.S.mid.noConfusion #[]
+AX FiniteCase Small.rees.eq_1 #[propext]
+THM FiniteCase Small.rees.eq_1 #[propext]
+AX FiniteCase Small.op.eq_1 #[propext]
+THM FiniteCase Small.op.eq_1 #[propext]
+AX FiniteCase Small.back #[propext]
+AX FiniteCase Small.S.casesOn #[]
+AX FiniteCase Small.S.top.sizeOf_spec #[]
+THM FiniteCase Small.S.top.sizeOf_spec #[]
+AX FiniteCase Small.denumerable._proof_1_9 #[Quot.sound, propext]
+THM FiniteCase Small.denumerable._proof_1_9 #[Quot.sound, propext]
+AX FiniteCase Small.within #[propext]
+THM FiniteCase Small.within #[propext]
+AX FiniteCase Small.M.casesOn #[]
+AX FiniteCase Small.M.zero.sizeOf_spec #[]
+THM FiniteCase Small.M.zero.sizeOf_spec #[]
+AX FiniteCase Small.S.top #[]
+AX FiniteCase Small.M.cell.inj #[]
+THM FiniteCase Small.M.cell.inj #[]
+AX FiniteCase Small.S.mid.injEq #[propext]
+THM FiniteCase Small.S.mid.injEq #[propext]
+AX FiniteCase Small.rank.match_1 #[]
+AX FiniteCase Small.backForward._proof_1_3 #[Quot.sound, propext]
+THM FiniteCase Small.backForward._proof_1_3 #[Quot.sound, propext]
+AX FiniteCase Small.op.eq_6 #[propext]
+THM FiniteCase Small.op.eq_6 #[propext]
+AX FiniteCase Small.S.bot.inj #[]
+THM FiniteCase Small.S.bot.inj #[]
+AX FiniteCase Small.denumerable._proof_1_13 #[Quot.sound, propext]
+THM FiniteCase Small.denumerable._proof_1_13 #[Quot.sound, propext]
+AX FiniteCase Small.denumerable._proof_1_21 #[Quot.sound, propext]
+THM FiniteCase Small.denumerable._proof_1_21 #[Quot.sound, propext]
+AX FiniteCase Small.forward.match_1 #[]
+AX FiniteCase Small.denumerable._proof_1_18 #[Quot.sound, propext]
+THM FiniteCase Small.denumerable._proof_1_18 #[Quot.sound, propext]
+AX FiniteCase _private.FiniteCase.0.Small.rees.match_1.eq_1 #[propext]
+THM FiniteCase _private.FiniteCase.0.Small.rees.match_1.eq_1 #[propext]
+AX FiniteCase Small.op.eq_4 #[propext]
+THM FiniteCase Small.op.eq_4 #[propext]
+AX FiniteCase Small.denumerable._proof_1_5 #[Quot.sound, Classical.choice, propext]
+THM FiniteCase Small.denumerable._proof_1_5 #[Quot.sound, Classical.choice, propext]
+AX FiniteCase Small.positive #[Quot.sound, propext]
+THM FiniteCase Small.positive #[Quot.sound, propext]
+AX FiniteCase Small.op.eq_8 #[propext]
+THM FiniteCase Small.op.eq_8 #[propext]
+AX FiniteCase Small.S.ctorIdx #[]
+AX FiniteCase _private.FiniteCase.0.Small.rees.match_1.splitter #[propext]
+AX FiniteCase Small.encode.match_1 #[]
+AX FiniteCase Small.S._sizeOf_inst #[]
+AX FiniteCase Small.M.rec #[]
+AX FiniteCase Small.S.noConfusionType #[]
+AX FiniteCase Small.inv #[propext]
+AX FiniteCase Small.S.bot.noConfusion #[]
+AX FiniteCase _private.FiniteCase.0.Small.rees.match_1.eq_2 #[propext]
+THM FiniteCase _private.FiniteCase.0.Small.rees.match_1.eq_2 #[propext]
+AX FiniteCase Small.M.cell.noConfusion #[]
+MODULE Coordinates 38
+AX Coordinates Grid.col.eq_1 #[]
+THM Coordinates Grid.col.eq_1 #[]
+AX Coordinates Small.coordinates #[Quot.sound, Classical.choice, propext]
+THM Coordinates Small.coordinates #[Quot.sound, Classical.choice, propext]
+AX Coordinates Grid.row #[]
+AX Coordinates Grid.row.eq_2 #[]
+THM Coordinates Grid.row.eq_2 #[]
+AX Coordinates Small.row.eq_4 #[]
+THM Coordinates Small.row.eq_4 #[]
+AX Coordinates Layers.Lines.recOn #[]
+AX Coordinates Grid.coordinates._proof_1_8 #[Quot.sound, Classical.choice, propext]
+THM Coordinates Grid.coordinates._proof_1_8 #[Quot.sound, Classical.choice, propext]
+AX Coordinates Layers.Lines #[]
+AX Coordinates Grid.coordinates._proof_1_7 #[Quot.sound, Classical.choice, propext]
+THM Coordinates Grid.coordinates._proof_1_7 #[Quot.sound, Classical.choice, propext]
+AX Coordinates Layers.Lines.left #[]
+THM Coordinates Layers.Lines.left #[]
+AX Coordinates Small.row.match_1 #[]
+AX Coordinates Small.row.eq_3 #[]
+THM Coordinates Small.row.eq_3 #[]
+AX Coordinates Small.col.eq_1 #[]
+THM Coordinates Small.col.eq_1 #[]
+AX Coordinates Layers.Lines.rec #[]
+AX Coordinates Small.col #[]
+AX Coordinates Small.col.eq_2 #[]
+THM Coordinates Small.col.eq_2 #[]
+AX Coordinates Layers.Lines.right #[]
+THM Coordinates Layers.Lines.right #[]
+AX Coordinates Grid.col.eq_3 #[]
+THM Coordinates Grid.col.eq_3 #[]
+AX Coordinates Layers.Lines.mk #[]
+AX Coordinates Grid.row.eq_1 #[]
+THM Coordinates Grid.row.eq_1 #[]
+AX Coordinates Grid.col #[]
+AX Coordinates Grid.col.eq_2 #[]
+THM Coordinates Grid.col.eq_2 #[]
+AX Coordinates Small.col.eq_4 #[]
+THM Coordinates Small.col.eq_4 #[]
+AX Coordinates Small.coordinates._proof_1_10 #[Quot.sound, propext]
+THM Coordinates Small.coordinates._proof_1_10 #[Quot.sound, propext]
+AX Coordinates Small.coordinates._proof_1_9 #[Quot.sound, Classical.choice, propext]
+THM Coordinates Small.coordinates._proof_1_9 #[Quot.sound, Classical.choice, propext]
+AX Coordinates Layers.linesOfGrid #[Quot.sound, propext]
+THM Coordinates Layers.linesOfGrid #[Quot.sound, propext]
+AX Coordinates Grid.row.match_1 #[]
+AX Coordinates Grid.coordinates._proof_1_9 #[Quot.sound, Classical.choice, propext]
+THM Coordinates Grid.coordinates._proof_1_9 #[Quot.sound, Classical.choice, propext]
+AX Coordinates Layers.Lines.casesOn #[]
+AX Coordinates Layers.Lines.cell #[]
+THM Coordinates Layers.Lines.cell #[]
+AX Coordinates Small.col.eq_3 #[]
+THM Coordinates Small.col.eq_3 #[]
+AX Coordinates Layers.Lines.block #[]
+THM Coordinates Layers.Lines.block #[]
+AX Coordinates Small.row.eq_1 #[]
+THM Coordinates Small.row.eq_1 #[]
+AX Coordinates Small.row #[]
+AX Coordinates Grid.coordinates #[Quot.sound, Classical.choice, propext]
+THM Coordinates Grid.coordinates #[Quot.sound, Classical.choice, propext]
+AX Coordinates Small.row.eq_2 #[]
+THM Coordinates Small.row.eq_2 #[]
+AX Coordinates Layers.Lines.mk._flat_ctor #[]
+AX Coordinates Grid.row.eq_3 #[]
+THM Coordinates Grid.row.eq_3 #[]
+MODULE FiniteIff 66
+AX FiniteIff Small.complement #[Quot.sound, propext]
+THM FiniteIff Small.complement #[Quot.sound, propext]
+AX FiniteIff Small.outside #[Classical.choice, propext]
+THM FiniteIff Small.outside #[Classical.choice, propext]
+AX FiniteIff Small.fourSurj._proof_1_6 #[propext]
+THM FiniteIff Small.fourSurj._proof_1_6 #[propext]
+AX FiniteIff Small.route.match_3 #[]
+AX FiniteIff Small.routeProduct #[propext]
+THM FiniteIff Small.routeProduct #[propext]
+AX FiniteIff Small.fill._proof_1_1 #[Quot.sound, propext]
+THM FiniteIff Small.fill._proof_1_1 #[Quot.sound, propext]
+AX FiniteIff Small.topOccupied #[Classical.choice, propext]
+THM FiniteIff Small.topOccupied #[Classical.choice, propext]
+AX FiniteIff Small.routeUnroute #[propext]
+THM FiniteIff Small.routeUnroute #[propext]
+AX FiniteIff Small.finiteIff #[Quot.sound, Classical.choice, propext]
+THM FiniteIff Small.finiteIff #[Quot.sound, Classical.choice, propext]
+AX FiniteIff Small.fourSurj._proof_1_5 #[propext]
+THM FiniteIff Small.fourSurj._proof_1_5 #[propext]
+AX FiniteIff Small.topSupply #[propext]
+THM FiniteIff Small.topSupply #[propext]
+AX FiniteIff Small.route.match_1 #[]
+AX FiniteIff Small.routeBij #[propext]
+THM FiniteIff Small.routeBij #[propext]
+AX FiniteIff Small.route.eq_1 #[]
+THM FiniteIff Small.route.eq_1 #[]
+AX FiniteIff Small.twoNecessary #[Quot.sound, Classical.choice, propext]
+THM FiniteIff Small.twoNecessary #[Quot.sound, Classical.choice, propext]
+AX FiniteIff Small.route.eq_5 #[]
+THM FiniteIff Small.route.eq_5 #[]
+AX FiniteIff Small.unroute.eq_6 #[]
+THM FiniteIff Small.unroute.eq_6 #[]
+AX FiniteIff Small.fourSurj._proof_1_1 #[propext]
+THM FiniteIff Small.fourSurj._proof_1_1 #[propext]
+AX FiniteIff Small.unroute.eq_1 #[]
+THM FiniteIff Small.unroute.eq_1 #[]
+AX FiniteIff Small.unroute #[]
+AX FiniteIff Small.route.eq_3 #[]
+THM FiniteIff Small.route.eq_3 #[]
+AX FiniteIff Small.unroute.eq_2 #[]
+THM FiniteIff Small.unroute.eq_2 #[]
+AX FiniteIff Small.twoSufficient #[Quot.sound, propext]
+THM FiniteIff Small.twoSufficient #[Quot.sound, propext]
+AX FiniteIff Small.fourSurj._proof_1_2 #[propext]
+THM FiniteIff Small.fourSurj._proof_1_2 #[propext]
+AX FiniteIff Small.fourSurj._proof_1_3 #[propext]
+THM FiniteIff Small.fourSurj._proof_1_3 #[propext]
+AX FiniteIff Small.Four #[]
+AX FiniteIff Small.fourSurj #[propext]
+THM FiniteIff Small.fourSurj #[propext]
+AX FiniteIff Small.uncolumn.eq_1 #[propext]
+THM FiniteIff Small.uncolumn.eq_1 #[propext]
+AX FiniteIff Small.columnBij #[propext]
+THM FiniteIff Small.columnBij #[propext]
+AX FiniteIff Small.column._sparseCasesOn_1.else_eq #[propext]
+THM FiniteIff Small.column._sparseCasesOn_1.else_eq #[propext]
+AX FiniteIff Small.instDecidableFour #[]
+AX FiniteIff Small.uncolumn.eq_2 #[propext]
+THM FiniteIff Small.uncolumn.eq_2 #[propext]
+AX FiniteIff Small.column._sparseCasesOn_2 #[propext]
+AX FiniteIff Small.unroute.eq_4 #[]
+THM FiniteIff Small.unroute.eq_4 #[]
+AX FiniteIff Small.routeProduct.match_1_1 #[]
+AX FiniteIff Small.column.match_1 #[propext]
+AX FiniteIff Small.unroute.eq_8 #[]
+THM FiniteIff Small.unroute.eq_8 #[]
+AX FiniteIff Small.route #[]
+AX FiniteIff Small.routeUnroute.match_1_15 #[]
+AX FiniteIff Small.route.eq_4 #[]
+THM FiniteIff Small.route.eq_4 #[]
+AX FiniteIff Small.unroute.eq_7 #[]
+THM FiniteIff Small.unroute.eq_7 #[]
+AX FiniteIff Small.column._sparseCasesOn_1 #[propext]
+AX FiniteIff Small.unrouteRoute.match_1_1 #[]
+AX FiniteIff Small.unroute.eq_5 #[]
+THM FiniteIff Small.unroute.eq_5 #[]
+AX FiniteIff Small.route.eq_6 #[]
+THM FiniteIff Small.route.eq_6 #[]
+AX FiniteIff Small.fourSurj._proof_1_4 #[propext]
+THM FiniteIff Small.fourSurj._proof_1_4 #[propext]
+AX FiniteIff Small.forceOutside #[Classical.choice, propext]
+THM FiniteIff Small.forceOutside #[Classical.choice, propext]
+AX FiniteIff Small.column #[propext]
+AX FiniteIff Small.cover._proof_1_1 #[]
+THM FiniteIff Small.cover._proof_1_1 #[]
+AX FiniteIff Small.cover #[]
+THM FiniteIff Small.cover #[]
+AX FiniteIff Small.fromInverse #[]
+THM FiniteIff Small.fromInverse #[]
+AX FiniteIff Small.unroute.match_1 #[]
+AX FiniteIff Small.route.eq_2 #[]
+THM FiniteIff Small.route.eq_2 #[]
+AX FiniteIff Small.unroute.eq_3 #[]
+THM FiniteIff Small.unroute.eq_3 #[]
+AX FiniteIff Small.columnBij._proof_1_5 #[propext]
+THM FiniteIff Small.columnBij._proof_1_5 #[propext]
+AX FiniteIff Small.fill #[Quot.sound, propext]
+THM FiniteIff Small.fill #[Quot.sound, propext]
+AX FiniteIff Small.column._sparseCasesOn_2.else_eq #[propext]
+THM FiniteIff Small.column._sparseCasesOn_2.else_eq #[propext]
+AX FiniteIff Small.uncolumn #[propext]
+AX FiniteIff Small.column._proof_1 #[propext]
+THM FiniteIff Small.column._proof_1 #[propext]
+AX FiniteIff _private.FiniteIff.0.Small.column.match_1.splitter #[propext]
+AX FiniteIff Small.complement._proof_1_1 #[Quot.sound, propext]
+THM FiniteIff Small.complement._proof_1_1 #[Quot.sound, propext]
+AX FiniteIff Small.column.eq_1 #[propext]
+THM FiniteIff Small.column.eq_1 #[propext]
+AX FiniteIff _private.FiniteIff.0.Small.column.match_1.eq_2 #[propext]
+THM FiniteIff _private.FiniteIff.0.Small.column.match_1.eq_2 #[propext]
+AX FiniteIff Small.unrouteRoute #[propext]
+THM FiniteIff Small.unrouteRoute #[propext]
+AX FiniteIff _private.FiniteIff.0.Small.column.match_1.eq_1 #[propext]
+THM FiniteIff _private.FiniteIff.0.Small.column.match_1.eq_1 #[propext]
+AX FiniteIff Small.column.eq_2 #[propext]
+THM FiniteIff Small.column.eq_2 #[propext]
+MODULE Rect 145
+AX Rect Rect.noMiddle._proof_1_3 #[Quot.sound, Classical.choice, propext]
+THM Rect Rect.noMiddle._proof_1_3 #[Quot.sound, Classical.choice, propext]
+AX Rect Rect.rank #[]
+AX Rect Rect.noMiddle._proof_1_2 #[Quot.sound, propext]
+THM Rect Rect.noMiddle._proof_1_2 #[Quot.sound, propext]
+AX Rect Rect.xorObstruction #[Quot.sound, Classical.choice, propext]
+THM Rect Rect.xorObstruction #[Quot.sound, Classical.choice, propext]
+AX Rect _private.Rect.0.Rect.relabel.match_1.eq_1 #[propext]
+THM Rect _private.Rect.0.Rect.relabel.match_1.eq_1 #[propext]
+AX Rect Rect.noMiddle._proof_1_5 #[Quot.sound, Classical.choice, propext]
+THM Rect Rect.noMiddle._proof_1_5 #[Quot.sound, Classical.choice, propext]
+AX Rect Rect.relabel #[propext]
+AX Rect Rect.regular #[propext]
+THM Rect Rect.regular #[propext]
+AX Rect Rect.S.top.sizeOf_spec #[]
+THM Rect Rect.S.top.sizeOf_spec #[]
+AX Rect Rect.relabel.eq_2 #[propext]
+THM Rect Rect.relabel.eq_2 #[propext]
+AX Rect Rect.op.eq_8 #[]
+THM Rect Rect.op.eq_8 #[]
+AX Rect Rect.push.eq_4 #[Quot.sound, Classical.choice, propext]
+THM Rect Rect.push.eq_4 #[Quot.sound, Classical.choice, propext]
+AX Rect Rect.pushPull #[Quot.sound, Classical.choice, propext]
+THM Rect Rect.pushPull #[Quot.sound, Classical.choice, propext]
+AX Rect Rect.anyConnections #[Quot.sound, Classical.choice, propext]
+THM Rect Rect.anyConnections #[Quot.sound, Classical.choice, propext]
+AX Rect Rect.op.eq_4 #[]
+THM Rect Rect.op.eq_4 #[]
+AX Rect _private.Rect.0.Rect.parityPerm #[Quot.sound, Classical.choice, propext]
+THM Rect _private.Rect.0.Rect.parityPerm #[Quot.sound, Classical.choice, propext]
+AX Rect Rect.assoc #[propext]
+THM Rect Rect.assoc #[propext]
+AX Rect Rect.move #[Quot.sound, Classical.choice, propext]
+AX Rect Rect.noMiddle #[Quot.sound, Classical.choice, propext]
+THM Rect Rect.noMiddle #[Quot.sound, Classical.choice, propext]
+AX Rect Rect.denumerable._proof_1_13 #[Quot.sound, propext]
+THM Rect Rect.denumerable._proof_1_13 #[Quot.sound, propext]
+AX Rect Rect.S #[]
+AX Rect Rect.compatible #[]
+THM Rect Rect.compatible #[]
+AX Rect Rect.midOp.eq_1 #[]
+THM Rect Rect.midOp.eq_1 #[]
+AX Rect Rect.midOp #[]
+AX Rect Rect.rank.eq_1 #[]
+THM Rect Rect.rank.eq_1 #[]
+AX Rect Rect.pullPush._proof_1_13 #[Quot.sound, propext]
+THM Rect Rect.pullPush._proof_1_13 #[Quot.sound, propext]
+AX Rect Rect.S.top.noConfusion #[]
+AX Rect Rect.pushProduct.match_1_1 #[]
+AX Rect Rect.positive #[Quot.sound, Classical.choice, propext]
+THM Rect Rect.positive #[Quot.sound, Classical.choice, propext]
+AX Rect Rect.product #[Quot.sound, Classical.choice, propext]
+THM Rect Rect.product #[Quot.sound, Classical.choice, propext]
+AX Rect Rect.push.eq_2 #[Quot.sound, Classical.choice, propext]
+THM Rect Rect.push.eq_2 #[Quot.sound, Classical.choice, propext]
+AX Rect Rect.encode.eq_1 #[]
+THM Rect Rect.encode.eq_1 #[]
+AX Rect Rect.parity.eq_1 #[]
+THM Rect Rect.parity.eq_1 #[]
+AX Rect Rect.op.eq_2 #[]
+THM Rect Rect.op.eq_2 #[]
+AX Rect Rect.S.noConfusionType #[]
+AX Rect Rect.joined #[]
+AX Rect Rect.noMiddle._proof_1_4 #[Quot.sound, Classical.choice, propext]
+THM Rect Rect.noMiddle._proof_1_4 #[Quot.sound, Classical.choice, propext]
+AX Rect Rect.denumerable._proof_1_15 #[Quot.sound, propext]
+THM Rect Rect.denumerable._proof_1_15 #[Quot.sound, propext]
+AX Rect Rect.denumerable._proof_1_8 #[Quot.sound, propext]
+THM Rect Rect.denumerable._proof_1_8 #[Quot.sound, propext]
+AX Rect Rect.S.mid.noConfusion #[]
+AX Rect Rect.encode.match_1 #[]
+AX Rect Rect.graded #[propext]
+THM Rect Rect.graded #[propext]
+AX Rect Rect.swap #[propext]
+AX Rect Rect.rank.eq_3 #[]
+THM Rect Rect.rank.eq_3 #[]
+AX Rect Rect.pullPush #[Quot.sound, Classical.choice, propext]
+THM Rect Rect.pullPush #[Quot.sound, Classical.choice, propext]
+AX Rect Rect.lowerOp.eq_1 #[]
+THM Rect Rect.lowerOp.eq_1 #[]
+AX Rect Rect.S.bot.sizeOf_spec #[]
+THM Rect Rect.S.bot.sizeOf_spec #[]
+AX Rect Rect.rank.match_1 #[]
+AX Rect Rect.op.eq_6 #[]
+THM Rect Rect.op.eq_6 #[]
+AX Rect Rect.pushProduct #[Quot.sound, Classical.choice, propext]
+THM Rect Rect.pushProduct #[Quot.sound, Classical.choice, propext]
+AX Rect Rect.denumerable #[Quot.sound, Classical.choice, propext]
+THM Rect Rect.denumerable #[Quot.sound, Classical.choice, propext]
+AX Rect Rect.T #[]
+AX Rect Rect.pushPull._proof_1_13 #[Quot.sound, propext]
+THM Rect Rect.pushPull._proof_1_13 #[Quot.sound, propext]
+AX Rect Rect.denumerable._proof_1_17 #[Quot.sound, propext]
+THM Rect Rect.denumerable._proof_1_17 #[Quot.sound, propext]
+AX Rect Rect.S.casesOn #[]
+AX Rect Rect.direct #[]
+AX Rect Rect.forward #[Quot.sound, Classical.choice, propext]
+AX Rect Rect.denumerable._proof_1_7 #[Quot.sound, propext]
+THM Rect Rect.denumerable._proof_1_7 #[Quot.sound, propext]
+AX Rect Rect.S.mid.sizeOf_spec #[]
+THM Rect Rect.S.mid.sizeOf_spec #[]
+AX Rect Rect.noMiddle._proof_1_7 #[Quot.sound, Classical.choice, propext]
+THM Rect Rect.noMiddle._proof_1_7 #[Quot.sound, Classical.choice, propext]
+AX Rect Rect.S.top.injEq #[propext]
+THM Rect Rect.S.top.injEq #[propext]
+AX Rect Rect.pull.eq_3 #[Quot.sound, Classical.choice, propext]
+THM Rect Rect.pull.eq_3 #[Quot.sound, Classical.choice, propext]
+AX Rect Rect.forwardBij #[Quot.sound, Classical.choice, propext]
+THM Rect Rect.forwardBij #[Quot.sound, Classical.choice, propext]
+AX Rect Rect.push #[Quot.sound, Classical.choice, propext]
+AX Rect Rect.relabel.eq_1 #[propext]
+THM Rect Rect.relabel.eq_1 #[propext]
+AX Rect Rect.op #[]
+AX Rect Rect.S.ctorIdx #[]
+AX Rect Rect.pull.match_1 #[]
+AX Rect Rect.S._sizeOf_inst #[]
+AX Rect Rect.twice #[propext]
+THM Rect Rect.twice #[propext]
+AX Rect Rect.M #[]
+AX Rect Rect.allLowerMaps #[propext]
+THM Rect Rect.allLowerMaps #[propext]
+AX Rect Rect.intertwine #[propext]
+THM Rect Rect.intertwine #[propext]
+AX Rect _private.Rect.0.Rect.relabel.match_1.eq_2 #[propext]
+THM Rect _private.Rect.0.Rect.relabel.match_1.eq_2 #[propext]
+AX Rect Rect.level #[]
+THM Rect Rect.level #[]
+AX Rect Rect.pull #[Quot.sound, Classical.choice, propext]
+AX Rect Rect.down.eq_1 #[]
+THM Rect Rect.down.eq_1 #[]
+AX Rect Rect.denumerable._proof_1_12 #[Quot.sound, propext]
+THM Rect Rect.denumerable._proof_1_12 #[Quot.sound, propext]
+AX Rect Rect.S.mid.inj #[]
+THM Rect Rect.S.mid.inj #[]
+AX Rect Rect.S._sizeOf_1 #[]
+AX Rect Rect.noMiddle._proof_1_8 #[Quot.sound, Classical.choice, propext]
+THM Rect Rect.noMiddle._proof_1_8 #[Quot.sound, Classical.choice, propext]
+AX Rect Rect.denumerable._proof_1_10 #[Quot.sound, propext]
+THM Rect Rect.denumerable._proof_1_10 #[Quot.sound, propext]
+AX Rect Rect.denumerable._proof_1_16 #[Quot.sound, propext]
+THM Rect Rect.denumerable._proof_1_16 #[Quot.sound, propext]
+AX Rect Rect.denumerable._proof_1_4 #[Quot.sound, Classical.choice, propext]
+THM Rect Rect.denumerable._proof_1_4 #[Quot.sound, Classical.choice, propext]
+AX Rect Rect.lowerOp #[]
+AX Rect Rect.low #[]
+AX Rect Rect.pushPull.match_1_1 #[]
+AX Rect Rect.flipTwice #[propext]
+THM Rect Rect.flipTwice #[propext]
+AX Rect Rect.relabel._sparseCasesOn_1 #[propext]
+AX Rect Rect.allM._proof_1 #[propext]
+THM Rect Rect.allM._proof_1 #[propext]
+AX Rect Rect.allM #[propext]
+AX Rect Rect.S.top #[]
+AX Rect Rect.push._proof_1 #[propext]
+THM Rect Rect.push._proof_1 #[propext]
+AX Rect Rect.pull.eq_5 #[Quot.sound, Classical.choice, propext]
+THM Rect Rect.pull.eq_5 #[Quot.sound, Classical.choice, propext]
+AX Rect Rect.push.eq_1 #[Quot.sound, Classical.choice, propext]
+THM Rect Rect.push.eq_1 #[Quot.sound, Classical.choice, propext]
+AX Rect Rect.S.top.inj #[]
+THM Rect Rect.S.top.inj #[]
+AX Rect Rect.op.eq_1 #[]
+THM Rect Rect.op.eq_1 #[]
+AX Rect Rect.encode.eq_2 #[]
+THM Rect Rect.encode.eq_2 #[]
+AX Rect Rect.S.noConfusion #[]
+AX Rect Rect.relabel.match_1 #[propext]
+AX Rect Rect.S.bot #[]
+AX Rect Rect.nonInverse #[propext]
+THM Rect Rect.nonInverse #[propext]
+AX Rect Rect.S.mid.injEq #[propext]
+THM Rect Rect.S.mid.injEq #[propext]
+AX Rect Rect.rank.eq_2 #[]
+THM Rect Rect.rank.eq_2 #[]
+AX Rect Rect.pull.eq_4 #[Quot.sound, Classical.choice, propext]
+THM Rect Rect.pull.eq_4 #[Quot.sound, Classical.choice, propext]
+AX Rect Rect.allUpperMaps #[Quot.sound]
+THM Rect Rect.allUpperMaps #[Quot.sound]
+AX Rect Rect.swap.eq_1 #[propext]
+THM Rect Rect.swap.eq_1 #[propext]
+AX Rect Rect.S.recOn #[]
+AX Rect Rect.upperOp #[]
+AX Rect Rect.encode.eq_3 #[]
+THM Rect Rect.encode.eq_3 #[]
+AX Rect Rect.S.rec #[]
+AX Rect Rect.within #[propext]
+THM Rect Rect.within #[propext]
+AX Rect Rect.push.eq_3 #[Quot.sound, Classical.choice, propext]
+THM Rect Rect.push.eq_3 #[Quot.sound, Classical.choice, propext]
+AX Rect Rect.encode #[]
+AX Rect Rect.S.bot.injEq #[propext]
+THM Rect Rect.S.bot.injEq #[propext]
+AX Rect Rect.op.eq_3 #[]
+THM Rect Rect.op.eq_3 #[]
+AX Rect Rect.denumerable._proof_1_5 #[Quot.sound, propext]
+THM Rect Rect.denumerable._proof_1_5 #[Quot.sound, propext]
+AX Rect Rect.parity #[]
+AX Rect Rect.denumerable._proof_1_18 #[Quot.sound, propext]
+THM Rect Rect.denumerable._proof_1_18 #[Quot.sound, propext]
+AX Rect Rect.pullPush.match_1_1 #[]
+AX Rect Rect.noMiddle._proof_1_1 #[propext]
+THM Rect Rect.noMiddle._proof_1_1 #[propext]
+AX Rect Rect.down #[]
+AX Rect Rect.op.match_1 #[]
+AX Rect _private.Rect.0.Rect.relabel.match_1.splitter #[propext]
+AX Rect Rect.push.match_1 #[]
+AX Rect Rect.relabel._sparseCasesOn_1.else_eq #[propext]
+THM Rect Rect.relabel._sparseCasesOn_1.else_eq #[propext]
+AX Rect Rect.S.bot.noConfusion #[]
+AX Rect Rect.denumerable._proof_1_11 #[Quot.sound, propext]
+THM Rect Rect.denumerable._proof_1_11 #[Quot.sound, propext]
+AX Rect _private.Rect.0.Rect.parityProduct #[]
+THM Rect _private.Rect.0.Rect.parityProduct #[]
+AX Rect Rect.upperOp.eq_1 #[]
+THM Rect Rect.upperOp.eq_1 #[]
+AX Rect Rect.pull.eq_2 #[Quot.sound, Classical.choice, propext]
+THM Rect Rect.pull.eq_2 #[Quot.sound, Classical.choice, propext]
+AX Rect Rect.noMiddle._proof_1_6 #[Quot.sound, Classical.choice, propext]
+THM Rect Rect.noMiddle._proof_1_6 #[Quot.sound, Classical.choice, propext]
+AX Rect Rect.denumerable._proof_1_9 #[Quot.sound, propext]
+THM Rect Rect.denumerable._proof_1_9 #[Quot.sound, propext]
+AX Rect Rect.op.eq_5 #[]
+THM Rect Rect.op.eq_5 #[]
+AX Rect Rect.push.eq_5 #[Quot.sound, Classical.choice, propext]
+THM Rect Rect.push.eq_5 #[Quot.sound, Classical.choice, propext]
+AX Rect Rect.denumerable._proof_1_6 #[Quot.sound, propext]
+THM Rect Rect.denumerable._proof_1_6 #[Quot.sound, propext]
+AX Rect _private.Rect.0.Rect.nodupMap #[Quot.sound, propext]
+THM Rect _private.Rect.0.Rect.nodupMap #[Quot.sound, propext]
+AX Rect Rect.pull.eq_1 #[Quot.sound, Classical.choice, propext]
+THM Rect Rect.pull.eq_1 #[Quot.sound, Classical.choice, propext]
+AX Rect Rect.denumerable._proof_1_14 #[Quot.sound, propext]
+THM Rect Rect.denumerable._proof_1_14 #[Quot.sound, propext]
+AX Rect Rect.S.mid #[]
+AX Rect Rect.pushBij #[Quot.sound, Classical.choice, propext]
+THM Rect Rect.pushBij #[Quot.sound, Classical.choice, propext]
+AX Rect Rect.S.bot.inj #[]
+THM Rect Rect.S.bot.inj #[]
+AX Rect Rect.op.eq_9 #[]
+THM Rect Rect.op.eq_9 #[]
+AX Rect Rect.op.eq_7 #[]
+THM Rect Rect.op.eq_7 #[]
+AX Rect Rect.pushProduct._proof_1_20 #[Quot.sound, propext]
+THM Rect Rect.pushProduct._proof_1_20 #[Quot.sound, propext]
+MODULE Main 24
+AX Main Research.crossTwins._proof_1_1 #[]
+THM Main Research.crossTwins._proof_1_1 #[]
+AX Main Research.sharpTwins #[Quot.sound, Classical.choice, propext]
+THM Main Research.sharpTwins #[Quot.sound, Classical.choice, propext]
+AX Main Research.SameData.order #[Quot.sound, Classical.choice, propext]
+THM Main Research.SameData.order #[Quot.sound, Classical.choice, propext]
+AX Main Research.sameData #[Quot.sound, Classical.choice, propext]
+THM Main Research.sameData #[Quot.sound, Classical.choice, propext]
+AX Main Research.SameData.rec #[Quot.sound, Classical.choice, propext]
+AX Main Research.finiteMiddle #[Quot.sound, Classical.choice, propext]
+THM Main Research.finiteMiddle #[Quot.sound, Classical.choice, propext]
+AX Main Research.finiteTwins #[Quot.sound, Classical.choice, propext]
+THM Main Research.finiteTwins #[Quot.sound, Classical.choice, propext]
+AX Main Research.SameData.recOn #[Quot.sound, Classical.choice, propext]
+AX Main Research.SameData.inside #[Quot.sound, Classical.choice, propext]
+THM Main Research.SameData.inside #[Quot.sound, Classical.choice, propext]
+AX Main Research.rectangular #[Quot.sound, Classical.choice, propext]
+THM Main Research.rectangular #[Quot.sound, Classical.choice, propext]
+AX Main Research.imageBand #[Quot.sound, Classical.choice, propext]
+THM Main Research.imageBand #[Quot.sound, Classical.choice, propext]
+AX Main Research.SameData.factors #[Quot.sound, Classical.choice, propext]
+THM Main Research.SameData.factors #[Quot.sound, Classical.choice, propext]
+AX Main Research.SameData.ideals #[Quot.sound, Classical.choice, propext]
+THM Main Research.SameData.ideals #[Quot.sound, Classical.choice, propext]
+AX Main Research.twoThresholds #[Quot.sound, Classical.choice, propext]
+THM Main Research.twoThresholds #[Quot.sound, Classical.choice, propext]
+AX Main Research.SameData.casesOn #[Quot.sound, Classical.choice, propext]
+AX Main Research.classesInfinite #[Quot.sound, Classical.choice, propext]
+THM Main Research.classesInfinite #[Quot.sound, Classical.choice, propext]
+AX Main Research.SameData.mk #[Quot.sound, Classical.choice, propext]
+AX Main Research.sameGrid #[Quot.sound, Classical.choice, propext]
+THM Main Research.sameGrid #[Quot.sound, Classical.choice, propext]
+AX Main Research.SameData #[Quot.sound, Classical.choice, propext]
+AX Main Research.SameData.green #[Quot.sound, Classical.choice, propext]
+THM Main Research.SameData.green #[Quot.sound, Classical.choice, propext]
+AX Main Research.problem15_2_subclass #[Quot.sound, Classical.choice, propext]
+THM Main Research.problem15_2_subclass #[Quot.sound, Classical.choice, propext]
+AX Main Research.crossTwins #[Quot.sound, Classical.choice, propext]
+THM Main Research.crossTwins #[Quot.sound, Classical.choice, propext]
+AX Main Grid.Cross.eq_1 #[]
+THM Main Grid.Cross.eq_1 #[]
+AX Main Research.SameData.mk._flat_ctor #[Quot.sound, Classical.choice, propext]
+DELTA 810
+REPLAY Small.rank.eq_4
+REPLAY Small.inv.eq_1
+REPLAY Layers.rightRank
+REPLAY Small.op.eq_2
+REPLAY Grid.Need
+REPLAY Rect.push.match_1
+REPLAY Small.rank.eq_1
+REPLAY Grid.S.noConfusionType
+REPLAY Grid.Vert.Valid.spare
+REPLAY Rect.op.eq_7
+REPLAY Route.Good.lab
+REPLAY Layers.L
+REPLAY Rect.denumerable._proof_1_18
+REPLAY Grid.connection._proof_1_20
+REPLAY Small.negative._proof_1_1
+REPLAY Layers.rTransfer
+REPLAY Rect.denumerable._proof_1_8
+REPLAY Research.SameData.mk._flat_ctor
+REPLAY Layers.sameCellsOfEqual
+REPLAY Rect.op.eq_8
+REPLAY Small.low
+REPLAY Grid.narrow._proof_1_1
+REPLAY Layers.Regular
+REPLAY Grid.horizontalThreshold
+REPLAY Grid.base
+REPLAY Grid.project.eq_1
+REPLAY Layers.JLe
+REPLAY Grid.crossId
+REPLAY Grid.op.eq_1
+REPLAY Small.upperOp
+REPLAY Grid.pick
+REPLAY Grid.S.ctorIdx
+REPLAY _private.Rect.0.Rect.parityPerm
+REPLAY Grid.crossZero._proof_1_6
+REPLAY Grid.escapeBoth._proof_1_2
+REPLAY Layers.SameCells
+REPLAY Grid.col.eq_2
+REPLAY Small.unrouteRoute.match_1_1
+REPLAY _private.Rect.0.Rect.relabel.match_1.eq_2
+REPLAY Rect.pullPush._proof_1_13
+REPLAY Small.unrouteRoute
+REPLAY Rect.S.top.noConfusion
+REPLAY _private.Rect.0.Rect.parityProduct
+REPLAY Grid.spareTop
+REPLAY Route.fillRow
+REPLAY Research.crossTwins
+REPLAY Grid.swapBij._proof_1_1
+REPLAY Grid.slice._proof_1_2
+REPLAY Grid.op.match_1.congr_eq_1
+REPLAY Small.S.rec
+REPLAY Grid.rightBij
+REPLAY Rect.pushProduct
+REPLAY Small.direct
+REPLAY Small.M.cell.noConfusion
+REPLAY Route.Good.bounded
+REPLAY Grid.dualNoFit._proof_1_3
+REPLAY Grid.dualNoFit.match_1_1
+REPLAY Research.SameData.recOn
+REPLAY Grid.countablyInfinite._proof_1_10
+REPLAY Small.col.eq_3
+REPLAY Grid.leftBij._proof_1_4
+REPLAY Layers.Graded.mk
+REPLAY Grid.verticalThreshold
+REPLAY Small.inv.match_1
+REPLAY Layers.Denumerable
+REPLAY Rect.noMiddle
+REPLAY Rect.denumerable._proof_1_13
+REPLAY Grid.fewGaps._proof_1_1
+REPLAY Grid.imageBound._proof_1_1
+REPLAY Route.Good
+REPLAY Route.insertGood._proof_1_2
+REPLAY Small.uncolumn.eq_2
+REPLAY Small.unroute.eq_8
+REPLAY Small.route.eq_5
+REPLAY Grid.op.eq_6
+REPLAY Grid.col.eq_3
+REPLAY Grid.crossTwo
+REPLAY Small.twoNecessary
+REPLAY Rect.direct
+REPLAY Grid.rightFill
+REPLAY _private.FiniteCase.0.Small.inv.match_1.splitter
+REPLAY Grid.countablyInfinite._proof_1_5
+REPLAY Grid.shiftMiss._proof_1_1
+REPLAY Grid.middleRight._proof_1_3
+REPLAY Grid.Vert.Done
+REPLAY Grid.sameLevel
+REPLAY Grid.Vert.addColumn
+REPLAY Layers.Graded.casesOn
+REPLAY Layers.D
+REPLAY Grid.op.eq_9
+REPLAY Grid.narrow._proof_1_2
+REPLAY Small.inv._sparseCasesOn_1
+REPLAY Layers.JFiber
+REPLAY Layers.ideal
+REPLAY Grid.encode.eq_2
+REPLAY Grid.encode.match_1.congr_eq_2
+REPLAY Grid.Wide
+REPLAY Layers.lTransfer
+REPLAY Grid.S.mid
+REPLAY Rect.S.recOn
+REPLAY Small.bad
+REPLAY Small.routeUnroute
+REPLAY Rect.encode.eq_3
+REPLAY Small.negative._proof_1_2
+REPLAY Grid.coordinates._proof_1_8
+REPLAY Grid.spareBot._proof_1_4
+REPLAY Grid.dualSupport
+REPLAY Small.col.eq_2
+REPLAY Route.Covers
+REPLAY Rect.parity.eq_1
+REPLAY Rect.S.ctorIdx
+REPLAY Rect.intertwine
+REPLAY Small.route.eq_1
+REPLAY Small.op.eq_9
+REPLAY Rect.allUpperMaps
+REPLAY Layers.Graded
+REPLAY Small.forwardBack
+REPLAY Layers.gradedMin
+REPLAY _private.Grid.0.Grid.encode.match_1.eq_1
+REPLAY Small.column._sparseCasesOn_1.else_eq
+REPLAY Route.Good.recOn
+REPLAY Small.route
+REPLAY Small.generate
+REPLAY Small.S.mid.injEq
+REPLAY Grid.project.eq_3
+REPLAY Small.op.eq_7
+REPLAY Small.rees._sparseCasesOn_1.else_eq
+REPLAY Research.finiteTwins
+REPLAY _private.FiniteIff.0.Small.column.match_1.eq_2
+REPLAY Grid.makePairs._proof_1_2
+REPLAY Small.fill._proof_1_1
+REPLAY Rect.denumerable._proof_1_7
+REPLAY Grid.sizeBound._proof_1_6
+REPLAY Grid.Vert.avoid
+REPLAY Rect.move
+REPLAY Small.reesAssoc
+REPLAY Small.encode.eq_3
+REPLAY Grid.slice._proof_1_4
+REPLAY Layers.unitsOfRegular
+REPLAY Grid.encode.eq_1
+REPLAY Rect.pull.eq_2
+REPLAY Grid.encode.eq_3
+REPLAY Research.rectangular
+REPLAY Rect.push
+REPLAY Layers.leftLocal._proof_1_1
+REPLAY Grid.connection._proof_1_18
+REPLAY Small.denumerable._proof_1_16
+REPLAY Grid.Vert.Reserved
+REPLAY Route.Good.ok
+REPLAY Small.op.eq_8
+REPLAY Research.classesInfinite
+REPLAY Small.denumerable._proof_1_14
+REPLAY Rect.push.eq_4
+REPLAY _private.Rect.0.Rect.relabel.match_1.splitter
+REPLAY Small.bad.eq_1
+REPLAY Grid.Hom
+REPLAY Small.lowerOp
+REPLAY Small.output
+REPLAY Rect.allM._proof_1
+REPLAY Grid.suffix
+REPLAY Small.columnBij._proof_1_5
+REPLAY Small.S.casesOn
+REPLAY Small.rank.match_1
+REPLAY Grid.Linked
+REPLAY Grid.S.rec
+REPLAY Small.S.top.injEq
+REPLAY Grid.right
+REPLAY Rect.S.noConfusionType
+REPLAY Grid.Vert.Supply
+REPLAY Grid.Support.recOn
+REPLAY Grid.spread._proof_1_2
+REPLAY Research.SameData.rec
+REPLAY Grid.transposeNarrow
+REPLAY Grid.S.bot.inj
+REPLAY Grid.rank.eq_1
+REPLAY Small.nonInverse
+REPLAY Layers.rightIdeal
+REPLAY Grid.extendPrefix
+REPLAY Grid.row.eq_1
+REPLAY Grid.Deep
+REPLAY Small.routeProduct
+REPLAY Grid.Miss.eq_1
+REPLAY Small.denumerable._proof_1_20
+REPLAY Small.graded
+REPLAY Small.unroute.eq_2
+REPLAY Small.positive
+REPLAY Rect.push.eq_5
+REPLAY Small.denumerable._proof_1_17
+REPLAY Rect.op.eq_6
+REPLAY Rect.S.mid.inj
+REPLAY Grid.Vert.Valid.casesOn
+REPLAY Small.encode.match_1
+REPLAY Layers.Lines.casesOn
+REPLAY Layers.rightLocal._proof_1_1
+REPLAY Small.forceOutside
+REPLAY Small.fill
+REPLAY Grid.assoc._proof_1_16
+REPLAY Rect.noMiddle._proof_1_1
+REPLAY Small.denumerable._proof_1_10
+REPLAY Small.S.recOn
+REPLAY Grid.spareTop._proof_1_5
+REPLAY Grid.swap.eq_1
+REPLAY Small.op.match_1
+REPLAY Small.M.rec
+REPLAY _private.FiniteCase.0.Small.rees.match_1.eq_2
+REPLAY Small.unroute.eq_6
+REPLAY Rect.op.eq_1
+REPLAY Grid.crossZero.match_1_1
+REPLAY Rect.midOp.eq_1
+REPLAY Rect.pushProduct._proof_1_20
+REPLAY Rect.push.eq_2
+REPLAY Rect.level
+REPLAY Small.forwardBij
+REPLAY Function.Bijective
+REPLAY Rect.nonInverse
+REPLAY Research.finiteMiddle
+REPLAY Small.routeUnroute.match_1_15
+REPLAY Grid.finiteBound._proof_1_1
+REPLAY Grid.finiteSlots._proof_1_2
+REPLAY Grid.capacityIff
+REPLAY Grid.fixed
+REPLAY Small.M.noConfusionType
+REPLAY Grid.forcedBottom
+REPLAY Grid.threshold
+REPLAY Grid.crossSucc
+REPLAY Grid.countablyInfinite._proof_1_9
+REPLAY Grid.op.eq_2
+REPLAY Grid.assoc._proof_1_20
+REPLAY Route.Good.mk._flat_ctor
+REPLAY Rect.S.top.sizeOf_spec
+REPLAY Grid.rightFill._proof_1_1
+REPLAY Layers.HasCM
+REPLAY Small.fourSurj._proof_1_1
+REPLAY Research.crossTwins._proof_1_1
+REPLAY Grid.middleRight._proof_1_1
+REPLAY Grid.sizeBound._proof_1_3
+REPLAY Grid.op.eq_4
+REPLAY Grid.verticalRoute
+REPLAY Grid.constant
+REPLAY Small.instDecidableFour
+REPLAY Small.fourSurj._proof_1_2
+REPLAY Small.unroute.eq_4
+REPLAY Grid.necessary
+REPLAY Grid.op.match_1.congr_eq_4
+REPLAY Grid.S.recOn
+REPLAY Grid.connection._proof_1_19
+REPLAY Layers.Lines.left
+REPLAY Rect.noMiddle._proof_1_6
+REPLAY Grid.imageBound._proof_1_3
+REPLAY Grid.S
+REPLAY Rect.forwardBij
+REPLAY Small.op.eq_3
+REPLAY Small.M.zero
+REPLAY Small.route.match_1
+REPLAY Rect.denumerable._proof_1_9
+REPLAY Grid.sufficient
+REPLAY Small.S.mid.sizeOf_spec
+REPLAY Grid.op.eq_5
+REPLAY Grid.coordinates._proof_1_7
+REPLAY Small.denumerable._proof_1_12
+REPLAY Rect.compatible
+REPLAY Grid.shiftMiss
+REPLAY Small.rank.eq_2
+REPLAY Small.T
+REPLAY Grid.Used
+REPLAY Grid.connection._proof_1_16
+REPLAY Grid.col.eq_1
+REPLAY Layers.Graded.assoc
+REPLAY Grid.encode.match_1.congr_eq_3
+REPLAY Layers.greenAgree
+REPLAY Small.S.ctorIdx
+REPLAY Grid.nonInverse
+REPLAY Small.forward
+REPLAY Grid.makePairs._proof_1_1
+REPLAY Small.Four
+REPLAY Grid.verticalNecessary._proof_1_2
+REPLAY Rect.S.bot.inj
+REPLAY Grid.row
+REPLAY Grid.leftBij._proof_1_6
+REPLAY Route.insertGood
+REPLAY Rect.denumerable._proof_1_17
+REPLAY Small.fourSurj._proof_1_4
+REPLAY Grid.labelBound
+REPLAY Grid.countablyInfinite._proof_1_6
+REPLAY Rect.anyConnections
+REPLAY Small.denumerable._proof_1_13
+REPLAY Grid.makePairs._proof_1_3
+REPLAY Rect.pull.eq_1
+REPLAY Small.rees.match_1
+REPLAY Small.compatible
+REPLAY Layers.leftLocal
+REPLAY Layers.jLeIff
+REPLAY Layers.rightLocal
+REPLAY Small.coordinates
+REPLAY Small.M.ctorIdx
+REPLAY Grid.swapBij
+REPLAY Grid.spread
+REPLAY Grid.slice._proof_1_1
+REPLAY Rect.rank
+REPLAY Rect.S._sizeOf_1
+REPLAY Grid.imageBound
+REPLAY Grid.swap
+REPLAY Research.sharpTwins
+REPLAY Small.col.eq_1
+REPLAY Rect.denumerable
+REPLAY Rect.S.mid.injEq
+REPLAY Research.SameData.casesOn
+REPLAY Layers.code
+REPLAY Rect.pushBij
+REPLAY Rect.M
+REPLAY Grid.makePairs._proof_1_5
+REPLAY Grid.S.bot.noConfusion
+REPLAY Rect.S.top
+REPLAY Rect.denumerable._proof_1_5
+REPLAY Small.denumerable._proof_1_15
+REPLAY Layers.idealsAgree
+REPLAY Rect.graded
+REPLAY Grid.homIff
+REPLAY Rect.S.bot.sizeOf_spec
+REPLAY Grid.dualNoFit._proof_1_6
+REPLAY Grid.Vertical
+REPLAY Grid.encode.match_1
+REPLAY Grid.S.mid.injEq
+REPLAY Grid.op.match_1.congr_eq_5
+REPLAY _private.Rect.0.Rect.relabel.match_1.eq_1
+REPLAY Small.topOccupied
+REPLAY Grid.preimage
+REPLAY Grid.graded._proof_1_16
+REPLAY Rect.encode
+REPLAY Grid.base.eq_1
+REPLAY Small.denumerable
+REPLAY Rect.positive
+REPLAY Small.denumerable._proof_1_6
+REPLAY Rect.relabel.eq_1
+REPLAY Grid.dualNoFit._proof_1_4
+REPLAY Rect.rank.eq_3
+REPLAY Grid.S.bot.injEq
+REPLAY Grid.suffix.match_1
+REPLAY Layers.jIff
+REPLAY Grid.slice
+REPLAY Small.denumerable._proof_1_9
+REPLAY Small.rees
+REPLAY Grid.project
+REPLAY Layers.leftTrans
+REPLAY Grid.graded._proof_1_18
+REPLAY Rect.S.mid
+REPLAY Rect.pullPush.match_1_1
+REPLAY Layers.Graded.generate
+REPLAY Small.uncolumn.eq_1
+REPLAY Rect.T
+REPLAY Small.coordinates._proof_1_9
+REPLAY Small.row.eq_2
+REPLAY Rect.denumerable._proof_1_11
+REPLAY Small.S.noConfusion
+REPLAY Rect.parity
+REPLAY Grid.spareBot._proof_1_5
+REPLAY Layers.rightTrans
+REPLAY _private.FiniteCase.0.Small.rees.match_1.splitter
+REPLAY Grid.crossNarrow
+REPLAY Rect.S.bot.injEq
+REPLAY Grid.verticalNecessary._proof_1_1
+REPLAY Rect.denumerable._proof_1_4
+REPLAY Grid.makePlan
+REPLAY Grid.crossNarrow._proof_1_1
+REPLAY Grid.dualNoFit
+REPLAY Small.S.top.noConfusion
+REPLAY Route.infiniteRoute
+REPLAY Small.unroute.eq_5
+REPLAY Small.op.eq_5
+REPLAY Small.column.eq_1
+REPLAY Small.encode.eq_1
+REPLAY _private.FiniteCase.0.Small.rank.match_1.eq_4
+REPLAY Layers.factorsAgree
+REPLAY Grid.sizeBound._proof_1_1
+REPLAY Route.Graph
+REPLAY Grid.rank.eq_3
+REPLAY Grid.spareTop._proof_1_4
+REPLAY Rect.xorObstruction
+REPLAY Research.sameGrid
+REPLAY Grid.countablyInfinite._proof_1_7
+REPLAY Small.denumerable._proof_1_7
+REPLAY Small.backForward
+REPLAY Route.insertEdge
+REPLAY Grid.row.eq_2
+REPLAY Rect.allLowerMaps
+REPLAY Grid.Vert.Valid.mk._flat_ctor
+REPLAY Small.unroute
+REPLAY Small.denumerable._proof_1_19
+REPLAY Grid.middleRight._proof_1_2
+REPLAY Grid.op.match_1.congr_eq_2
+REPLAY Grid.countablyInfinite
+REPLAY Grid.finiteBound._proof_1_2
+REPLAY _private.Grid.0.Grid.op.match_1.eq_2
+REPLAY Small.unroute.match_1
+REPLAY Rect.forward
+REPLAY Grid.encode
+REPLAY Grid.preimage._proof_1_4
+REPLAY Grid.fewGaps
+REPLAY Rect.pushPull
+REPLAY Grid.op.eq_8
+REPLAY _private.FiniteCase.0.Small.rank.match_1.eq_1
+REPLAY Grid.crossSupport
+REPLAY Rect.S.mid.sizeOf_spec
+REPLAY Research.twoThresholds
+REPLAY Layers.linesOfGrid
+REPLAY Rect.rank.eq_2
+REPLAY Rect.pull.match_1
+REPLAY Rect.low
+REPLAY _private.Grid.0.Grid.op.match_1.eq_5
+REPLAY Route.fillCol
+REPLAY Small.rees._sparseCasesOn_1
+REPLAY Small.M.cell.sizeOf_spec
+REPLAY Rect.encode.eq_1
+REPLAY Small.down
+REPLAY Grid.S.noConfusion
+REPLAY Layers.lIff
+REPLAY Small.routeBij
+REPLAY Small.denumerable._proof_1_5
+REPLAY Small.columnBij
+REPLAY Rect.down.eq_1
+REPLAY Grid.criterion
+REPLAY Grid.S._sizeOf_inst
+REPLAY Grid.countablyInfinite._proof_1_8
+REPLAY Rect.pull.eq_5
+REPLAY Grid.Support
+REPLAY Grid.project.eq_2
+REPLAY Rect.lowerOp
+REPLAY Small.assoc
+REPLAY Small.cover
+REPLAY Rect.pull.eq_4
+REPLAY Small.col
+REPLAY Small.op.eq_4
+REPLAY Research.SameData.factors
+REPLAY Grid.S.mid.noConfusion
+REPLAY Small.outside
+REPLAY Grid.op.match_1.congr_eq_7
+REPLAY Grid.coordinates
+REPLAY Grid.tailMap.eq_1
+REPLAY Grid.op.match_1.congr_eq_9
+REPLAY _private.FiniteCase.0.Small.inv.match_1.eq_2
+REPLAY Grid.escapeBoth._proof_1_1
+REPLAY Grid.sizeBound._proof_1_5
+REPLAY Grid.left
+REPLAY Layers.R
+REPLAY Grid.imageBound._proof_1_2
+REPLAY Small.S.top
+REPLAY Rect.regular
+REPLAY Grid.assoc._proof_1_19
+REPLAY Grid.crossZero._proof_1_4
+REPLAY Grid.right.eq_2
+REPLAY Grid.op.match_1.congr_eq_3
+REPLAY Grid.left.eq_2
+REPLAY Small.S.bot.noConfusion
+REPLAY Grid.tailMap
+REPLAY Rect.assoc
+REPLAY Rect.noMiddle._proof_1_5
+REPLAY Grid.Support.rows
+REPLAY Small.row.eq_3
+REPLAY Rect.relabel.eq_2
+REPLAY Small.badConstant
+REPLAY Research.SameData
+REPLAY _private.Grid.0.Grid.op.match_1.eq_8
+REPLAY Grid.leftBij
+REPLAY Rect.op.eq_9
+REPLAY Grid.Support.casesOn
+REPLAY _private.Common.0.Layers.codeLt
+REPLAY Small.encode
+REPLAY Grid.request._proof_1
+REPLAY Small.S.mid.inj
+REPLAY Grid.verticalNecessary
+REPLAY Layers.Graded.bound
+REPLAY _private.Grid.0.Grid.op.match_1.splitter
+REPLAY Small.M.zero.sizeOf_spec
+REPLAY Route.Ext
+REPLAY Research.SameData.mk
+REPLAY Small.forward.match_1
+REPLAY Rect.lowerOp.eq_1
+REPLAY Grid.Extra
+REPLAY Grid.Key
+REPLAY Rect.swap.eq_1
+REPLAY Grid.S.mid.sizeOf_spec
+REPLAY Small.S.bot.injEq
+REPLAY Rect.relabel
+REPLAY Layers.Lines.right
+REPLAY Layers.Lines.cell
+REPLAY Layers.LocalUnits
+REPLAY _private.Grid.0.Grid.op.match_1.eq_4
+REPLAY Grid.sizeBound._proof_1_4
+REPLAY Small.route.eq_6
+REPLAY Grid.left.eq_1
+REPLAY Small.backForward._proof_1_3
+REPLAY Rect.denumerable._proof_1_14
+REPLAY _private.Grid.0.Grid.op.match_1.eq_6
+REPLAY Layers.Lines.mk
+REPLAY Grid.assoc._proof_1_24
+REPLAY Research.SameData.order
+REPLAY Rect.S.noConfusion
+REPLAY Grid.crossZero._proof_1_3
+REPLAY Grid.shift
+REPLAY _private.Grid.0.Grid.op.match_1.eq_3
+REPLAY Small.complement
+REPLAY Grid.Vert.extendPair
+REPLAY Grid.S.top.injEq
+REPLAY Route.insertGood._proof_1_1
+REPLAY Small.M._sizeOf_1
+REPLAY Grid.Cross
+REPLAY Layers.H
+REPLAY Grid.Vert.Valid.mk
+REPLAY Layers.leftRank
+REPLAY Small.fourSurj._proof_1_5
+REPLAY Small.row
+REPLAY Grid.Vert.Valid.rec
+REPLAY Grid.middleChoices
+REPLAY Grid.Gap
+REPLAY Small.denumerable._proof_1_8
+REPLAY Layers.Lines.block
+REPLAY Rect.upperOp
+REPLAY Rect.flipTwice
+REPLAY Grid.countablyInfinite._proof_1_4
+REPLAY Small.back
+REPLAY Small.col.eq_4
+REPLAY Grid.op
+REPLAY _private.FiniteCase.0.Small.rank.match_1.eq_2
+REPLAY Layers.Graded.mk._flat_ctor
+REPLAY Route.extendBoth
+REPLAY Small.fourSurj._proof_1_6
+REPLAY Small.coordinates._proof_1_10
+REPLAY Rect.relabel._sparseCasesOn_1
+REPLAY Grid.Omits
+REPLAY Research.problem15_2_subclass
+REPLAY Rect.relabel.match_1
+REPLAY Grid.assoc._proof_1_14
+REPLAY Grid.S.bot.sizeOf_spec
+REPLAY Grid.assoc._proof_1_15
+REPLAY Rect.S.casesOn
+REPLAY Rect.S._sizeOf_inst
+REPLAY Grid.Support.cols
+REPLAY Rect.relabel._sparseCasesOn_1.else_eq
+REPLAY Rect.op.match_1
+REPLAY Grid.narrow
+REPLAY Small.negative._proof_1_3
+REPLAY Grid.encode.match_1.congr_eq_1
+REPLAY Grid.countablyInfinite._proof_1_11
+REPLAY Grid.tailKey._proof_1_4
+REPLAY Small.S.top.inj
+REPLAY Rect.S.bot.noConfusion
+REPLAY Route.Good.col
+REPLAY Rect.pushPull.match_1_1
+REPLAY Layers.Lines.recOn
+REPLAY Small.routeProduct.match_1_1
+REPLAY Rect.noMiddle._proof_1_2
+REPLAY Grid.S.top.inj
+REPLAY Rect.noMiddle._proof_1_7
+REPLAY Grid.Miss
+REPLAY Grid.op.eq_3
+REPLAY Rect.rank.match_1
+REPLAY Grid.extendPrefix._proof_1_1
+REPLAY Grid.Vert.Valid.rare
+REPLAY _private.FiniteCase.0.Small.rank.match_1.splitter
+REPLAY Small.bound
+REPLAY Small.route.match_3
+REPLAY Rect.S.mid.noConfusion
+REPLAY Research.imageBand
+REPLAY Grid.assoc._proof_1_21
+REPLAY Small.negative
+REPLAY Small.M.casesOn
+REPLAY Grid.Linked.eq_1
+REPLAY Grid.verticalSufficient
+REPLAY Grid.left.match_1
+REPLAY Layers.Graded.rec
+REPLAY Rect.noMiddle._proof_1_3
+REPLAY Grid.slice._proof_1_3
+REPLAY Small.S.mid
+REPLAY Small.complement._proof_1_1
+REPLAY Small.row.eq_1
+REPLAY Grid.request
+REPLAY Small.column._sparseCasesOn_2
+REPLAY Grid.assoc._proof_1_17
+REPLAY Grid.row.match_1
+REPLAY Grid.rightFill.match_1_2
+REPLAY Grid.leftBij._proof_1_7
+REPLAY Grid.capacityIff._proof_1_1
+REPLAY Grid.sizeBound
+REPLAY Rect.denumerable._proof_1_15
+REPLAY Small.rees._proof_1
+REPLAY Grid.GoodPair
+REPLAY Rect.pullPush
+REPLAY Layers.codeInjective._proof_1_1
+REPLAY Grid.cofinalImage
+REPLAY Grid.connection
+REPLAY Rect.S.rec
+REPLAY Small.forwardBack.match_1_1
+REPLAY Small.column
+REPLAY Grid.crossZero
+REPLAY _private.Grid.0.Grid.op.match_1.eq_1
+REPLAY _private.FiniteIff.0.Small.column.match_1.eq_1
+REPLAY Grid.Vert.Valid
+REPLAY Grid.op.eq_7
+REPLAY Small.inv._sparseCasesOn_1.else_eq
+REPLAY Rect.pushProduct.match_1_1
+REPLAY Rect.swap
+REPLAY Route.Good.mk
+REPLAY Layers.idealIff._proof_1_1
+REPLAY Rect.S
+REPLAY Small.op.eq_6
+REPLAY Layers.Lines
+REPLAY Grid.S.top.noConfusion
+REPLAY Small.upperOp.eq_1
+REPLAY Rect.twice
+REPLAY Layers.codeInjective
+REPLAY Layers.cellsSymm
+REPLAY Rect.push.eq_1
+REPLAY Grid.assoc
+REPLAY Rect.S.top.injEq
+REPLAY Rect.denumerable._proof_1_6
+REPLAY Small.S
+REPLAY Grid.dualNoFit._proof_1_5
+REPLAY Grid.increasing
+REPLAY Layers.unitsOfRegular._proof_1_1
+REPLAY Small.denumerable._proof_1_21
+REPLAY Layers.Lines.mk._flat_ctor
+REPLAY Rect.encode.eq_2
+REPLAY Grid.S.bot
+REPLAY Small.column._sparseCasesOn_1
+REPLAY Route.decode
+REPLAY Rect.allM
+REPLAY Grid.tailKey
+REPLAY Grid.S.top
+REPLAY Small.S._sizeOf_inst
+REPLAY Small.M.recOn
+REPLAY Research.SameData.ideals
+REPLAY _private.FiniteCase.0.Small.inv.match_1.eq_1
+REPLAY _private.FiniteCase.0.Small.rees.match_1.eq_1
+REPLAY Grid.rank
+REPLAY Small.S.mid.noConfusion
+REPLAY Small.M.cell
+REPLAY Grid.finiteSlots._proof_1_4
+REPLAY Grid.Plan
+REPLAY Small.lowerOp.eq_1
+REPLAY Grid.countablyInfinite._proof_1_12
+REPLAY Small.uncolumn
+REPLAY Small.S.noConfusionType
+REPLAY Layers.J
+REPLAY Rect.op.eq_4
+REPLAY Rect.op.eq_5
+REPLAY _private.Rect.0.Rect.nodupMap
+REPLAY Grid.Vert.stages
+REPLAY Rect.S.top.inj
+REPLAY Grid.Fits
+REPLAY Grid.Capacity
+REPLAY Grid.fillOdds
+REPLAY Small.column._sparseCasesOn_2.else_eq
+REPLAY Small.rank.eq_3
+REPLAY Small.route.eq_2
+REPLAY Layers.factorEq
+REPLAY Rect.midOp
+REPLAY _private.Grid.0.Grid.op.match_1.eq_9
+REPLAY Grid.Vert.emptyValid
+REPLAY Small.inv.eq_2
+REPLAY Small.S.bot.sizeOf_spec
+REPLAY _private.Grid.0.Grid.op.match_1.eq_7
+REPLAY Grid.finiteBound
+REPLAY Small.column._proof_1
+REPLAY Grid.right.eq_1
+REPLAY Small.unroute.eq_7
+REPLAY Grid.Rich
+REPLAY _private.Grid.0.Grid.encode.match_1.eq_3
+REPLAY Grid.labelBound._proof_1_2
+REPLAY Grid.Vert.addGap
+REPLAY Layers.leftIdeal
+REPLAY Small.cover._proof_1_1
+REPLAY Small.denumerable._proof_1_11
+REPLAY Rect.product
+REPLAY _private.FiniteCase.0.Small.rank.match_1.eq_3
+REPLAY Rect.within
+REPLAY Grid.assemble
+REPLAY Route.history
+REPLAY Rect.pull.eq_3
+REPLAY Grid.dual
+REPLAY Grid.spareBot
+REPLAY Grid.crossDeep
+REPLAY Layers.unitsOfRegular._proof_1_2
+REPLAY Grid.op.match_1.congr_eq_8
+REPLAY Grid.classification
+REPLAY Small.within
+REPLAY Grid.S.top.sizeOf_spec
+REPLAY Grid.assoc._proof_1_23
+REPLAY Grid.Vert.Valid.good
+REPLAY Layers.factorOp
+REPLAY Grid.preimage._proof_1_3
+REPLAY Rect.push.eq_3
+REPLAY Small.unroute.eq_3
+REPLAY Grid.Vert.Valid.recOn
+REPLAY Small.row.eq_4
+REPLAY Grid.preimage._proof_1_2
+REPLAY Small.finiteIff
+REPLAY Rect.encode.match_1
+REPLAY _private.Grid.0.Grid.encode.match_1.splitter
+REPLAY Grid.Support.rec
+REPLAY Small.M._sizeOf_inst
+REPLAY Research.sameData
+REPLAY Small.column.eq_2
+REPLAY Small.fromInverse
+REPLAY Small.encode.eq_2
+REPLAY Layers.Graded.recOn
+REPLAY Layers.rIff
+REPLAY Small.S.top.sizeOf_spec
+REPLAY Small.row.match_1
+REPLAY Grid.middleRight
+REPLAY Small.regular
+REPLAY Small.M
+REPLAY Small.rank
+REPLAY Small.forced
+REPLAY Small.rees.eq_1
+REPLAY Small.route.eq_4
+REPLAY Layers.NonInverse
+REPLAY Grid.rank.eq_2
+REPLAY Rect.S.bot
+REPLAY Small.encode.eq_4
+REPLAY Grid.fixedOmits
+REPLAY Rect.noMiddle._proof_1_8
+REPLAY Grid.necessary._proof_1_1
+REPLAY Layers.Mutual
+REPLAY Research.SameData.green
+REPLAY Small.fourSurj
+REPLAY Grid.right.eq_3
+REPLAY Small.S.bot
+REPLAY Small.S.bot.inj
+REPLAY Small.inv
+REPLAY Small.M.cell.inj
+REPLAY Small.backForward.match_1_1
+REPLAY Grid.regular
+REPLAY Small.op
+REPLAY Grid.leftBij._proof_1_5
+REPLAY Small.column.match_1
+REPLAY Grid.makePairs
+REPLAY Small.route.eq_3
+REPLAY Small.op.eq_1
+REPLAY Small.back.match_1
+REPLAY Small.unroute.eq_1
+REPLAY Grid.boundOmissions
+REPLAY Grid.tailKey._proof_1_1
+REPLAY Route.decodeCode
+REPLAY Rect.down
+REPLAY Small.twoSufficient
+REPLAY Route.Good.row
+REPLAY Grid.tailKey._proof_1_2
+REPLAY Route.Good.rec
+REPLAY Small.down.eq_1
+REPLAY Rect.pushPull._proof_1_13
+REPLAY Small.M.cell.injEq
+REPLAY Grid.S.casesOn
+REPLAY Grid.assoc._proof_1_18
+REPLAY Grid.coordinates._proof_1_9
+REPLAY Grid.op.match_1.congr_eq_6
+REPLAY Layers.codeInjective._proof_1_2
+REPLAY Grid.col
+REPLAY Layers.idealIff
+REPLAY Rect.denumerable._proof_1_10
+REPLAY Rect.push._proof_1
+REPLAY Rect.joined
+REPLAY Small.output.match_1_1
+REPLAY Grid.S.mid.inj
+REPLAY Grid.graded
+REPLAY Grid.assoc._proof_1_26
+REPLAY Small.denumerable._proof_1_18
+REPLAY Small.M.noConfusion
+REPLAY Grid.extendPrefix._proof_1_2
+REPLAY Rect.rank.eq_1
+REPLAY Research.SameData.inside
+REPLAY Layers.factorOp.eq_1
+REPLAY Grid.spread._proof_1_1
+REPLAY Rect.noMiddle._proof_1_4
+REPLAY Small.competition
+REPLAY Small.S._sizeOf_1
+REPLAY Grid.S._sizeOf_1
+REPLAY Route.Good.casesOn
+REPLAY Grid.escapeBoth
+REPLAY Small.rees.eq_2
+REPLAY Layers.Lines.rec
+REPLAY Grid.fillOdds._proof_1_1
+REPLAY _private.Grid.0.Grid.encode.match_1.eq_2
+REPLAY Small.units
+REPLAY Grid.left.eq_3
+REPLAY Grid.requestInj
+REPLAY Grid.sizeBound._proof_1_2
+REPLAY Grid.crossZero._proof_1_5
+REPLAY Grid.row.eq_3
+REPLAY Small.fourSurj._proof_1_3
+REPLAY Rect.op.eq_2
+REPLAY Rect.op
+REPLAY Rect.denumerable._proof_1_16
+REPLAY Grid.labelBound._proof_1_1
+REPLAY Rect.pull
+REPLAY Grid.Support.mk._flat_ctor
+REPLAY Rect.denumerable._proof_1_12
+REPLAY Grid.finiteSlots._proof_1_3
+REPLAY _private.Common.0.Layers.codeLt._proof_1_1
+REPLAY Grid.Support.mk
+REPLAY Grid.makePairs._proof_1_4
+REPLAY Grid.assoc._proof_1_22
+REPLAY Rect.upperOp.eq_1
+REPLAY Grid.graded._proof_1_17
+REPLAY Grid.Cross.eq_1
+REPLAY Grid.assoc._proof_1_25
+REPLAY Small.topSupply
+REPLAY Grid.finiteSlots
+REPLAY _private.FiniteIff.0.Small.column.match_1.splitter
+REPLAY Grid.op.match_1
+REPLAY Rect.op.eq_3
+PASS modules=19 entries=810 replayed=810
+exit=0 seconds=10.55
+> leanchecker --fresh --verbose Main
+min free MiB=11510 peak sampled private MiB=908
+replaying Main with --fresh
+exit=0 seconds=62.86
+INVENTORY b584d6d689d5e0644693935b33084434aad25fedcf87fbb0530de9e2e3c29d9f
+NAMED 175
+UTC 2026-12-27T04:43:09.795947+00:00
+PASS full project

@@ -1,0 +1,21 @@
+{
+  "events": {
+    "request_free_right": 5932,
+    "request_left": 6873,
+    "request_reserved_output": 440,
+    "request_reserved_right": 480,
+    "request_top_left": 5507,
+    "request_wide_output": 427,
+    "top_shift": 16521
+  },
+  "group": "S3",
+  "requests_per_role": 432,
+  "status": "PASS",
+  "tables": 16,
+  "tagged_slots": {
+    "checked": 2928,
+    "critical_removed": 336,
+    "feasible": 1591
+  },
+  "trace_sha256": "106d2d182c16e97de03ed7b18f20e8e2beac44864d99906ad0f2543a8c863a28"
+}

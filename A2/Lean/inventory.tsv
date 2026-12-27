@@ -1,0 +1,853 @@
+Assembly	Grid.Need	
+Assembly	Grid.Plan	
+Assembly	Grid.Used	
+Assembly	Grid.assemble	Classical.choice,Quot.sound
+Assembly	Grid.criterion	Classical.choice,Quot.sound,propext
+Assembly	Grid.increasing	
+Assembly	Grid.left	Classical.choice,Quot.sound,propext
+Assembly	Grid.left.eq_1	Classical.choice,Quot.sound,propext
+Assembly	Grid.left.eq_2	Classical.choice,Quot.sound,propext
+Assembly	Grid.left.eq_3	Classical.choice,Quot.sound,propext
+Assembly	Grid.left.match_1	
+Assembly	Grid.leftBij	Classical.choice,Quot.sound,propext
+Assembly	Grid.leftBij._proof_1_4	Classical.choice,Quot.sound,propext
+Assembly	Grid.leftBij._proof_1_5	Classical.choice,Quot.sound,propext
+Assembly	Grid.leftBij._proof_1_6	Classical.choice,Quot.sound,propext
+Assembly	Grid.leftBij._proof_1_7	Classical.choice,Quot.sound,propext
+Assembly	Grid.makePlan	Classical.choice,Quot.sound,propext
+Assembly	Grid.pick	Classical.choice
+Assembly	Grid.request	Classical.choice,Quot.sound,propext
+Assembly	Grid.request._proof_1	Classical.choice,Quot.sound,propext
+Assembly	Grid.requestInj	Classical.choice,Quot.sound,propext
+Assembly	Grid.right	
+Assembly	Grid.right.eq_1	
+Assembly	Grid.right.eq_2	
+Assembly	Grid.right.eq_3	
+Assembly	Grid.rightBij	propext
+Assembly	Grid.spareBot	Classical.choice,Quot.sound,propext
+Assembly	Grid.spareBot._proof_1_4	Classical.choice,Quot.sound,propext
+Assembly	Grid.spareBot._proof_1_5	Classical.choice,Quot.sound,propext
+Assembly	Grid.spareTop	Classical.choice,Quot.sound,propext
+Assembly	Grid.spareTop._proof_1_4	Classical.choice,Quot.sound,propext
+Assembly	Grid.spareTop._proof_1_5	Classical.choice,Quot.sound,propext
+Assembly	Grid.sufficient	Classical.choice,Quot.sound,propext
+Cancel	Lift.Count.FitsIn	
+Cancel	Lift.Count.Labels	
+Cancel	Lift.Count.boundBox	Classical.choice,Quot.sound,propext
+Cancel	Lift.Count.boundTags	Classical.choice,Quot.sound,propext
+Cancel	Lift.Count.cancel	Classical.choice,Quot.sound,propext
+Cancel	Lift.Count.cancel._simp_1_1	propext
+Cancel	Lift.Count.enumerate	Classical.choice,Quot.sound,propext
+Cancel	Lift.Count.enumerate._simp_1_1	propext
+Cancel	Lift.Count.enumerate._simp_1_2	Quot.sound,propext
+Cancel	Lift.Count.measure	Classical.choice,Quot.sound,propext
+Cancel	Lift.Count.measure._simp_1_1	propext
+Cancel	Lift.Count.realize	Classical.choice,Quot.sound,propext
+Cancel	Lift.Count.tagged	
+Cancel	Lift.Count.tagged.eq_1	
+Cancel	Lift.Count.taggedLength	Quot.sound,propext
+Cancel	Lift.Count.taggedMem	Quot.sound,propext
+Cancel	Lift.Count.taggedNodup	Quot.sound,propext
+Capacity	Grid.Capacity	
+Capacity	Grid.Deep	
+Capacity	Grid.Miss	
+Capacity	Grid.Miss.eq_1	
+Capacity	Grid.Wide	
+Capacity	Grid.finiteBound	Quot.sound,propext
+Capacity	Grid.finiteBound._proof_1_1	Quot.sound,propext
+Capacity	Grid.finiteBound._proof_1_2	Quot.sound,propext
+Capacity	Grid.finiteSlots	Classical.choice,Quot.sound,propext
+Capacity	Grid.finiteSlots._proof_1_2	Quot.sound,propext
+Capacity	Grid.finiteSlots._proof_1_3	Quot.sound,propext
+Capacity	Grid.finiteSlots._proof_1_4	Quot.sound,propext
+Capacity	Grid.forcedBottom	Classical.choice,Quot.sound,propext
+Capacity	Grid.narrow	Classical.choice,Quot.sound,propext
+Capacity	Grid.narrow._proof_1_1	Quot.sound,propext
+Capacity	Grid.narrow._proof_1_2	Classical.choice,Quot.sound,propext
+Capacity	Grid.necessary	Classical.choice,Quot.sound,propext
+Capacity	Grid.necessary._proof_1_1	Classical.choice,Quot.sound,propext
+Capacity	Grid.preimage	Classical.choice,Quot.sound,propext
+Capacity	Grid.preimage._proof_1_2	Classical.choice,Quot.sound,propext
+Capacity	Grid.preimage._proof_1_3	Classical.choice,Quot.sound,propext
+Capacity	Grid.preimage._proof_1_4	Classical.choice,Quot.sound,propext
+Capacity	Grid.slice	Classical.choice,Quot.sound,propext
+Capacity	Grid.slice._proof_1_1	Classical.choice,Quot.sound,propext
+Capacity	Grid.slice._proof_1_2	Classical.choice,Quot.sound,propext
+Capacity	Grid.slice._proof_1_3	Classical.choice,Quot.sound,propext
+Capacity	Grid.slice._proof_1_4	Classical.choice,Quot.sound,propext
+Capacity	Grid.suffix	
+Capacity	Grid.suffix.match_1	
+Capacity	Grid.swap	
+Capacity	Grid.swap.eq_1	
+Capacity	Grid.swapBij	Classical.choice,Quot.sound,propext
+Capacity	Grid.swapBij._proof_1_1	Classical.choice,Quot.sound,propext
+CapacityCount	Grid.Cross	
+CapacityCount	Grid.Fits	
+CapacityCount	Grid.capacityIff	Classical.choice,Quot.sound,propext
+CapacityCount	Grid.capacityIff._proof_1_1	Quot.sound,propext
+CapacityCount	Grid.crossDeep	
+CapacityCount	Grid.crossId	Classical.choice,Quot.sound,propext
+CapacityCount	Grid.crossNarrow	Quot.sound,propext
+CapacityCount	Grid.crossNarrow._proof_1_1	Quot.sound,propext
+CapacityCount	Grid.crossSucc	Classical.choice,Quot.sound,propext
+CapacityCount	Grid.crossSupport	
+CapacityCount	Grid.crossTwo	Classical.choice,Quot.sound,propext
+CapacityCount	Grid.crossZero	Classical.choice,Quot.sound,propext
+CapacityCount	Grid.crossZero._proof_1_3	Quot.sound,propext
+CapacityCount	Grid.crossZero._proof_1_4	Quot.sound,propext
+CapacityCount	Grid.crossZero._proof_1_5	Quot.sound,propext
+CapacityCount	Grid.crossZero._proof_1_6	Quot.sound,propext
+CapacityCount	Grid.crossZero.match_1_1	
+CapacityCount	Grid.extendPrefix	Classical.choice,Quot.sound,propext
+CapacityCount	Grid.extendPrefix._proof_1_1	Quot.sound,propext
+CapacityCount	Grid.extendPrefix._proof_1_2	Quot.sound,propext
+CapacityCount	Grid.shift	
+CapacityCount	Grid.shiftMiss	Quot.sound,propext
+CapacityCount	Grid.shiftMiss._proof_1_1	Quot.sound,propext
+CapacityCount	Grid.sizeBound	Classical.choice,Quot.sound,propext
+CapacityCount	Grid.sizeBound._proof_1_1	Quot.sound,propext
+CapacityCount	Grid.sizeBound._proof_1_2	Quot.sound,propext
+CapacityCount	Grid.sizeBound._proof_1_3	Quot.sound,propext
+CapacityCount	Grid.sizeBound._proof_1_4	Quot.sound,propext
+CapacityCount	Grid.sizeBound._proof_1_5	Quot.sound,propext
+CapacityCount	Grid.sizeBound._proof_1_6	Quot.sound,propext
+CapacityCount	Grid.threshold	Classical.choice,Quot.sound,propext
+Classification	Grid.Hom	
+Classification	Grid.classification	Classical.choice,Quot.sound,propext
+Classification	Grid.constant	
+Classification	Grid.dual	
+Classification	Grid.dualNoFit	Quot.sound,propext
+Classification	Grid.dualNoFit._proof_1_3	Quot.sound,propext
+Classification	Grid.dualNoFit._proof_1_4	Quot.sound,propext
+Classification	Grid.dualNoFit._proof_1_5	Quot.sound,propext
+Classification	Grid.dualNoFit._proof_1_6	Quot.sound,propext
+Classification	Grid.dualNoFit.match_1_1	
+Classification	Grid.dualSupport	
+Classification	Grid.fixed	
+Classification	Grid.fixedOmits	propext
+Classification	Grid.homIff	
+Classification	Grid.horizontalThreshold	Classical.choice,Quot.sound,propext
+Classification	Grid.tailKey	Quot.sound,propext
+Classification	Grid.tailKey._proof_1_1	Quot.sound,propext
+Classification	Grid.tailKey._proof_1_2	Quot.sound,propext
+Classification	Grid.tailKey._proof_1_4	Quot.sound,propext
+Classification	Grid.tailMap	
+Classification	Grid.tailMap.eq_1	
+Classification	Grid.verticalSufficient	Classical.choice,Quot.sound,propext
+Classification	Grid.verticalThreshold	Classical.choice,Quot.sound,propext
+Common	Function.Bijective	
+Common	Layers.Denumerable	
+Common	Layers.HasCM	
+Common	Layers.Mutual	
+Common	Layers.NonInverse	
+Common	Layers.Regular	
+Common	Layers.code	
+Common	Layers.codeInjective	Quot.sound,propext
+Common	Layers.codeInjective._proof_1_1	Quot.sound,propext
+Common	Layers.codeInjective._proof_1_2	Quot.sound,propext
+Common	_private.Common.0.Layers.codeLt	Quot.sound,propext
+Common	_private.Common.0.Layers.codeLt._proof_1_1	Quot.sound,propext
+Completion	Lift.IsTop	propext
+Completion	Lift.IsTop._sparseCasesOn_1	propext
+Completion	Lift.IsTop.match_1	propext
+Completion	Lift.LeftShape	
+Completion	Lift.Requests	
+Completion	Lift.Rest	propext
+Completion	Lift.RightShape	
+Completion	Lift.Taken	
+Completion	Lift.Unique	
+Completion	Lift.backfill	Classical.choice,Quot.sound,propext
+Completion	Lift.complete	Classical.choice,Quot.sound,propext
+Completion	Lift.denumerable	Classical.choice,Quot.sound,propext
+Completion	Lift.encInj	Classical.choice,Quot.sound,propext
+Completion	Lift.encInj._proof_1_10	propext
+Completion	Lift.encInj._proof_1_11	propext
+Completion	Lift.encInj._proof_1_12	Classical.choice,Quot.sound,propext
+Completion	Lift.encInj._proof_1_4	Classical.choice,Quot.sound,propext
+Completion	Lift.encInj._proof_1_5	propext
+Completion	Lift.encInj._proof_1_6	propext
+Completion	Lift.encInj._proof_1_7	propext
+Completion	Lift.encInj._proof_1_8	Classical.choice,Quot.sound,propext
+Completion	Lift.encInj._proof_1_9	propext
+Completion	Lift.encode	
+Completion	Lift.encode.eq_1	
+Completion	Lift.encode.eq_2	
+Completion	Lift.encode.eq_3	
+Completion	Lift.encode.match_1	
+Completion	Lift.fillLeft	Classical.choice,Quot.sound,propext
+Completion	Lift.fillLeft._proof_1_1	Quot.sound,propext
+Completion	Lift.fillRight	Classical.choice,Quot.sound,propext
+Completion	Lift.fillRight._proof_1_1	Quot.sound,propext
+Criterion	Lift.SameData	Classical.choice,Quot.sound,propext
+Criterion	Lift.SameData.casesOn	Classical.choice,Quot.sound,propext
+Criterion	Lift.SameData.factors	Classical.choice,Quot.sound,propext
+Criterion	Lift.SameData.green	Classical.choice,Quot.sound,propext
+Criterion	Lift.SameData.ideals	Classical.choice,Quot.sound,propext
+Criterion	Lift.SameData.inside	Classical.choice,Quot.sound,propext
+Criterion	Lift.SameData.mk	Classical.choice,Quot.sound,propext
+Criterion	Lift.SameData.mk._flat_ctor	Classical.choice,Quot.sound,propext
+Criterion	Lift.SameData.order	Classical.choice,Quot.sound,propext
+Criterion	Lift.SameData.rec	Classical.choice,Quot.sound,propext
+Criterion	Lift.SameData.recOn	Classical.choice,Quot.sound,propext
+Criterion	Lift.classesInfinite	Classical.choice,Quot.sound,propext
+Criterion	Lift.classification	Classical.choice,Quot.sound,propext
+Criterion	Lift.crossOp	Classical.choice,Quot.sound,propext
+Criterion	Lift.dualOp	Classical.choice,Quot.sound,propext
+Criterion	Lift.dualTwins	Classical.choice,Quot.sound,propext
+Criterion	Lift.dualTwins._proof_1_1	Quot.sound,propext
+Criterion	Lift.finiteReduction	Classical.choice,Quot.sound,propext
+Criterion	Lift.imageBand	Classical.choice,Quot.sound,propext
+Criterion	Lift.sameGrid	Classical.choice,Quot.sound,propext
+Criterion	Lift.sharpTwins	Classical.choice,Quot.sound,propext
+Criterion	Lift.thresholds	Classical.choice,Quot.sound,propext
+Criterion	Lift.unrestricted	Classical.choice,Quot.sound,propext
+Examples	Lift.bitGroup	
+Examples	Lift.bitGroup._proof_1	
+Examples	Lift.bitGroup._proof_2	
+Examples	Lift.bitGroup._proof_3	
+Examples	Lift.bitGroup._proof_4	
+Examples	Lift.bitGroup._proof_5	
+Examples	Lift.bitNumber	Quot.sound,propext
+Examples	Lift.bitNumber._proof_1	propext
+Examples	Lift.bitNumber._proof_2	propext
+Examples	Lift.bitNumber._proof_3	propext
+Examples	Lift.bitNumber._proof_4	propext
+Examples	Lift.bitNumber._proof_5	Quot.sound,propext
+Examples	Lift.bitNumber._proof_6	propext
+Examples	Lift.bitNumber._proof_7	Quot.sound,propext
+Examples	Lift.double	
+Examples	Lift.genuineTwist	
+Examples	Lift.genuineTwist._proof_1_1	
+Examples	Lift.noBit	
+Examples	Lift.noBit._proof_1_1	
+Examples	Lift.twist	
+Examples	Lift.twistObstruction	Classical.choice,Quot.sound,propext
+Examples	Lift.twistObstruction._proof_1_1	
+Examples	Lift.twistedTwins	Classical.choice,Quot.sound,propext
+Examples	Lift.twistedTwins._proof_1_1	
+Examples	Lift.unitBit	
+FinishTags	Lift.Tags.boundRows	Classical.choice,Quot.sound,propext
+FinishTags	Lift.Tags.choices	Classical.choice,Quot.sound,propext
+FinishTags	Lift.Tags.choices._proof_1_10	Classical.choice,Quot.sound,propext
+FinishTags	Lift.op.eq_1	Classical.choice,Quot.sound,propext
+FinishTags	Lift.op.eq_2	Classical.choice,Quot.sound,propext
+FinishTags	Lift.op.eq_3	Classical.choice,Quot.sound,propext
+FinishTags	Lift.op.eq_4	Classical.choice,Quot.sound,propext
+FinishTags	Lift.op.eq_5	Classical.choice,Quot.sound,propext
+FinishTags	Lift.op.eq_6	Classical.choice,Quot.sound,propext
+FinishTags	Lift.op.eq_7	Classical.choice,Quot.sound,propext
+FinishTags	Lift.op.eq_8	Classical.choice,Quot.sound,propext
+FinishTags	Lift.op.eq_9	Classical.choice,Quot.sound,propext
+FinishTags	Lift.vertical	Classical.choice,Quot.sound,propext
+FinishTags	Lift.verticalPairs	Classical.choice,Quot.sound,propext
+FinishTags	Lift.verticalPairs._proof_1_1	Quot.sound,propext
+FinishTags	Lift.verticalPairs._proof_1_2	Quot.sound,propext
+FinishTags	Lift.verticalPairs._proof_1_3	Quot.sound,propext
+FinishTags	Lift.verticalPairs._proof_1_4	Quot.sound,propext
+Green	Layers.D	
+Green	Layers.Graded	
+Green	Layers.Graded.assoc	
+Green	Layers.Graded.bound	
+Green	Layers.Graded.casesOn	
+Green	Layers.Graded.generate	
+Green	Layers.Graded.mk	
+Green	Layers.Graded.mk._flat_ctor	
+Green	Layers.Graded.rec	
+Green	Layers.Graded.recOn	
+Green	Layers.H	
+Green	Layers.J	
+Green	Layers.JFiber	
+Green	Layers.JLe	
+Green	Layers.L	
+Green	Layers.LocalUnits	
+Green	Layers.R	
+Green	Layers.SameCells	
+Green	Layers.cellsSymm	
+Green	Layers.factorEq	Classical.choice,Quot.sound,propext
+Green	Layers.factorOp	Classical.choice,Quot.sound,propext
+Green	Layers.factorOp.eq_1	Classical.choice,Quot.sound,propext
+Green	Layers.factorsAgree	Classical.choice,Quot.sound,propext
+Green	Layers.gradedMin	
+Green	Layers.greenAgree	Quot.sound,propext
+Green	Layers.ideal	
+Green	Layers.idealIff	Quot.sound,propext
+Green	Layers.idealIff._proof_1_1	Quot.sound,propext
+Green	Layers.idealsAgree	Quot.sound,propext
+Green	Layers.jIff	Quot.sound,propext
+Green	Layers.jLeIff	Quot.sound,propext
+Green	Layers.lIff	Quot.sound,propext
+Green	Layers.lTransfer	Quot.sound,propext
+Green	Layers.leftIdeal	
+Green	Layers.leftLocal	Quot.sound,propext
+Green	Layers.leftLocal._proof_1_1	Quot.sound,propext
+Green	Layers.leftRank	propext
+Green	Layers.leftTrans	
+Green	Layers.rIff	Quot.sound,propext
+Green	Layers.rTransfer	Quot.sound,propext
+Green	Layers.rightIdeal	
+Green	Layers.rightLocal	Quot.sound,propext
+Green	Layers.rightLocal._proof_1_1	Quot.sound,propext
+Green	Layers.rightRank	propext
+Green	Layers.rightTrans	
+Green	Layers.sameCellsOfEqual	
+Green	Layers.unitsOfRegular	Quot.sound,propext
+Green	Layers.unitsOfRegular._proof_1_1	Quot.sound,propext
+Green	Layers.unitsOfRegular._proof_1_2	Quot.sound,propext
+Grid	Grid.Linked	
+Grid	Grid.Linked.eq_1	
+Grid	Grid.Omits	
+Grid	Grid.S	
+Grid	Grid.S._sizeOf_1	
+Grid	Grid.S._sizeOf_inst	
+Grid	Grid.S.bot	
+Grid	Grid.S.bot.inj	
+Grid	Grid.S.bot.injEq	propext
+Grid	Grid.S.bot.noConfusion	
+Grid	Grid.S.bot.sizeOf_spec	
+Grid	Grid.S.casesOn	
+Grid	Grid.S.ctorIdx	
+Grid	Grid.S.mid	
+Grid	Grid.S.mid.inj	
+Grid	Grid.S.mid.injEq	propext
+Grid	Grid.S.mid.noConfusion	
+Grid	Grid.S.mid.sizeOf_spec	
+Grid	Grid.S.noConfusion	
+Grid	Grid.S.noConfusionType	
+Grid	Grid.S.rec	
+Grid	Grid.S.recOn	
+Grid	Grid.S.top	
+Grid	Grid.S.top.inj	
+Grid	Grid.S.top.injEq	propext
+Grid	Grid.S.top.noConfusion	
+Grid	Grid.S.top.sizeOf_spec	
+Grid	Grid.Support	
+Grid	Grid.Support.casesOn	
+Grid	Grid.Support.cols	
+Grid	Grid.Support.mk	
+Grid	Grid.Support.mk._flat_ctor	
+Grid	Grid.Support.rec	
+Grid	Grid.Support.recOn	
+Grid	Grid.Support.rows	
+Grid	Grid.assoc	Classical.choice,Quot.sound,propext
+Grid	Grid.assoc._proof_1_14	Classical.choice,Quot.sound,propext
+Grid	Grid.assoc._proof_1_15	Classical.choice,Quot.sound,propext
+Grid	Grid.assoc._proof_1_16	Classical.choice,Quot.sound,propext
+Grid	Grid.assoc._proof_1_17	Classical.choice,Quot.sound,propext
+Grid	Grid.assoc._proof_1_18	Classical.choice,Quot.sound,propext
+Grid	Grid.assoc._proof_1_19	Classical.choice,Quot.sound,propext
+Grid	Grid.assoc._proof_1_20	Classical.choice,Quot.sound,propext
+Grid	Grid.assoc._proof_1_21	Classical.choice,Quot.sound,propext
+Grid	Grid.assoc._proof_1_22	Classical.choice,Quot.sound,propext
+Grid	Grid.assoc._proof_1_23	Classical.choice,Quot.sound,propext
+Grid	Grid.assoc._proof_1_24	Classical.choice,Quot.sound,propext
+Grid	Grid.assoc._proof_1_25	Classical.choice,Quot.sound,propext
+Grid	Grid.assoc._proof_1_26	Classical.choice,Quot.sound,propext
+Grid	Grid.base	
+Grid	Grid.base.eq_1	
+Grid	Grid.connection	Classical.choice,Quot.sound,propext
+Grid	Grid.connection._proof_1_16	Classical.choice,Quot.sound,propext
+Grid	Grid.connection._proof_1_18	Classical.choice,Quot.sound,propext
+Grid	Grid.connection._proof_1_19	Classical.choice,Quot.sound,propext
+Grid	Grid.connection._proof_1_20	Classical.choice,Quot.sound,propext
+Grid	Grid.countablyInfinite	Classical.choice,Quot.sound,propext
+Grid	Grid.countablyInfinite._proof_1_10	propext
+Grid	Grid.countablyInfinite._proof_1_11	propext
+Grid	Grid.countablyInfinite._proof_1_12	Classical.choice,Quot.sound,propext
+Grid	Grid.countablyInfinite._proof_1_4	Classical.choice,Quot.sound,propext
+Grid	Grid.countablyInfinite._proof_1_5	propext
+Grid	Grid.countablyInfinite._proof_1_6	propext
+Grid	Grid.countablyInfinite._proof_1_7	propext
+Grid	Grid.countablyInfinite._proof_1_8	Classical.choice,Quot.sound,propext
+Grid	Grid.countablyInfinite._proof_1_9	propext
+Grid	Grid.encode	
+Grid	Grid.encode.eq_1	
+Grid	Grid.encode.eq_2	
+Grid	Grid.encode.eq_3	
+Grid	Grid.encode.match_1	
+Grid	Grid.encode.match_1.congr_eq_1	
+Grid	Grid.encode.match_1.congr_eq_2	
+Grid	Grid.encode.match_1.congr_eq_3	
+Grid	Grid.graded	Classical.choice,Quot.sound,propext
+Grid	Grid.graded._proof_1_16	Classical.choice,Quot.sound,propext
+Grid	Grid.graded._proof_1_17	Classical.choice,Quot.sound,propext
+Grid	Grid.graded._proof_1_18	Classical.choice,Quot.sound,propext
+Grid	Grid.nonInverse	Classical.choice,Quot.sound,propext
+Grid	Grid.op	Classical.choice,Quot.sound,propext
+Grid	Grid.op.eq_1	Classical.choice,Quot.sound,propext
+Grid	Grid.op.eq_2	Classical.choice,Quot.sound,propext
+Grid	Grid.op.eq_3	Classical.choice,Quot.sound,propext
+Grid	Grid.op.eq_4	Classical.choice,Quot.sound,propext
+Grid	Grid.op.eq_5	Classical.choice,Quot.sound,propext
+Grid	Grid.op.eq_6	Classical.choice,Quot.sound,propext
+Grid	Grid.op.eq_7	Classical.choice,Quot.sound,propext
+Grid	Grid.op.eq_8	Classical.choice,Quot.sound,propext
+Grid	Grid.op.eq_9	Classical.choice,Quot.sound,propext
+Grid	Grid.op.match_1	
+Grid	Grid.op.match_1.congr_eq_1	
+Grid	Grid.op.match_1.congr_eq_2	
+Grid	Grid.op.match_1.congr_eq_3	
+Grid	Grid.op.match_1.congr_eq_4	
+Grid	Grid.op.match_1.congr_eq_5	
+Grid	Grid.op.match_1.congr_eq_6	
+Grid	Grid.op.match_1.congr_eq_7	
+Grid	Grid.op.match_1.congr_eq_8	
+Grid	Grid.op.match_1.congr_eq_9	
+Grid	Grid.project	
+Grid	Grid.project.eq_1	
+Grid	Grid.project.eq_2	
+Grid	Grid.project.eq_3	
+Grid	Grid.rank	
+Grid	Grid.rank.eq_1	
+Grid	Grid.rank.eq_2	
+Grid	Grid.rank.eq_3	
+Grid	Grid.regular	Classical.choice,Quot.sound,propext
+Grid	Grid.sameLevel	Classical.choice,Quot.sound,propext
+Grid	_private.Grid.0.Grid.encode.match_1.eq_1	
+Grid	_private.Grid.0.Grid.encode.match_1.eq_2	
+Grid	_private.Grid.0.Grid.encode.match_1.eq_3	
+Grid	_private.Grid.0.Grid.encode.match_1.splitter	
+Grid	_private.Grid.0.Grid.op.match_1.eq_1	
+Grid	_private.Grid.0.Grid.op.match_1.eq_2	
+Grid	_private.Grid.0.Grid.op.match_1.eq_3	
+Grid	_private.Grid.0.Grid.op.match_1.eq_4	
+Grid	_private.Grid.0.Grid.op.match_1.eq_5	
+Grid	_private.Grid.0.Grid.op.match_1.eq_6	
+Grid	_private.Grid.0.Grid.op.match_1.eq_7	
+Grid	_private.Grid.0.Grid.op.match_1.eq_8	
+Grid	_private.Grid.0.Grid.op.match_1.eq_9	
+Grid	_private.Grid.0.Grid.op.match_1.splitter	
+Horizontal	Lift.Hori.preimages	Classical.choice,Quot.sound,propext
+Horizontal	Lift.Hori.reverseUndo	
+Horizontal	Lift.Hori.undo	
+Horizontal	Lift.horizontal	Classical.choice,Quot.sound,propext
+Horizontal	Lift.horizontalCountable	Classical.choice,Quot.sound,propext
+Horizontal	Lift.horizontalPairs	Classical.choice,Quot.sound,propext
+Horizontal	Lift.op.eq_1	Classical.choice,Quot.sound,propext
+Horizontal	Lift.op.eq_2	Classical.choice,Quot.sound,propext
+Horizontal	Lift.op.eq_3	Classical.choice,Quot.sound,propext
+Horizontal	Lift.op.eq_4	Classical.choice,Quot.sound,propext
+Horizontal	Lift.op.eq_5	Classical.choice,Quot.sound,propext
+Horizontal	Lift.op.eq_6	Classical.choice,Quot.sound,propext
+Horizontal	Lift.op.eq_7	Classical.choice,Quot.sound,propext
+Horizontal	Lift.op.eq_8	Classical.choice,Quot.sound,propext
+Horizontal	Lift.op.eq_9	Classical.choice,Quot.sound,propext
+Infinite	Lift.Triple	
+Infinite	Lift.asMid	
+Infinite	Lift.asMid.eq_1	
+Infinite	Lift.extend	
+Infinite	Lift.extend.eq_1	
+Infinite	Lift.extend.eq_2	
+Infinite	Lift.extend.eq_3	
+Infinite	Lift.extend.match_1	
+Infinite	Lift.extendBij	propext
+Infinite	Lift.op.eq_1	Classical.choice,Quot.sound,propext
+Infinite	Lift.op.eq_2	Classical.choice,Quot.sound,propext
+Infinite	Lift.op.eq_3	Classical.choice,Quot.sound,propext
+Infinite	Lift.op.eq_4	Classical.choice,Quot.sound,propext
+Infinite	Lift.op.eq_5	Classical.choice,Quot.sound,propext
+Infinite	Lift.op.eq_6	Classical.choice,Quot.sound,propext
+Infinite	Lift.op.eq_7	Classical.choice,Quot.sound,propext
+Infinite	Lift.op.eq_8	Classical.choice,Quot.sound,propext
+Infinite	Lift.op.eq_9	Classical.choice,Quot.sound,propext
+Infinite	Lift.unlimited	Classical.choice,Quot.sound,propext
+InfiniteTags	Lift.FullRoute	
+InfiniteTags	Lift.FullRoute.allCol	
+InfiniteTags	Lift.FullRoute.allRow	
+InfiniteTags	Lift.FullRoute.casesOn	
+InfiniteTags	Lift.FullRoute.col	
+InfiniteTags	Lift.FullRoute.lab	
+InfiniteTags	Lift.FullRoute.mk	
+InfiniteTags	Lift.FullRoute.mk._flat_ctor	
+InfiniteTags	Lift.FullRoute.ok	
+InfiniteTags	Lift.FullRoute.rec	
+InfiniteTags	Lift.FullRoute.recOn	
+InfiniteTags	Lift.FullRoute.row	
+InfiniteTags	Lift.Infinite.Done	
+InfiniteTags	Lift.Infinite.Safe	
+InfiniteTags	Lift.Infinite.Safe.bound	
+InfiniteTags	Lift.Infinite.Safe.casesOn	
+InfiniteTags	Lift.Infinite.Safe.col	
+InfiniteTags	Lift.Infinite.Safe.lab	
+InfiniteTags	Lift.Infinite.Safe.mk	
+InfiniteTags	Lift.Infinite.Safe.mk._flat_ctor	
+InfiniteTags	Lift.Infinite.Safe.ok	
+InfiniteTags	Lift.Infinite.Safe.rec	
+InfiniteTags	Lift.Infinite.Safe.recOn	
+InfiniteTags	Lift.Infinite.Safe.row	
+InfiniteTags	Lift.Infinite.empty	
+InfiniteTags	Lift.Infinite.extendTriple	Classical.choice,Quot.sound,propext
+InfiniteTags	Lift.Infinite.fillLeft	Classical.choice,Quot.sound,propext
+InfiniteTags	Lift.Infinite.fillOutput	Classical.choice,Quot.sound,propext
+InfiniteTags	Lift.Infinite.fillRight	Classical.choice,Quot.sound,propext
+InfiniteTags	Lift.Infinite.freshPair	Classical.choice,Quot.sound,propext
+InfiniteTags	Lift.Infinite.putSafe	Classical.choice,Quot.sound,propext
+InfiniteTags	Lift.Infinite.putSafe._proof_1_1	Classical.choice,Quot.sound,propext
+InfiniteTags	Lift.Infinite.putSafe._proof_1_2	Classical.choice,Quot.sound,propext
+InfiniteTags	Lift.Infinite.stages	Classical.choice,Quot.sound,propext
+InfiniteTags	Lift.infiniteTags	Classical.choice,Quot.sound,propext
+InfiniteTags	Lift.infiniteTriple	Classical.choice,Quot.sound,propext
+Main	Research.bitThresholds	Classical.choice,Quot.sound,propext
+Main	Research.bitUnit	Classical.choice,Quot.sound,propext
+Main	Research.changingConnection	Classical.choice,Quot.sound,propext
+Main	Research.finiteLocalGroup	Classical.choice,Quot.sound,propext
+Main	Research.fromRawData	Classical.choice,Quot.sound,propext
+Main	Research.infiniteLocalGroup	Classical.choice,Quot.sound,propext
+Main	Research.twoThresholds	Classical.choice,Quot.sound,propext
+Model	Lift.Compat	
+Model	Lift.Compat.casesOn	
+Model	Lift.Compat.linked	
+Model	Lift.Compat.mk	
+Model	Lift.Compat.mk._flat_ctor	
+Model	Lift.Compat.rec	
+Model	Lift.Compat.recOn	
+Model	Lift.Compat.rect	
+Model	Lift.Grp	
+Model	Lift.Grp.assoc	
+Model	Lift.Grp.casesOn	
+Model	Lift.Grp.ctorIdx	
+Model	Lift.Grp.inv	
+Model	Lift.Grp.inv_mul	
+Model	Lift.Grp.mk	
+Model	Lift.Grp.mk._flat_ctor	
+Model	Lift.Grp.mk.noConfusion	
+Model	Lift.Grp.mul_inv	
+Model	Lift.Grp.mul_one	
+Model	Lift.Grp.noConfusion	
+Model	Lift.Grp.noConfusionType	
+Model	Lift.Grp.one	
+Model	Lift.Grp.one_mul	
+Model	Lift.Grp.rec	
+Model	Lift.Grp.recOn	
+Model	Lift.Grp.toMul	
+Model	Lift.Numbered	
+Model	Lift.Numbered.bij	
+Model	Lift.Numbered.casesOn	
+Model	Lift.Numbered.ctorIdx	
+Model	Lift.Numbered.index	
+Model	Lift.Numbered.mk	
+Model	Lift.Numbered.mk._flat_ctor	
+Model	Lift.Numbered.mk.noConfusion	
+Model	Lift.Numbered.noConfusion	
+Model	Lift.Numbered.noConfusionType	
+Model	Lift.Numbered.rec	
+Model	Lift.Numbered.recOn	
+Model	Lift.Numbered.size	
+Model	Lift.S	
+Model	Lift.S._sizeOf_1	
+Model	Lift.S._sizeOf_inst	
+Model	Lift.S.bot	
+Model	Lift.S.bot.inj	
+Model	Lift.S.bot.injEq	propext
+Model	Lift.S.bot.noConfusion	
+Model	Lift.S.bot.sizeOf_spec	
+Model	Lift.S.casesOn	
+Model	Lift.S.ctorIdx	
+Model	Lift.S.mid	
+Model	Lift.S.mid.inj	
+Model	Lift.S.mid.injEq	propext
+Model	Lift.S.mid.noConfusion	
+Model	Lift.S.mid.sizeOf_spec	
+Model	Lift.S.noConfusion	
+Model	Lift.S.noConfusionType	
+Model	Lift.S.rec	
+Model	Lift.S.recOn	
+Model	Lift.S.top	
+Model	Lift.S.top.inj	
+Model	Lift.S.top.injEq	propext
+Model	Lift.S.top.noConfusion	
+Model	Lift.S.top.sizeOf_spec	
+Model	Lift.TGraph	
+Model	Lift.TVertical	
+Model	Lift.TVertical.allCol	
+Model	Lift.TVertical.casesOn	
+Model	Lift.TVertical.col	
+Model	Lift.TVertical.gap	
+Model	Lift.TVertical.lab	
+Model	Lift.TVertical.mk	
+Model	Lift.TVertical.mk._flat_ctor	
+Model	Lift.TVertical.ok	
+Model	Lift.TVertical.rare	
+Model	Lift.TVertical.rec	
+Model	Lift.TVertical.recOn	
+Model	Lift.TVertical.row	
+Model	Lift.base	
+Model	Lift.op	Classical.choice,Quot.sound,propext
+Model	Lift.op.match_1	
+Model	Lift.project	
+Model	Lift.rank	
+Model	Lift.rank.match_1	
+Model	Lift.tag	
+Model	Lift.tagInj	
+Model	Lift.tagLt	
+Necessity	Grid.Gap.eq_1	
+Necessity	Lift.Count.extraCell	Classical.choice,Quot.sound,propext
+Necessity	Lift.Count.extraCell._proof_1_1	Quot.sound,propext
+Necessity	Lift.Count.extraCell._proof_1_2	Quot.sound,propext
+Necessity	Lift.Count.head	propext
+Necessity	Lift.Count.head._sparseCasesOn_1	propext
+Necessity	Lift.Count.head.match_1	propext
+Necessity	Lift.Count.horizontal	Classical.choice,Quot.sound,propext
+Necessity	Lift.Count.last	propext
+Necessity	Lift.Count.noFall	Classical.choice,Quot.sound,propext
+Necessity	Lift.Count.prefixes	Classical.choice,Quot.sound,propext
+Necessity	Lift.Count.vertical	Classical.choice,Quot.sound,propext
+Necessity	Lift.Count.vertical._proof_1_1	Quot.sound,propext
+Necessity	Lift.Count.vertical._proof_1_2	Quot.sound,propext
+Necessity	Lift.Count.viaGap	Classical.choice,Quot.sound,propext
+Necessity	Lift.Count.viaGap._proof_1_12	Classical.choice,Quot.sound,propext
+Necessity	Lift.Count.viaGap._proof_1_13	Classical.choice,Quot.sound,propext
+Necessity	Lift.Count.viaGap._proof_1_14	Classical.choice,Quot.sound,propext
+Necessity	Lift.Count.viaRight	Classical.choice,Quot.sound,propext
+Necessity	Lift.base.eq_1	
+Necessity	Lift.necessary	Classical.choice,Quot.sound,propext
+Necessity	Lift.op.eq_1	Classical.choice,Quot.sound,propext
+Necessity	Lift.op.eq_2	Classical.choice,Quot.sound,propext
+Necessity	Lift.op.eq_3	Classical.choice,Quot.sound,propext
+Necessity	Lift.op.eq_4	Classical.choice,Quot.sound,propext
+Necessity	Lift.op.eq_5	Classical.choice,Quot.sound,propext
+Necessity	Lift.op.eq_6	Classical.choice,Quot.sound,propext
+Necessity	Lift.op.eq_7	Classical.choice,Quot.sound,propext
+Necessity	Lift.op.eq_8	Classical.choice,Quot.sound,propext
+Necessity	Lift.op.eq_9	Classical.choice,Quot.sound,propext
+RightFill	Grid.fillOdds	Classical.choice,Quot.sound,propext
+RightFill	Grid.fillOdds._proof_1_1	Quot.sound,propext
+RightFill	Grid.rightFill	Classical.choice,Quot.sound,propext
+RightFill	Grid.rightFill._proof_1_1	Quot.sound,propext
+RightFill	Grid.rightFill.match_1_2	
+Routing	Route.Covers	
+Routing	Route.Ext	
+Routing	Route.Good	
+Routing	Route.Good.bounded	
+Routing	Route.Good.casesOn	
+Routing	Route.Good.col	
+Routing	Route.Good.lab	
+Routing	Route.Good.mk	
+Routing	Route.Good.mk._flat_ctor	
+Routing	Route.Good.ok	
+Routing	Route.Good.rec	
+Routing	Route.Good.recOn	
+Routing	Route.Good.row	
+Routing	Route.Graph	
+Routing	Route.decode	Classical.choice,Quot.sound,propext
+Routing	Route.decodeCode	Classical.choice,Quot.sound,propext
+Routing	Route.extendBoth	Classical.choice,Quot.sound,propext
+Routing	Route.fillCol	Classical.choice,Quot.sound,propext
+Routing	Route.fillRow	Classical.choice,Quot.sound,propext
+Routing	Route.history	Classical.choice,Quot.sound,propext
+Routing	Route.infiniteRoute	Classical.choice,Quot.sound,propext
+Routing	Route.insertEdge	
+Routing	Route.insertGood	Classical.choice,Quot.sound,propext
+Routing	Route.insertGood._proof_1_1	Classical.choice,Quot.sound,propext
+Routing	Route.insertGood._proof_1_2	Classical.choice,Quot.sound,propext
+Sparse	Lift.equalCapacities	Classical.choice,Quot.sound,propext
+Sparse	Lift.equalCapacities._proof_1_1	
+Sparse	Lift.equalCapacities._proof_1_2	Classical.choice,Quot.sound,propext
+Sparse	Lift.equalCapacities._proof_1_3	Quot.sound,propext
+Sparse	Lift.equalCapacities._proof_1_4	Quot.sound,propext
+Sparse	Lift.equalCapacities._proof_1_5	Classical.choice,Quot.sound,propext
+Sparse	Lift.sparse	
+Sparse	Lift.sparseDeep	Quot.sound,propext
+Sparse	Lift.sparseDeep._proof_1_1	Quot.sound,propext
+Sparse	Lift.sparseDeep._proof_1_2	Quot.sound,propext
+Sparse	Lift.sparseDeep._proof_1_3	Quot.sound,propext
+Sparse	Lift.sparseImpossible	Classical.choice,Quot.sound,propext
+Sparse	Lift.sparseNarrow	Quot.sound,propext
+Sparse	Lift.sparseNarrow._proof_1_1	Quot.sound,propext
+Sparse	Lift.sparseRich	Quot.sound,propext
+Sparse	Lift.sparseRich._proof_1_1	Quot.sound,propext
+Sparse	Lift.sparseRich._proof_1_2	Quot.sound,propext
+Sparse	Lift.sparseRich._proof_1_3	Quot.sound,propext
+Sparse	Lift.sparseSupport	Classical.choice,Quot.sound,propext
+Sparse	Lift.sparseSupport._proof_1_1	Classical.choice,Quot.sound,propext
+Sparse	Lift.symSparse	Classical.choice,Quot.sound,propext
+Sparse	Lift.symSparse._proof_1_1	Classical.choice,Quot.sound,propext
+Sparse	Lift.twoHoles	Classical.choice,Quot.sound,propext
+Sparse	Lift.twoHoles._proof_1_1	Classical.choice,Quot.sound,propext
+Sparse	Lift.twoHoles._proof_1_2	Classical.choice,Quot.sound,propext
+Spread	Grid.spread	Classical.choice,Quot.sound,propext
+Spread	Grid.spread._proof_1_1	Quot.sound,propext
+Spread	Grid.spread._proof_1_2	Quot.sound,propext
+Structure	Lift.Flat	
+Structure	Lift.Hom	
+Structure	Lift.Lines	
+Structure	Lift.Lines.block	
+Structure	Lift.Lines.casesOn	
+Structure	Lift.Lines.cell	
+Structure	Lift.Lines.left	
+Structure	Lift.Lines.mk	
+Structure	Lift.Lines.mk._flat_ctor	
+Structure	Lift.Lines.rec	
+Structure	Lift.Lines.recOn	
+Structure	Lift.Lines.right	
+Structure	Lift.admitsIff	Quot.sound
+Structure	Lift.admitsIff.match_1_1	
+Structure	Lift.admitsIff.match_1_3	
+Structure	Lift.assoc	Classical.choice,Quot.sound,propext
+Structure	Lift.assoc._proof_1_12	Classical.choice,Quot.sound,propext
+Structure	Lift.assoc._proof_1_13	Classical.choice,Quot.sound,propext
+Structure	Lift.assoc._proof_1_14	Classical.choice,Quot.sound,propext
+Structure	Lift.assoc._proof_1_15	Classical.choice,Quot.sound,propext
+Structure	Lift.assoc._proof_1_16	Classical.choice,Quot.sound,propext
+Structure	Lift.assoc._simp_1_11	
+Structure	Lift.assocIff	Classical.choice,Quot.sound,propext
+Structure	Lift.assocIff._simp_1_10	
+Structure	Lift.base.eq_1	
+Structure	Lift.canonical	
+Structure	Lift.canonical.eq_1	
+Structure	Lift.col	
+Structure	Lift.col.eq_1	
+Structure	Lift.col.eq_2	
+Structure	Lift.col.eq_3	
+Structure	Lift.compatIff	Quot.sound
+Structure	Lift.compatIff._simp_1_2	
+Structure	Lift.connectionIff	Classical.choice,Quot.sound,propext
+Structure	Lift.coordinates	Classical.choice,Quot.sound,propext
+Structure	Lift.crossCompat	Quot.sound
+Structure	Lift.dualCompat	Quot.sound
+Structure	Lift.flatIff	
+Structure	Lift.flatOfSingleton	
+Structure	Lift.graded	Classical.choice,Quot.sound,propext
+Structure	Lift.graded._proof_1_16	Classical.choice,Quot.sound,propext
+Structure	Lift.graded._proof_1_17	Classical.choice,Quot.sound,propext
+Structure	Lift.graded._proof_1_18	Classical.choice,Quot.sound,propext
+Structure	Lift.homIff	
+Structure	Lift.localGroup	Classical.choice,Quot.sound,propext
+Structure	Lift.makeLines	Quot.sound,propext
+Structure	Lift.midIdempotentIff	Classical.choice,Quot.sound,propext
+Structure	Lift.nonInverse	Classical.choice,Quot.sound,propext
+Structure	Lift.op.eq_1	Classical.choice,Quot.sound,propext
+Structure	Lift.op.eq_2	Classical.choice,Quot.sound,propext
+Structure	Lift.op.eq_3	Classical.choice,Quot.sound,propext
+Structure	Lift.op.eq_4	Classical.choice,Quot.sound,propext
+Structure	Lift.op.eq_5	Classical.choice,Quot.sound,propext
+Structure	Lift.op.eq_6	Classical.choice,Quot.sound,propext
+Structure	Lift.op.eq_7	Classical.choice,Quot.sound,propext
+Structure	Lift.op.eq_8	Classical.choice,Quot.sound,propext
+Structure	Lift.op.eq_9	Classical.choice,Quot.sound,propext
+Structure	Lift.project.eq_1	
+Structure	Lift.project.eq_2	
+Structure	Lift.project.eq_3	
+Structure	Lift.rank.eq_1	
+Structure	Lift.rank.eq_2	
+Structure	Lift.rank.eq_3	
+Structure	Lift.rank.match_1.congr_eq_1	
+Structure	Lift.rank.match_1.congr_eq_2	
+Structure	Lift.rank.match_1.congr_eq_3	
+Structure	Lift.regular	Classical.choice,Quot.sound,propext
+Structure	Lift.regularIff	Classical.choice,Quot.sound,propext
+Structure	Lift.row	
+Structure	Lift.row.eq_1	
+Structure	Lift.row.eq_2	
+Structure	Lift.row.eq_3	
+Structure	Lift.row.match_1	
+Structure	Lift.sameLevel	Classical.choice,Quot.sound,propext
+Structure	_private.Structure.0.Lift.cancelTail	
+Structure	_private.Structure.0.Lift.opIfLeft	Classical.choice,Quot.sound,propext
+Structure	_private.Structure.0.Lift.opIfRight	Classical.choice,Quot.sound,propext
+Structure	_private.Structure.0.Lift.projectIf	propext
+Structure	_private.Structure.0.Lift.rank.match_1.eq_1	
+Structure	_private.Structure.0.Lift.rank.match_1.eq_2	
+Structure	_private.Structure.0.Lift.rank.match_1.eq_3	
+Structure	_private.Structure.0.Lift.rank.match_1.splitter	
+Structure	_private.Structure.0.Lift.solveL	
+Structure	_private.Structure.0.Lift.solveR	
+Switch	Lift.GoodCol	
+Switch	Lift.GoodRow	
+Switch	Lift.Possible	Classical.choice,Quot.sound,propext
+Switch	Lift.Switchable	Classical.choice,Quot.sound,propext
+Switch	Lift.Universal	Classical.choice,Quot.sound,propext
+Switch	Lift.onePoint	Classical.choice,Quot.sound,propext
+Switch	Lift.onePoint._proof_1_1	Quot.sound,propext
+Switch	Lift.onePoint._proof_1_2	Quot.sound,propext
+Switch	Lift.onePoint._proof_1_3	Quot.sound,propext
+Switch	Lift.possibleIff	Classical.choice,Quot.sound,propext
+Switch	Lift.switchIff	Classical.choice,Quot.sound,propext
+Switch	Lift.universalIff	Classical.choice,Quot.sound,propext
+Tags	Lift.Tags.Done	
+Tags	Lift.Tags.Ext	
+Tags	Lift.Tags.Good	
+Tags	Lift.Tags.Good.bound	
+Tags	Lift.Tags.Good.casesOn	
+Tags	Lift.Tags.Good.col	
+Tags	Lift.Tags.Good.lab	
+Tags	Lift.Tags.Good.mk	
+Tags	Lift.Tags.Good.mk._flat_ctor	
+Tags	Lift.Tags.Good.ok	
+Tags	Lift.Tags.Good.rare	
+Tags	Lift.Tags.Good.rec	
+Tags	Lift.Tags.Good.recOn	
+Tags	Lift.Tags.Good.row	
+Tags	Lift.Tags.Reserved	
+Tags	Lift.Tags.Valid	
+Tags	Lift.Tags.Valid.casesOn	
+Tags	Lift.Tags.Valid.good	
+Tags	Lift.Tags.Valid.mk	
+Tags	Lift.Tags.Valid.mk._flat_ctor	
+Tags	Lift.Tags.Valid.rec	
+Tags	Lift.Tags.Valid.recOn	
+Tags	Lift.Tags.Valid.spare	
+Tags	Lift.Tags.addColumn	Classical.choice,Quot.sound,propext
+Tags	Lift.Tags.addGap	Classical.choice,Quot.sound,propext
+Tags	Lift.Tags.emptyValid	Classical.choice,Quot.sound,propext
+Tags	Lift.Tags.extendPair	Classical.choice,Quot.sound,propext
+Tags	Lift.Tags.put	
+Tags	Lift.Tags.putGood	Classical.choice,Quot.sound,propext
+Tags	Lift.Tags.putGood._proof_1_1	Classical.choice,Quot.sound,propext
+Tags	Lift.Tags.putGood._proof_1_2	Classical.choice,Quot.sound,propext
+Tags	Lift.Tags.stages	Classical.choice,Quot.sound,propext
+Tags	Lift.tagRoute	Classical.choice,Quot.sound,propext
+Tags	Lift.tagRouteCountable	Classical.choice,Quot.sound,propext
+Vertical	Grid.Vert.Done	
+Vertical	Grid.Vert.Reserved	
+Vertical	Grid.Vert.Supply	
+Vertical	Grid.Vert.Valid	
+Vertical	Grid.Vert.Valid.casesOn	
+Vertical	Grid.Vert.Valid.good	
+Vertical	Grid.Vert.Valid.mk	
+Vertical	Grid.Vert.Valid.mk._flat_ctor	
+Vertical	Grid.Vert.Valid.rare	
+Vertical	Grid.Vert.Valid.rec	
+Vertical	Grid.Vert.Valid.recOn	
+Vertical	Grid.Vert.Valid.spare	
+Vertical	Grid.Vert.addColumn	Classical.choice,Quot.sound,propext
+Vertical	Grid.Vert.addGap	Classical.choice,Quot.sound,propext
+Vertical	Grid.Vert.avoid	Classical.choice,Quot.sound,propext
+Vertical	Grid.Vert.emptyValid	Classical.choice,Quot.sound,propext
+Vertical	Grid.Vert.extendPair	Classical.choice,Quot.sound,propext
+Vertical	Grid.Vert.stages	Classical.choice,Quot.sound,propext
+Vertical	Grid.verticalRoute	Classical.choice,Quot.sound,propext
+VerticalBase	Grid.Extra	
+VerticalBase	Grid.Gap	
+VerticalBase	Grid.Key	
+VerticalBase	Grid.Rich	
+VerticalBase	Grid.Vertical	
+VerticalNeed	Grid.boundOmissions	Classical.choice,Quot.sound,propext
+VerticalNeed	Grid.escapeBoth	Classical.choice,Quot.sound,propext
+VerticalNeed	Grid.escapeBoth._proof_1_1	Quot.sound,propext
+VerticalNeed	Grid.escapeBoth._proof_1_2	Quot.sound,propext
+VerticalNeed	Grid.fewGaps	Classical.choice,Quot.sound,propext
+VerticalNeed	Grid.fewGaps._proof_1_1	Quot.sound,propext
+VerticalNeed	Grid.imageBound	Classical.choice,Quot.sound,propext
+VerticalNeed	Grid.imageBound._proof_1_1	Quot.sound,propext
+VerticalNeed	Grid.imageBound._proof_1_2	Quot.sound,propext
+VerticalNeed	Grid.imageBound._proof_1_3	Quot.sound,propext
+VerticalNeed	Grid.middleRight	Classical.choice,Quot.sound,propext
+VerticalNeed	Grid.middleRight._proof_1_1	Classical.choice,Quot.sound,propext
+VerticalNeed	Grid.middleRight._proof_1_2	Classical.choice,Quot.sound,propext
+VerticalNeed	Grid.middleRight._proof_1_3	Classical.choice,Quot.sound,propext
+VerticalNeed	Grid.transposeNarrow	
+VerticalNeed	Grid.verticalNecessary	Classical.choice,Quot.sound,propext
+VerticalNeed	Grid.verticalNecessary._proof_1_1	Quot.sound,propext
+VerticalNeed	Grid.verticalNecessary._proof_1_2	Quot.sound,propext
+VerticalPairs	Grid.GoodPair	Classical.choice,Quot.sound,propext
+VerticalPairs	Grid.cofinalImage	Classical.choice,Quot.sound,propext
+VerticalPairs	Grid.labelBound	Classical.choice,Quot.sound,propext
+VerticalPairs	Grid.labelBound._proof_1_1	Quot.sound,propext
+VerticalPairs	Grid.labelBound._proof_1_2	Quot.sound,propext
+VerticalPairs	Grid.makePairs	Classical.choice,Quot.sound,propext
+VerticalPairs	Grid.makePairs._proof_1_1	Quot.sound,propext
+VerticalPairs	Grid.makePairs._proof_1_2	Quot.sound,propext
+VerticalPairs	Grid.makePairs._proof_1_3	Quot.sound,propext
+VerticalPairs	Grid.makePairs._proof_1_4	Classical.choice,Quot.sound,propext
+VerticalPairs	Grid.makePairs._proof_1_5	Quot.sound,propext
+VerticalPairs	Grid.middleChoices	Classical.choice,Quot.sound,propext

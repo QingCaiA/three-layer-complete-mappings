@@ -1,0 +1,58 @@
+{
+  "cross": {
+    "anti": 2520,
+    "incorrect_order_detected": 1260
+  },
+  "finite_hall": {
+    "ordinary": 3125,
+    "strict": 1009,
+    "tables": 4096,
+    "universal_zero": 512
+  },
+  "group": "S3",
+  "infinite_image": {
+    "events": {
+      "deep reserve": 48,
+      "free right": 10,
+      "new slice": 588,
+      "own left": 10,
+      "own right": 540
+    },
+    "pending_high": 0,
+    "requests_per_role": 600,
+    "trace_sha256": "cc024d2cb74411bf950d80ed95be0b5eea4fcc37a659fa06fca2d13f81ee23b3",
+    "triples": 1196
+  },
+  "status": "PASS",
+  "strict": {
+    "events": {
+      "deep reserve": 60,
+      "free right": 57,
+      "new slice": 594,
+      "own right": 477,
+      "shift from high column": 3,
+      "unbounded sources": 57
+    },
+    "pending_high": 57,
+    "requests_per_role": 600,
+    "trace_sha256": "2673db65845acb38c03e609abf04c24d7f6e846dc772eba94d0624ecbdfc461b",
+    "triples": 1248
+  },
+  "two_sided": {
+    "events": {
+      "box outside column": 1,
+      "box outside row": 1,
+      "box top": 52,
+      "deep reserve": 1,
+      "free right": 124,
+      "new slice": 474,
+      "own left": 122,
+      "own right": 418,
+      "shift from high column": 1
+    },
+    "pending_high": 1,
+    "requests_per_role": 600,
+    "trace_sha256": "d6a79a4dc2baaa9a8a8de1ac997b298baa7be91d7b304834d8d6642985f387bd",
+    "triples": 1194
+  }
+}

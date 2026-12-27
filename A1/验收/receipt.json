@@ -1,0 +1,62 @@
+{
+  "entry": "Main",
+  "entry_theorems": [
+    "Research.sameData",
+    "Research.rectangular",
+    "Research.finiteMiddle",
+    "Research.finiteTwins",
+    "Research.classesInfinite",
+    "Research.problem15_2_subclass",
+    "Research.sameGrid",
+    "Research.crossTwins",
+    "Research.sharpTwins",
+    "Research.imageBand",
+    "Research.twoThresholds"
+  ],
+  "lean_commit": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+  "modules": 19,
+  "build_order": [
+    "Common",
+    "Green",
+    "Grid",
+    "Capacity",
+    "CapacityCount",
+    "Routing",
+    "VerticalBase",
+    "Spread",
+    "Assembly",
+    "VerticalPairs",
+    "VerticalNeed",
+    "Vertical",
+    "RightFill",
+    "Classification",
+    "FiniteCase",
+    "Coordinates",
+    "FiniteIff",
+    "Rect",
+    "Main"
+  ],
+  "named": 175,
+  "public": 171,
+  "private": 4,
+  "physical": 810,
+  "unique": 810,
+  "extra_copies": 0,
+  "theorems_including_generated": 565,
+  "transitive_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "inventory_sha256": "b584d6d689d5e0644693935b33084434aad25fedcf87fbb0530de9e2e3c29d9f",
+  "sampled_min_free_MiB": 11510,
+  "sampled_peak_private_MiB": 3513,
+  "status": "PASS",
+  "log_lf": "995859448c725e1ac2d7b8eff931e15f338ef20a10a48805c2239ed7b05e3b83",
+  "pinned_lean_files": "9f479da1ca1612222259abfd8f590a785dbdfb2dc72e29b63b156c773c4302f2",
+  "UTC": [
+    "2026-12-27T04:41:17.671541+00:00",
+    "2026-12-27T04:43:09.795947+00:00"
+  ],
+  "source_lock": "0ba701a27d0e19939d8f927fc94be3cb63205f230d7b8f523456266ac71d94aa"
+}

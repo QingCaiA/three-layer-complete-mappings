@@ -1,0 +1,177 @@
+{
+  "finite_model_only": {
+    "bottom_sizes": [
+      1,
+      2
+    ],
+    "by_group_and_bottom": {
+      "C1_B1": {
+        "positive": 283,
+        "sum_cm": 22885,
+        "tables": 283
+      },
+      "C1_B2": {
+        "positive": 283,
+        "sum_cm": 45770,
+        "tables": 283
+      },
+      "C2_B1": {
+        "positive": 2488,
+        "sum_cm": 26124160,
+        "tables": 2498
+      },
+      "C2_B2": {
+        "positive": 2488,
+        "sum_cm": 52248320,
+        "tables": 2498
+      },
+      "C3_B1": {
+        "positive": 393,
+        "sum_cm": 381429,
+        "tables": 393
+      },
+      "C3_B2": {
+        "positive": 393,
+        "sum_cm": 762858,
+        "tables": 393
+      }
+    },
+    "compatible_projections": 3174,
+    "groups": "cyclic 1,2,3",
+    "labelled_supports": 97,
+    "linked_nonflat": 32,
+    "linked_projections": 3206,
+    "max_middle_elements": 8,
+    "max_size": 14,
+    "middle_row_and_column_sizes": [
+      1,
+      2
+    ],
+    "positive": 6328,
+    "positive_with_zero_cell": 2864,
+    "sha256": "c4a0bcfad0788842b8a1c166840e3adcf5022b4f4d893c3f6ad30231225797a4",
+    "tables": 6348,
+    "top_shapes": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        2,
+        1,
+        1
+      ],
+      [
+        1,
+        2,
+        1
+      ],
+      [
+        2,
+        1,
+        2
+      ],
+      [
+        1,
+        2,
+        2
+      ]
+    ],
+    "unlinked_projections_skipped": 1696,
+    "with_zero_cell": 2864
+  },
+  "labelled_tables": {
+    "1": {
+      "cm_positive": 1,
+      "cm_positive_with_external_falls": 0,
+      "glued_cm": 1,
+      "ideal_subfamilies": 2,
+      "ideals_with_external_falls": 0,
+      "labelled_semigroups": 1,
+      "nonempty_ideals": 1,
+      "principal_factors": 1,
+      "proper_nonempty_ideals": 0,
+      "raw_tables": 1,
+      "sha256": "16546820868400570b604fb9e8ee5a356d5732574c0be82b9544da39e86e91b8",
+      "sum_cm": 1
+    },
+    "2": {
+      "cm_positive": 4,
+      "cm_positive_with_external_falls": 0,
+      "glued_cm": 8,
+      "ideal_subfamilies": 24,
+      "ideals_with_external_falls": 2,
+      "labelled_semigroups": 8,
+      "nonempty_ideals": 12,
+      "principal_factors": 12,
+      "proper_nonempty_ideals": 4,
+      "raw_tables": 16,
+      "sha256": "9d5e7ac16c53c46e9bc21723ca8e7af0aef98b20764f9cb77eb9ca6e7d66dbe0",
+      "sum_cm": 6
+    },
+    "3": {
+      "cm_positive": 38,
+      "cm_positive_with_external_falls": 3,
+      "glued_cm": 147,
+      "ideal_subfamilies": 730,
+      "ideals_with_external_falls": 84,
+      "labelled_semigroups": 113,
+      "nonempty_ideals": 281,
+      "principal_factors": 269,
+      "proper_nonempty_ideals": 168,
+      "raw_tables": 19683,
+      "sha256": "7da4fde9a1e482fd2c09b594a2355cef94e3266ce814fa055cf008221c285ece",
+      "sum_cm": 78
+    }
+  },
+  "omitted_bijection_counterexamples": {
+    "only_f_bijective": {
+      "f": [
+        1,
+        0
+      ],
+      "ideal": [
+        0
+      ],
+      "out": [
+        0,
+        0
+      ],
+      "table": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "only_product_bijective": {
+      "f": [
+        1,
+        1
+      ],
+      "ideal": [
+        0
+      ],
+      "out": [
+        0,
+        1
+      ],
+      "table": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    }
+  },
+  "status": "PASS"
+}

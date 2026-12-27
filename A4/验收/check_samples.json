@@ -1,0 +1,156 @@
+{
+  "graph_tests": {
+    "budgets": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "feasible_pairs": 260494,
+    "feasible_triples": 1695,
+    "forbidden_left_checks": 12150,
+    "graphs": 512,
+    "pairs": 262144,
+    "shortened_menus": 881,
+    "triples": 4096
+  },
+  "models": [
+    {
+      "actual_replacements": 0,
+      "associativity_triples": 64,
+      "budget": 2,
+      "distinct_actions": 1,
+      "elements": 4,
+      "feasible_raw": false,
+      "feasible_sample": false,
+      "forbidden_left_checks": 8,
+      "group_order": 2,
+      "mixed_drops": 4,
+      "name": "C2-zero-action",
+      "order_sensitive": {
+        "MM": 0,
+        "MT": 0,
+        "TM": 0
+      },
+      "raw_edges": 4,
+      "roles": {
+        "MM": 4,
+        "MT": 0,
+        "TM": 0
+      },
+      "sample_edges": 4,
+      "targets": 2,
+      "top_items": 1
+    },
+    {
+      "actual_replacements": 2,
+      "associativity_triples": 3375,
+      "budget": 2,
+      "distinct_actions": 1,
+      "elements": 15,
+      "feasible_raw": true,
+      "feasible_sample": true,
+      "forbidden_left_checks": 212,
+      "group_order": 2,
+      "mixed_drops": 0,
+      "name": "C2-repeated-witnesses",
+      "order_sensitive": {
+        "MM": 0,
+        "MT": 0,
+        "TM": 0
+      },
+      "raw_edges": 52,
+      "roles": {
+        "MM": 4,
+        "MT": 24,
+        "TM": 24
+      },
+      "sample_edges": 9,
+      "targets": 2,
+      "top_items": 12
+    },
+    {
+      "actual_replacements": 0,
+      "associativity_triples": 2197,
+      "budget": 14,
+      "distinct_actions": 2,
+      "elements": 13,
+      "feasible_raw": true,
+      "feasible_sample": true,
+      "forbidden_left_checks": 512,
+      "group_order": 2,
+      "mixed_drops": 8,
+      "name": "C2-partial-multiple",
+      "order_sensitive": {
+        "MM": 0,
+        "MT": 0,
+        "TM": 0
+      },
+      "raw_edges": 104,
+      "roles": {
+        "MM": 48,
+        "MT": 24,
+        "TM": 32
+      },
+      "sample_edges": 104,
+      "targets": 8,
+      "top_items": 4
+    },
+    {
+      "actual_replacements": 2,
+      "associativity_triples": 19683,
+      "budget": 2,
+      "distinct_actions": 2,
+      "elements": 27,
+      "feasible_raw": true,
+      "feasible_sample": true,
+      "forbidden_left_checks": 212,
+      "group_order": 2,
+      "mixed_drops": 0,
+      "name": "C2-external-multiple",
+      "order_sensitive": {
+        "MM": 0,
+        "MT": 0,
+        "TM": 0
+      },
+      "raw_edges": 52,
+      "roles": {
+        "MM": 20,
+        "MT": 16,
+        "TM": 16
+      },
+      "sample_edges": 17,
+      "targets": 2,
+      "top_items": 8
+    },
+    {
+      "actual_replacements": 0,
+      "associativity_triples": 17576,
+      "budget": 10,
+      "distinct_actions": 1,
+      "elements": 26,
+      "feasible_raw": true,
+      "feasible_sample": true,
+      "forbidden_left_checks": 48600,
+      "group_order": 6,
+      "mixed_drops": 0,
+      "name": "S3-labelled-cross",
+      "order_sensitive": {
+        "MM": 54,
+        "MT": 3,
+        "TM": 4
+      },
+      "raw_edges": 132,
+      "roles": {
+        "MM": 108,
+        "MT": 12,
+        "TM": 12
+      },
+      "sample_edges": 132,
+      "targets": 6,
+      "top_items": 1
+    }
+  ],
+  "status": "PASS"
+}

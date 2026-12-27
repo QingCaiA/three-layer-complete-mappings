@@ -1,0 +1,48 @@
+{
+  "C2": {
+    "elements": 14,
+    "labelled_supports": 56,
+    "tables": 14336,
+    "supported_projection_pairs": 496,
+    "associative_tables": 464,
+    "supported_but_not_separable": 32
+  },
+  "S3": {
+    "full_rectangles": 1296,
+    "separable": 216,
+    "normalized_products": 10368,
+    "noncommuting_equations": 216
+  },
+  "capacities": {
+    "tests": 480,
+    "matched": 240,
+    "scope": "finite slice bounds only"
+  },
+  "changes_10x10": [
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      2,
+      2
+    ]
+  ],
+  "C2_local_CM": 0
+}

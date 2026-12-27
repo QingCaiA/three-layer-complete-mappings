@@ -1,0 +1,442 @@
+{
+  "accepted": 24,
+  "cases": [
+    {
+      "group": 1,
+      "larger_matched": 4,
+      "larger_targets": 4,
+      "matched": 1,
+      "r": 0,
+      "s": 0,
+      "targets": 1
+    },
+    {
+      "group": 2,
+      "larger_matched": 8,
+      "larger_targets": 8,
+      "matched": 2,
+      "r": 0,
+      "s": 0,
+      "targets": 2
+    },
+    {
+      "group": 3,
+      "larger_matched": 12,
+      "larger_targets": 12,
+      "matched": 3,
+      "r": 0,
+      "s": 0,
+      "targets": 3
+    },
+    {
+      "group": 1,
+      "larger_matched": 9,
+      "larger_targets": 9,
+      "matched": 4,
+      "r": 0,
+      "s": 1,
+      "targets": 4
+    },
+    {
+      "group": 2,
+      "larger_matched": 18,
+      "larger_targets": 18,
+      "matched": 8,
+      "r": 0,
+      "s": 1,
+      "targets": 8
+    },
+    {
+      "group": 3,
+      "larger_matched": 27,
+      "larger_targets": 27,
+      "matched": 12,
+      "r": 0,
+      "s": 1,
+      "targets": 12
+    },
+    {
+      "group": 1,
+      "larger_matched": 16,
+      "larger_targets": 16,
+      "matched": 9,
+      "r": 0,
+      "s": 2,
+      "targets": 9
+    },
+    {
+      "group": 2,
+      "larger_matched": 32,
+      "larger_targets": 32,
+      "matched": 18,
+      "r": 0,
+      "s": 2,
+      "targets": 18
+    },
+    {
+      "group": 3,
+      "larger_matched": 48,
+      "larger_targets": 48,
+      "matched": 27,
+      "r": 0,
+      "s": 2,
+      "targets": 27
+    },
+    {
+      "group": 1,
+      "larger_matched": 25,
+      "larger_targets": 25,
+      "matched": 16,
+      "r": 0,
+      "s": 3,
+      "targets": 16
+    },
+    {
+      "group": 2,
+      "larger_matched": 50,
+      "larger_targets": 50,
+      "matched": 32,
+      "r": 0,
+      "s": 3,
+      "targets": 32
+    },
+    {
+      "group": 3,
+      "larger_matched": 75,
+      "larger_targets": 75,
+      "matched": 48,
+      "r": 0,
+      "s": 3,
+      "targets": 48
+    },
+    {
+      "group": 1,
+      "larger_matched": 9,
+      "larger_targets": 9,
+      "matched": 4,
+      "r": 1,
+      "s": 0,
+      "targets": 4
+    },
+    {
+      "group": 2,
+      "larger_matched": 18,
+      "larger_targets": 18,
+      "matched": 8,
+      "r": 1,
+      "s": 0,
+      "targets": 8
+    },
+    {
+      "group": 3,
+      "larger_matched": 27,
+      "larger_targets": 27,
+      "matched": 12,
+      "r": 1,
+      "s": 0,
+      "targets": 12
+    },
+    {
+      "group": 1,
+      "larger_matched": 9,
+      "larger_targets": 9,
+      "matched": 4,
+      "r": 1,
+      "s": 1,
+      "targets": 4
+    },
+    {
+      "group": 2,
+      "larger_matched": 18,
+      "larger_targets": 18,
+      "matched": 8,
+      "r": 1,
+      "s": 1,
+      "targets": 8
+    },
+    {
+      "group": 3,
+      "larger_matched": 27,
+      "larger_targets": 27,
+      "matched": 12,
+      "r": 1,
+      "s": 1,
+      "targets": 12
+    },
+    {
+      "group": 1,
+      "larger_matched": 15,
+      "larger_targets": 16,
+      "matched": 8,
+      "r": 1,
+      "s": 2,
+      "targets": 9
+    },
+    {
+      "group": 2,
+      "larger_matched": 30,
+      "larger_targets": 32,
+      "matched": 16,
+      "r": 1,
+      "s": 2,
+      "targets": 18
+    },
+    {
+      "group": 3,
+      "larger_matched": 45,
+      "larger_targets": 48,
+      "matched": 24,
+      "r": 1,
+      "s": 2,
+      "targets": 27
+    },
+    {
+      "group": 1,
+      "larger_matched": 23,
+      "larger_targets": 25,
+      "matched": 14,
+      "r": 1,
+      "s": 3,
+      "targets": 16
+    },
+    {
+      "group": 2,
+      "larger_matched": 46,
+      "larger_targets": 50,
+      "matched": 28,
+      "r": 1,
+      "s": 3,
+      "targets": 32
+    },
+    {
+      "group": 3,
+      "larger_matched": 69,
+      "larger_targets": 75,
+      "matched": 42,
+      "r": 1,
+      "s": 3,
+      "targets": 48
+    },
+    {
+      "group": 1,
+      "larger_matched": 16,
+      "larger_targets": 16,
+      "matched": 9,
+      "r": 2,
+      "s": 0,
+      "targets": 9
+    },
+    {
+      "group": 2,
+      "larger_matched": 32,
+      "larger_targets": 32,
+      "matched": 18,
+      "r": 2,
+      "s": 0,
+      "targets": 18
+    },
+    {
+      "group": 3,
+      "larger_matched": 48,
+      "larger_targets": 48,
+      "matched": 27,
+      "r": 2,
+      "s": 0,
+      "targets": 27
+    },
+    {
+      "group": 1,
+      "larger_matched": 15,
+      "larger_targets": 16,
+      "matched": 8,
+      "r": 2,
+      "s": 1,
+      "targets": 9
+    },
+    {
+      "group": 2,
+      "larger_matched": 30,
+      "larger_targets": 32,
+      "matched": 16,
+      "r": 2,
+      "s": 1,
+      "targets": 18
+    },
+    {
+      "group": 3,
+      "larger_matched": 45,
+      "larger_targets": 48,
+      "matched": 24,
+      "r": 2,
+      "s": 1,
+      "targets": 27
+    },
+    {
+      "group": 1,
+      "larger_matched": 13,
+      "larger_targets": 16,
+      "matched": 6,
+      "r": 2,
+      "s": 2,
+      "targets": 9
+    },
+    {
+      "group": 2,
+      "larger_matched": 26,
+      "larger_targets": 32,
+      "matched": 12,
+      "r": 2,
+      "s": 2,
+      "targets": 18
+    },
+    {
+      "group": 3,
+      "larger_matched": 39,
+      "larger_targets": 48,
+      "matched": 18,
+      "r": 2,
+      "s": 2,
+      "targets": 27
+    },
+    {
+      "group": 1,
+      "larger_matched": 20,
+      "larger_targets": 25,
+      "matched": 11,
+      "r": 2,
+      "s": 3,
+      "targets": 16
+    },
+    {
+      "group": 2,
+      "larger_matched": 40,
+      "larger_targets": 50,
+      "matched": 22,
+      "r": 2,
+      "s": 3,
+      "targets": 32
+    },
+    {
+      "group": 3,
+      "larger_matched": 60,
+      "larger_targets": 75,
+      "matched": 33,
+      "r": 2,
+      "s": 3,
+      "targets": 48
+    },
+    {
+      "group": 1,
+      "larger_matched": 25,
+      "larger_targets": 25,
+      "matched": 16,
+      "r": 3,
+      "s": 0,
+      "targets": 16
+    },
+    {
+      "group": 2,
+      "larger_matched": 50,
+      "larger_targets": 50,
+      "matched": 32,
+      "r": 3,
+      "s": 0,
+      "targets": 32
+    },
+    {
+      "group": 3,
+      "larger_matched": 75,
+      "larger_targets": 75,
+      "matched": 48,
+      "r": 3,
+      "s": 0,
+      "targets": 48
+    },
+    {
+      "group": 1,
+      "larger_matched": 23,
+      "larger_targets": 25,
+      "matched": 14,
+      "r": 3,
+      "s": 1,
+      "targets": 16
+    },
+    {
+      "group": 2,
+      "larger_matched": 46,
+      "larger_targets": 50,
+      "matched": 28,
+      "r": 3,
+      "s": 1,
+      "targets": 32
+    },
+    {
+      "group": 3,
+      "larger_matched": 69,
+      "larger_targets": 75,
+      "matched": 42,
+      "r": 3,
+      "s": 1,
+      "targets": 48
+    },
+    {
+      "group": 1,
+      "larger_matched": 20,
+      "larger_targets": 25,
+      "matched": 11,
+      "r": 3,
+      "s": 2,
+      "targets": 16
+    },
+    {
+      "group": 2,
+      "larger_matched": 40,
+      "larger_targets": 50,
+      "matched": 22,
+      "r": 3,
+      "s": 2,
+      "targets": 32
+    },
+    {
+      "group": 3,
+      "larger_matched": 60,
+      "larger_targets": 75,
+      "matched": 33,
+      "r": 3,
+      "s": 2,
+      "targets": 48
+    },
+    {
+      "group": 1,
+      "larger_matched": 17,
+      "larger_targets": 25,
+      "matched": 8,
+      "r": 3,
+      "s": 3,
+      "targets": 16
+    },
+    {
+      "group": 2,
+      "larger_matched": 34,
+      "larger_targets": 50,
+      "matched": 16,
+      "r": 3,
+      "s": 3,
+      "targets": 32
+    },
+    {
+      "group": 3,
+      "larger_matched": 51,
+      "larger_targets": 75,
+      "matched": 24,
+      "r": 3,
+      "s": 3,
+      "targets": 48
+    }
+  ],
+  "frequency": {
+    "full_permutations": 4,
+    "maps": 4,
+    "rare_removed_permutations": 0
+  }
+}

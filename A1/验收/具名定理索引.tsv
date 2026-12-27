@@ -1,0 +1,176 @@
+module	line	visibility	source_name	kernel_name	axioms
+Common	25	private	Layers.codeLt	_private.Common.0.Layers.codeLt	Quot.sound,propext
+Common	31	public	Layers.codeInjective	Layers.codeInjective	Quot.sound,propext
+Green	19	public	Layers.gradedMin	Layers.gradedMin	
+Green	32	public	Layers.unitsOfRegular	Layers.unitsOfRegular	Quot.sound,propext
+Green	55	public	Layers.idealIff	Layers.idealIff	Quot.sound,propext
+Green	69	public	Layers.jLeIff	Layers.jLeIff	Quot.sound,propext
+Green	74	public	Layers.jIff	Layers.jIff	Quot.sound,propext
+Green	85	public	Layers.idealsAgree	Layers.idealsAgree	Quot.sound,propext
+Green	96	public	Layers.sameCellsOfEqual	Layers.sameCellsOfEqual	
+Green	100	public	Layers.cellsSymm	Layers.cellsSymm	
+Green	113	public	Layers.factorEq	Layers.factorEq	Classical.choice,Quot.sound,propext
+Green	133	public	Layers.factorsAgree	Layers.factorsAgree	Classical.choice,Quot.sound,propext
+Green	150	public	Layers.rightTrans	Layers.rightTrans	
+Green	158	public	Layers.leftTrans	Layers.leftTrans	
+Green	166	public	Layers.rightLocal	Layers.rightLocal	Quot.sound,propext
+Green	179	public	Layers.leftLocal	Layers.leftLocal	Quot.sound,propext
+Green	192	public	Layers.rightRank	Layers.rightRank	propext
+Green	198	public	Layers.leftRank	Layers.leftRank	propext
+Green	204	public	Layers.rIff	Layers.rIff	Quot.sound,propext
+Green	218	public	Layers.lIff	Layers.lIff	Quot.sound,propext
+Green	232	public	Layers.rTransfer	Layers.rTransfer	Quot.sound,propext
+Green	240	public	Layers.lTransfer	Layers.lTransfer	Quot.sound,propext
+Green	248	public	Layers.greenAgree	Layers.greenAgree	Quot.sound,propext
+Grid	27	public	Grid.countablyInfinite	Grid.countablyInfinite	Classical.choice,Quot.sound,propext
+Grid	66	public	Grid.assoc	Grid.assoc	Classical.choice,Quot.sound,propext
+Grid	76	public	Grid.connection	Grid.connection	Classical.choice,Quot.sound,propext
+Grid	80	public	Grid.regular	Grid.regular	Classical.choice,Quot.sound,propext
+Grid	90	public	Grid.nonInverse	Grid.nonInverse	Classical.choice,Quot.sound,propext
+Grid	93	public	Grid.graded	Grid.graded	Classical.choice,Quot.sound,propext
+Grid	113	public	Grid.sameLevel	Grid.sameLevel	Classical.choice,Quot.sound,propext
+Capacity	21	public	Grid.finiteBound	Grid.finiteBound	Quot.sound,propext
+Capacity	34	public	Grid.swapBij	Grid.swapBij	Classical.choice,Quot.sound,propext
+Capacity	40	public	Grid.finiteSlots	Grid.finiteSlots	Classical.choice,Quot.sound,propext
+Capacity	70	public	Grid.narrow	Grid.narrow	Classical.choice,Quot.sound,propext
+Capacity	104	public	Grid.preimage	Grid.preimage	Classical.choice,Quot.sound,propext
+Capacity	109	public	Grid.forcedBottom	Grid.forcedBottom	Classical.choice,Quot.sound,propext
+Capacity	117	public	Grid.slice	Grid.slice	Classical.choice,Quot.sound,propext
+Capacity	156	public	Grid.necessary	Grid.necessary	Classical.choice,Quot.sound,propext
+CapacityCount	17	public	Grid.extendPrefix	Grid.extendPrefix	Classical.choice,Quot.sound,propext
+CapacityCount	44	public	Grid.capacityIff	Grid.capacityIff	Classical.choice,Quot.sound,propext
+CapacityCount	69	public	Grid.crossSupport	Grid.crossSupport	
+CapacityCount	72	public	Grid.crossNarrow	Grid.crossNarrow	Quot.sound,propext
+CapacityCount	78	public	Grid.crossDeep	Grid.crossDeep	
+CapacityCount	85	public	Grid.shiftMiss	Grid.shiftMiss	Quot.sound,propext
+CapacityCount	93	public	Grid.sizeBound	Grid.sizeBound	Classical.choice,Quot.sound,propext
+CapacityCount	112	public	Grid.threshold	Grid.threshold	Classical.choice,Quot.sound,propext
+CapacityCount	123	public	Grid.crossId	Grid.crossId	Classical.choice,Quot.sound,propext
+CapacityCount	126	public	Grid.crossZero	Grid.crossZero	Classical.choice,Quot.sound,propext
+CapacityCount	138	public	Grid.crossSucc	Grid.crossSucc	Classical.choice,Quot.sound,propext
+CapacityCount	141	public	Grid.crossTwo	Grid.crossTwo	Classical.choice,Quot.sound,propext
+Routing	29	public	Route.insertGood	Route.insertGood	Classical.choice,Quot.sound,propext
+Routing	61	public	Route.fillRow	Route.fillRow	Classical.choice,Quot.sound,propext
+Routing	74	public	Route.fillCol	Route.fillCol	Classical.choice,Quot.sound,propext
+Routing	90	public	Route.decodeCode	Route.decodeCode	Classical.choice,Quot.sound,propext
+Routing	99	public	Route.extendBoth	Route.extendBoth	Classical.choice,Quot.sound,propext
+Routing	107	public	Route.history	Route.history	Classical.choice,Quot.sound,propext
+Routing	132	public	Route.infiniteRoute	Route.infiniteRoute	Classical.choice,Quot.sound,propext
+Spread	11	public	Grid.spread	Grid.spread	Classical.choice,Quot.sound,propext
+Assembly	20	public	Grid.increasing	Grid.increasing	
+Assembly	29	public	Grid.pick	Grid.pick	Classical.choice
+Assembly	38	public	Grid.makePlan	Grid.makePlan	Classical.choice,Quot.sound,propext
+Assembly	61	public	Grid.requestInj	Grid.requestInj	Classical.choice,Quot.sound,propext
+Assembly	87	public	Grid.spareTop	Grid.spareTop	Classical.choice,Quot.sound,propext
+Assembly	94	public	Grid.spareBot	Grid.spareBot	Classical.choice,Quot.sound,propext
+Assembly	101	public	Grid.leftBij	Grid.leftBij	Classical.choice,Quot.sound,propext
+Assembly	143	public	Grid.rightBij	Grid.rightBij	propext
+Assembly	158	public	Grid.assemble	Grid.assemble	Classical.choice,Quot.sound
+Assembly	176	public	Grid.sufficient	Grid.sufficient	Classical.choice,Quot.sound,propext
+Assembly	203	public	Grid.criterion	Grid.criterion	Classical.choice,Quot.sound,propext
+VerticalPairs	11	public	Grid.cofinalImage	Grid.cofinalImage	Classical.choice,Quot.sound,propext
+VerticalPairs	26	public	Grid.labelBound	Grid.labelBound	Classical.choice,Quot.sound,propext
+VerticalPairs	53	public	Grid.middleChoices	Grid.middleChoices	Classical.choice,Quot.sound,propext
+VerticalPairs	85	public	Grid.makePairs	Grid.makePairs	Classical.choice,Quot.sound,propext
+VerticalNeed	15	public	Grid.boundOmissions	Grid.boundOmissions	Classical.choice,Quot.sound,propext
+VerticalNeed	25	public	Grid.imageBound	Grid.imageBound	Classical.choice,Quot.sound,propext
+VerticalNeed	43	public	Grid.middleRight	Grid.middleRight	Classical.choice,Quot.sound,propext
+VerticalNeed	87	public	Grid.escapeBoth	Grid.escapeBoth	Classical.choice,Quot.sound,propext
+VerticalNeed	103	public	Grid.transposeNarrow	Grid.transposeNarrow	
+VerticalNeed	111	public	Grid.fewGaps	Grid.fewGaps	Classical.choice,Quot.sound,propext
+VerticalNeed	123	public	Grid.verticalNecessary	Grid.verticalNecessary	Classical.choice,Quot.sound,propext
+Vertical	29	public	Grid.Vert.avoid	Grid.Vert.avoid	Classical.choice,Quot.sound,propext
+Vertical	53	public	Grid.Vert.emptyValid	Grid.Vert.emptyValid	Classical.choice,Quot.sound,propext
+Vertical	65	public	Grid.Vert.addGap	Grid.Vert.addGap	Classical.choice,Quot.sound,propext
+Vertical	99	public	Grid.Vert.addColumn	Grid.Vert.addColumn	Classical.choice,Quot.sound,propext
+Vertical	132	public	Grid.Vert.extendPair	Grid.Vert.extendPair	Classical.choice,Quot.sound,propext
+Vertical	141	public	Grid.Vert.stages	Grid.Vert.stages	Classical.choice,Quot.sound,propext
+Vertical	160	public	Grid.verticalRoute	Grid.verticalRoute	Classical.choice,Quot.sound,propext
+RightFill	8	public	Grid.fillOdds	Grid.fillOdds	Classical.choice,Quot.sound,propext
+RightFill	50	public	Grid.rightFill	Grid.rightFill	Classical.choice,Quot.sound,propext
+Classification	11	public	Grid.verticalSufficient	Grid.verticalSufficient	Classical.choice,Quot.sound,propext
+Classification	36	public	Grid.classification	Grid.classification	Classical.choice,Quot.sound,propext
+Classification	58	public	Grid.homIff	Grid.homIff	
+Classification	70	public	Grid.fixedOmits	Grid.fixedOmits	propext
+Classification	73	public	Grid.horizontalThreshold	Grid.horizontalThreshold	Classical.choice,Quot.sound,propext
+Classification	86	public	Grid.dualSupport	Grid.dualSupport	
+Classification	89	public	Grid.tailKey	Grid.tailKey	Quot.sound,propext
+Classification	102	public	Grid.dualNoFit	Grid.dualNoFit	Quot.sound,propext
+Classification	112	public	Grid.verticalThreshold	Grid.verticalThreshold	Classical.choice,Quot.sound,propext
+FiniteCase	44	public	Small.compatible	Small.compatible	propext
+FiniteCase	62	public	Small.reesAssoc	Small.reesAssoc	Quot.sound,propext
+FiniteCase	68	public	Small.assoc	Small.assoc	Quot.sound,propext
+FiniteCase	77	public	Small.regular	Small.regular	propext
+FiniteCase	82	public	Small.nonInverse	Small.nonInverse	propext
+FiniteCase	91	public	Small.bound	Small.bound	Quot.sound,propext
+FiniteCase	96	public	Small.generate	Small.generate	propext
+FiniteCase	108	public	Small.graded	Small.graded	Quot.sound,propext
+FiniteCase	111	public	Small.units	Small.units	Quot.sound,propext
+FiniteCase	114	public	Small.within	Small.within	propext
+FiniteCase	125	public	Small.denumerable	Small.denumerable	Classical.choice,Quot.sound,propext
+FiniteCase	156	public	Small.backForward	Small.backForward	Quot.sound,propext
+FiniteCase	165	public	Small.forwardBack	Small.forwardBack	propext
+FiniteCase	170	public	Small.forwardBij	Small.forwardBij	Quot.sound,propext
+FiniteCase	175	public	Small.output	Small.output	propext
+FiniteCase	180	public	Small.positive	Small.positive	Quot.sound,propext
+FiniteCase	190	public	Small.badConstant	Small.badConstant	propext
+FiniteCase	194	public	Small.forced	Small.forced	propext
+FiniteCase	206	public	Small.competition	Small.competition	propext
+FiniteCase	216	public	Small.negative	Small.negative	propext
+Coordinates	20	public	Layers.linesOfGrid	Layers.linesOfGrid	Quot.sound,propext
+Coordinates	81	public	Small.coordinates	Small.coordinates	Classical.choice,Quot.sound,propext
+Coordinates	114	public	Grid.coordinates	Grid.coordinates	Classical.choice,Quot.sound,propext
+FiniteIff	19	public	Small.fill	Small.fill	Quot.sound,propext
+FiniteIff	22	public	Small.cover	Small.cover	
+FiniteIff	26	public	Small.complement	Small.complement	Quot.sound,propext
+FiniteIff	29	public	Small.fourSurj	Small.fourSurj	propext
+FiniteIff	41	public	Small.topSupply	Small.topSupply	propext
+FiniteIff	51	public	Small.topOccupied	Small.topOccupied	Classical.choice,propext
+FiniteIff	70	public	Small.forceOutside	Small.forceOutside	Classical.choice,propext
+FiniteIff	88	public	Small.outside	Small.outside	Classical.choice,propext
+FiniteIff	100	public	Small.twoNecessary	Small.twoNecessary	Classical.choice,Quot.sound,propext
+FiniteIff	150	public	Small.unrouteRoute	Small.unrouteRoute	propext
+FiniteIff	175	public	Small.routeUnroute	Small.routeUnroute	propext
+FiniteIff	193	public	Small.fromInverse	Small.fromInverse	
+FiniteIff	199	public	Small.routeBij	Small.routeBij	propext
+FiniteIff	215	public	Small.columnBij	Small.columnBij	propext
+FiniteIff	229	public	Small.routeProduct	Small.routeProduct	propext
+FiniteIff	256	public	Small.twoSufficient	Small.twoSufficient	Quot.sound,propext
+FiniteIff	271	public	Small.finiteIff	Small.finiteIff	Classical.choice,Quot.sound,propext
+Rect	33	public	Rect.compatible	Rect.compatible	
+Rect	40	public	Rect.allUpperMaps	Rect.allUpperMaps	Quot.sound
+Rect	61	public	Rect.assoc	Rect.assoc	propext
+Rect	66	public	Rect.regular	Rect.regular	propext
+Rect	71	public	Rect.nonInverse	Rect.nonInverse	propext
+Rect	79	public	Rect.level	Rect.level	
+Rect	83	public	Rect.graded	Rect.graded	propext
+Rect	92	public	Rect.within	Rect.within	propext
+Rect	101	public	Rect.denumerable	Rect.denumerable	Classical.choice,Quot.sound,propext
+Rect	112	private	Rect.nodupMap	_private.Rect.0.Rect.nodupMap	Quot.sound,propext
+Rect	124	private	Rect.parityPerm	_private.Rect.0.Rect.parityPerm	Classical.choice,Quot.sound,propext
+Rect	135	private	Rect.parityProduct	_private.Rect.0.Rect.parityProduct	
+Rect	144	public	Rect.xorObstruction	Rect.xorObstruction	Classical.choice,Quot.sound,propext
+Rect	155	public	Rect.noMiddle	Rect.noMiddle	Classical.choice,Quot.sound,propext
+Rect	181	public	Rect.pullPush	Rect.pullPush	Classical.choice,Quot.sound,propext
+Rect	193	public	Rect.pushPull	Rect.pushPull	Classical.choice,Quot.sound,propext
+Rect	205	public	Rect.pushBij	Rect.pushBij	Classical.choice,Quot.sound,propext
+Rect	210	public	Rect.pushProduct	Rect.pushProduct	Classical.choice,Quot.sound,propext
+Rect	226	public	Rect.flipTwice	Rect.flipTwice	propext
+Rect	234	public	Rect.twice	Rect.twice	propext
+Rect	237	public	Rect.intertwine	Rect.intertwine	propext
+Rect	244	public	Rect.forwardBij	Rect.forwardBij	Classical.choice,Quot.sound,propext
+Rect	251	public	Rect.product	Rect.product	Classical.choice,Quot.sound,propext
+Rect	260	public	Rect.positive	Rect.positive	Classical.choice,Quot.sound,propext
+Rect	268	public	Rect.allLowerMaps	Rect.allLowerMaps	propext
+Rect	285	public	Rect.anyConnections	Rect.anyConnections	Classical.choice,Quot.sound,propext
+Main	21	public	Research.sameData	Research.sameData	Classical.choice,Quot.sound,propext
+Main	29	public	Research.rectangular	Research.rectangular	Classical.choice,Quot.sound,propext
+Main	38	public	Research.finiteMiddle	Research.finiteMiddle	Classical.choice,Quot.sound,propext
+Main	47	public	Research.finiteTwins	Research.finiteTwins	Classical.choice,Quot.sound,propext
+Main	55	public	Research.classesInfinite	Research.classesInfinite	Classical.choice,Quot.sound,propext
+Main	70	public	Research.problem15_2_subclass	Research.problem15_2_subclass	Classical.choice,Quot.sound,propext
+Main	89	public	Research.sameGrid	Research.sameGrid	Classical.choice,Quot.sound,propext
+Main	95	public	Research.crossTwins	Research.crossTwins	Classical.choice,Quot.sound,propext
+Main	105	public	Research.sharpTwins	Research.sharpTwins	Classical.choice,Quot.sound,propext
+Main	114	public	Research.imageBand	Research.imageBand	Classical.choice,Quot.sound,propext
+Main	123	public	Research.twoThresholds	Research.twoThresholds	Classical.choice,Quot.sound,propext

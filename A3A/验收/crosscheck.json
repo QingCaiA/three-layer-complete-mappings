@@ -1,0 +1,105 @@
+{
+  "C2_2x2_singleton_top": {
+    "associative_nonconstant_families": 0,
+    "counts": {
+      "invalid": 34680,
+      "partial": 80,
+      "total": 184,
+      "zero": 56
+    },
+    "labelled_matrices": 56,
+    "tables": 35000
+  },
+  "S3_3x3_rectangular_top": {
+    "associative_actions": 4,
+    "reversed_link_failures": 14,
+    "solve_triples": 216
+  },
+  "finite_cores": {
+    "arbitrary_relations_n3": {
+      "matched": 3207,
+      "total": 4096
+    },
+    "partial_maps_n5_idempotent_only": [
+      {
+        "idempotent": 4,
+        "matched": 3,
+        "n": 1,
+        "naive_false_positives": 0,
+        "total": 4
+      },
+      {
+        "idempotent": 24,
+        "matched": 23,
+        "n": 2,
+        "naive_false_positives": 4,
+        "total": 36
+      },
+      {
+        "idempotent": 184,
+        "matched": 286,
+        "n": 3,
+        "naive_false_positives": 99,
+        "total": 512
+      },
+      {
+        "idempotent": 1664,
+        "matched": 4929,
+        "n": 4,
+        "naive_false_positives": 2656,
+        "total": 10000
+      },
+      {
+        "idempotent": 17184,
+        "matched": 5613,
+        "n": 5,
+        "naive_false_positives": 4155,
+        "total": 17184
+      }
+    ]
+  },
+  "samples": {
+    "added_cell": {
+      "finite_core_match": true,
+      "neighbors_of_0_1": [
+        0,
+        1
+      ],
+      "table": "total"
+    },
+    "bad": {
+      "finite_core_match": false,
+      "neighbors_of_0_1": [
+        0
+      ],
+      "table": "total"
+    },
+    "identity": {
+      "finite_core_match": true,
+      "neighbors_of_0_1": [
+        0,
+        1
+      ],
+      "table": "total"
+    },
+    "invalid_change": {
+      "finite_core_match": true,
+      "neighbors_of_0_1": [
+        0,
+        1
+      ],
+      "table": "invalid"
+    }
+  },
+  "trivial_2x2_rectangular_top_locally_valid": {
+    "associative_nonconstant_families": 32,
+    "counts": {
+      "invalid": 12942,
+      "partial": 28,
+      "total": 35,
+      "zero": 7
+    },
+    "labelled_matrices": 7,
+    "tables": 13012
+  }
+}
