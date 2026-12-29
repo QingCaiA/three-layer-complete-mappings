@@ -1,0 +1,9 @@
+{
+  "scanned": 92,
+  "references_to_check": 45,
+  "trace": "d3152e4202e14df85cdc6891351afef6f7c78b7c156d1feb9c02efa38bc09155",
+  "log": "8033dcd7d9a55e0b056b1fc5134f06d664b6447ff956f1286d974794cefc1b65",
+  "objects": 100,
+  "fresh_process": true,
+  "passed": true
+}

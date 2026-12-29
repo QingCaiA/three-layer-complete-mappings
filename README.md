@@ -1,3 +1,15 @@
+## [Complete mappings of three-layer semigroups with one extra sandwich matrix entry](ExtraCell/README.md)
+
+三层半群十字支撑外增加一个非零格时的完全映射存在判据
+
+We study complete mappings in a specified three-layer model with a countably infinite rectangular band, a Rees layer over a finite group and a nonempty finite right-zero bottom layer. For common partial index actions we formalize in Lean an exact existence criterion via capacity inequalities for a sandwich matrix with cross-shaped support plus one nonzero entry. We also formalize a rectangle test for a finite residual pattern. A mixed-endpoint extension for varying actions has a paper proof only. The general infinite regular semigroup problem remains open.
+
+OpenAI Codex generated mathematical arguments, Lean code and documentation. Gemini Helium assisted with literature searches and static review of drafts. This software release includes a technical report. It has not undergone human peer review and makes no claim of priority.
+
+[Report and source](ExtraCell/README.md) · [Previous snapshot](https://github.com/QingCaiA/three-layer-complete-mappings/tree/276e821f4a826ff6a09e85467853d91365541e27)
+
+---
+
 # 分层正则半群的完全映射与底层障碍
 
 **Complete mappings of a class of layered regular semigroups**

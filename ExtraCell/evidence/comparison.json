@@ -1,0 +1,533 @@
+{
+  "lean": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "modules": 100,
+  "declarations": 2219,
+  "theorems": 1569,
+  "distinct": 2128,
+  "duplicate_copies": [
+    [
+      "Necessity",
+      "Lift.base.eq_1"
+    ],
+    [
+      "Necessity",
+      "Lift.op.eq_4"
+    ],
+    [
+      "Necessity",
+      "Lift.op.eq_8"
+    ],
+    [
+      "Necessity",
+      "Lift.op.eq_6"
+    ],
+    [
+      "Necessity",
+      "Lift.op.eq_1"
+    ],
+    [
+      "Necessity",
+      "Lift.op.eq_5"
+    ],
+    [
+      "Necessity",
+      "Lift.op.eq_2"
+    ],
+    [
+      "Necessity",
+      "Lift.op.eq_3"
+    ],
+    [
+      "Necessity",
+      "Lift.op.eq_7"
+    ],
+    [
+      "Necessity",
+      "Lift.op.eq_9"
+    ],
+    [
+      "Horizontal",
+      "Lift.op.eq_4"
+    ],
+    [
+      "Horizontal",
+      "Lift.op.eq_8"
+    ],
+    [
+      "Horizontal",
+      "Lift.op.eq_6"
+    ],
+    [
+      "Horizontal",
+      "Lift.op.eq_1"
+    ],
+    [
+      "Horizontal",
+      "Lift.op.eq_5"
+    ],
+    [
+      "Horizontal",
+      "Lift.op.eq_2"
+    ],
+    [
+      "Horizontal",
+      "Lift.op.eq_3"
+    ],
+    [
+      "Horizontal",
+      "Lift.op.eq_7"
+    ],
+    [
+      "Horizontal",
+      "Lift.op.eq_9"
+    ],
+    [
+      "FinishTags",
+      "Lift.op.eq_4"
+    ],
+    [
+      "FinishTags",
+      "Lift.op.eq_8"
+    ],
+    [
+      "FinishTags",
+      "Lift.op.eq_6"
+    ],
+    [
+      "FinishTags",
+      "Lift.op.eq_1"
+    ],
+    [
+      "FinishTags",
+      "Lift.op.eq_5"
+    ],
+    [
+      "FinishTags",
+      "Lift.op.eq_2"
+    ],
+    [
+      "FinishTags",
+      "Lift.op.eq_3"
+    ],
+    [
+      "FinishTags",
+      "Lift.op.eq_7"
+    ],
+    [
+      "FinishTags",
+      "Lift.op.eq_9"
+    ],
+    [
+      "Infinite",
+      "Lift.op.eq_4"
+    ],
+    [
+      "Infinite",
+      "Lift.op.eq_8"
+    ],
+    [
+      "Infinite",
+      "Lift.op.eq_6"
+    ],
+    [
+      "Infinite",
+      "Lift.op.eq_1"
+    ],
+    [
+      "Infinite",
+      "Lift.op.eq_5"
+    ],
+    [
+      "Infinite",
+      "Lift.op.eq_2"
+    ],
+    [
+      "Infinite",
+      "Lift.op.eq_3"
+    ],
+    [
+      "Infinite",
+      "Lift.op.eq_7"
+    ],
+    [
+      "Infinite",
+      "Lift.op.eq_9"
+    ],
+    [
+      "Realize",
+      "Bi.prod.eq_4"
+    ],
+    [
+      "Realize",
+      "Bi.prod.eq_8"
+    ],
+    [
+      "Realize",
+      "Bi.prod.eq_7"
+    ],
+    [
+      "Realize",
+      "Bi.prod.eq_9"
+    ],
+    [
+      "Realize",
+      "Bi.prod.eq_5"
+    ],
+    [
+      "Realize",
+      "Bi.prod.eq_6"
+    ],
+    [
+      "Realize",
+      "Bi.prod.eq_3"
+    ],
+    [
+      "Realize",
+      "Bi.prod.eq_2"
+    ],
+    [
+      "Realize",
+      "Bi.prod.eq_1"
+    ],
+    [
+      "Block",
+      "Bi.prod.eq_8"
+    ],
+    [
+      "Block",
+      "Bi.prod.eq_4"
+    ],
+    [
+      "Block",
+      "Bi.prod.eq_7"
+    ],
+    [
+      "Block",
+      "Bi.prod.eq_9"
+    ],
+    [
+      "Block",
+      "Bi.prod.eq_5"
+    ],
+    [
+      "Block",
+      "Bi.prod.eq_6"
+    ],
+    [
+      "Block",
+      "Bi.prod.eq_3"
+    ],
+    [
+      "Block",
+      "Bi.prod.eq_2"
+    ],
+    [
+      "Block",
+      "Bi.prod.eq_1"
+    ],
+    [
+      "Serve",
+      "Bi.prod.eq_4"
+    ],
+    [
+      "Serve",
+      "Bi.prod.eq_8"
+    ],
+    [
+      "Serve",
+      "Bi.prod.eq_7"
+    ],
+    [
+      "Serve",
+      "Bi.prod.eq_9"
+    ],
+    [
+      "Serve",
+      "Bi.prod.eq_5"
+    ],
+    [
+      "Serve",
+      "Bi.prod.eq_6"
+    ],
+    [
+      "Serve",
+      "Bi.prod.eq_3"
+    ],
+    [
+      "Serve",
+      "Bi.prod.eq_2"
+    ],
+    [
+      "Serve",
+      "Bi.prod.eq_1"
+    ],
+    [
+      "Algebra",
+      "Bi.prod.eq_8"
+    ],
+    [
+      "Algebra",
+      "Bi.prod.eq_4"
+    ],
+    [
+      "Algebra",
+      "Bi.prod.eq_9"
+    ],
+    [
+      "Algebra",
+      "Bi.prod.eq_7"
+    ],
+    [
+      "Algebra",
+      "Bi.prod.eq_5"
+    ],
+    [
+      "Algebra",
+      "Bi.prod.eq_6"
+    ],
+    [
+      "Algebra",
+      "Bi.prod.eq_3"
+    ],
+    [
+      "Algebra",
+      "Bi.prod.eq_2"
+    ],
+    [
+      "Algebra",
+      "Bi.prod.eq_1"
+    ],
+    [
+      "Normalize",
+      "Bi.prod.eq_4"
+    ],
+    [
+      "Normalize",
+      "Bi.prod.eq_8"
+    ],
+    [
+      "Normalize",
+      "Bi.prod.eq_9"
+    ],
+    [
+      "Normalize",
+      "Bi.prod.eq_7"
+    ],
+    [
+      "Normalize",
+      "Bi.prod.eq_5"
+    ],
+    [
+      "Normalize",
+      "Bi.prod.eq_6"
+    ],
+    [
+      "Normalize",
+      "Bi.prod.eq_3"
+    ],
+    [
+      "Normalize",
+      "Bi.prod.eq_2"
+    ],
+    [
+      "Normalize",
+      "Bi.prod.eq_1"
+    ],
+    [
+      "MirrorWide",
+      "Bi.prod.eq_4"
+    ],
+    [
+      "MirrorWide",
+      "Bi.prod.eq_8"
+    ],
+    [
+      "MirrorWide",
+      "Bi.prod.eq_7"
+    ],
+    [
+      "MirrorWide",
+      "Bi.prod.eq_9"
+    ],
+    [
+      "MirrorWide",
+      "Bi.prod.eq_5"
+    ],
+    [
+      "MirrorWide",
+      "Bi.prod.eq_6"
+    ],
+    [
+      "MirrorWide",
+      "Bi.prod.eq_3"
+    ],
+    [
+      "MirrorWide",
+      "Bi.prod.eq_2"
+    ],
+    [
+      "MirrorWide",
+      "Bi.prod.eq_1"
+    ]
+  ],
+  "base_count": 1167,
+  "probes": 107,
+  "definitions": [
+    "Layers.HasCM",
+    "Bi.Act",
+    "Bi.Law",
+    "Bi.Hit",
+    "Bi.MissEnd",
+    "Bi.Many",
+    "Bi.ManyR",
+    "Bi.UniformL",
+    "Bi.UniformR",
+    "Bi.Window.Common",
+    "Floor.mul",
+    "Bi.Frame",
+    "Bi.RawBox",
+    "Cell.Sz",
+    "Cell.EndHit",
+    "Cell.U",
+    "Cell.V",
+    "Cell.Shape",
+    "Cell.bonus",
+    "Cell.Test",
+    "Cell.Pack",
+    "Cell.Bills",
+    "Cell.Patch",
+    "Cell.First",
+    "Cell.Last",
+    "Cell.Loose",
+    "Cell.Free",
+    "Cell.Solo",
+    "Cell.Hard",
+    "Cell.Deals",
+    "Cell.Rectangles",
+    "Cell.Certificate",
+    "Cell.CheckPatch",
+    "Cell.stripped",
+    "Cell.folds"
+  ],
+  "ax": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "distribution": {
+    "files": 12954,
+    "sha256": "b31dd0d3aede670c26688b0b1fd4cdf2ec9f76a0106a30db89b9a24424b6f7b3"
+  },
+  "min_sampled_free_mib": [
+    6571,
+    5491
+  ],
+  "calls_per_round": 104,
+  "handwritten": {
+    "Action": 0,
+    "Algebra": 26,
+    "AllRequests": 5,
+    "Assembly": 11,
+    "Block": 6,
+    "Board": 8,
+    "Bounds": 2,
+    "Branches": 8,
+    "Bridge": 15,
+    "Cancel": 9,
+    "Capacity": 8,
+    "CapacityCount": 12,
+    "Charge": 4,
+    "Classification": 9,
+    "ClassificationCell": 7,
+    "Common": 2,
+    "Compact": 4,
+    "Completion": 6,
+    "Core": 5,
+    "Criterion": 9,
+    "Cut": 12,
+    "CutChain": 30,
+    "Cuts": 8,
+    "Demand": 4,
+    "Design": 0,
+    "Diagonal": 7,
+    "Distribute": 1,
+    "Dual": 7,
+    "DualCriterion": 7,
+    "Duality": 17,
+    "Exchange": 4,
+    "Execution": 8,
+    "Exhaust": 3,
+    "ExtendNet": 4,
+    "Factors": 14,
+    "FinishTags": 4,
+    "FiniteBase": 19,
+    "Floor": 16,
+    "FloorBox": 0,
+    "FloorSparse": 6,
+    "FloorStart": 5,
+    "Footprint": 1,
+    "Green": 21,
+    "Grid": 7,
+    "Guard": 0,
+    "GuardLow": 0,
+    "Horizontal": 6,
+    "Infinite": 2,
+    "InfiniteTags": 10,
+    "Joined": 8,
+    "Marriage": 5,
+    "Mirror": 20,
+    "MirrorChain": 1,
+    "MirrorFinish": 3,
+    "MirrorPlans": 3,
+    "MirrorPool": 3,
+    "MirrorWide": 1,
+    "MirrorZero": 5,
+    "Model": 2,
+    "Models": 6,
+    "Necessity": 8,
+    "Normalize": 3,
+    "Orbit": 6,
+    "Packing": 2,
+    "Pool": 2,
+    "PoolPlan": 0,
+    "Realize": 5,
+    "Redeem": 1,
+    "Repairs": 3,
+    "Reserve": 4,
+    "Residual": 4,
+    "RightFill": 2,
+    "Routing": 7,
+    "Rules": 6,
+    "Schedule": 3,
+    "Serve": 5,
+    "Single": 6,
+    "Sizes": 19,
+    "Spread": 1,
+    "Strict": 8,
+    "StrictClosure": 5,
+    "StrictCore": 4,
+    "StrictHigh": 2,
+    "StrictInner": 6,
+    "StrictServe": 2,
+    "Structure": 25,
+    "Supply": 6,
+    "T2Cell": 5,
+    "Tags": 8,
+    "Tight": 0,
+    "TightClassification": 1,
+    "Transactions": 3,
+    "Twins": 11,
+    "Uniform": 7,
+    "Vertical": 7,
+    "VerticalBase": 0,
+    "VerticalNeed": 7,
+    "VerticalPairs": 4,
+    "Weave": 10,
+    "Window": 1
+  },
+  "handwritten_total": 645,
+  "new_handwritten": 92,
+  "new_entries": 332,
+  "new_modules": 15,
+  "passed": true
+}
