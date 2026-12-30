@@ -1,0 +1,308 @@
+{
+ "tool": "f59b0c515f65dbf96526279d77fb43152f76bdd77f5fb94f387b75139fafe68c",
+ "lock": "3177e64af4a85a457ad173ccb50c13e1844a94f1fbf651a8941b47ccb9087a0b",
+ "sources": {
+  "R10Core": "72617c2e6fbb4f579acd6e85705becedb59d6507f78c8e1e4e7298f8b3e7d499",
+  "FieldInstance": "8dc4da75d8852838f801c4a9c61360203d1e033a966bac20c0a23fe6f5263343",
+  "SumFive": "4d50b80d0bc774d1ded549d67198bab51cc05f7390cf675f4ba47f764f615dc5",
+  "Joint": "0c5b63467a25fef4d52d531d3d450155602d5d70eace79754c648dd58d467f86",
+  "Obstacle": "462ddfc4c22a4454421bee47332198887bc9106f124d4a1953d9c8f64f48d524",
+  "Repair": "a63b9c4cf762cef5509486a6d15f39bf20b4d3165fbd82bd871f8b2181963187",
+  "Fork": "8ecbb7370de5da34fd205a64c295b20bf0ef5aa40aed5cdfc5ac33f33a80b814",
+  "Certificate": "55d4d648717133078ca717d64a5b8e4631d50d7b45a2869e6eeabc12851d6581",
+  "Local": "38ad57a1f86a4e601826a5d43d52acb95522685147697dd2e6111a809f7e491c",
+  "Improved": "5e47f087902264beb97ef7063b9d756957700754a06c36eea0eead858576e2d5",
+  "AllResults": "2572968aceb36e8ced2d0779dc8e9c761936f3ac9dc647333b5b3044a471ae4f",
+  "Replay": "8d1d4582887d2e47157ee44e6147e11bfdbf200556df50483f8d67e0a95421f2"
+ },
+ "verifier": "b214ec21c793f504472efd2d695dc776b0dade5fcc13dc8b824cd429f781ad67",
+ "objects": {
+  "R10Core": "c4b32ac9f2d257943580aee6b1ad32d1ce8a493519f99cac11a0b9250fe0f927",
+  "FieldInstance": "52a957124551100ef47ebfca37960867aad453435b26ad6d8c58404a9af9f9b1",
+  "SumFive": "2796d516ece5f6d6bf986cb580f7a35b42b6f864f94a185ed36140477276172b",
+  "Joint": "69a2f92830d1c5d36f5d9c59b7b147cadcdafd84cc5c304d284a2d512fd50716",
+  "Obstacle": "89ddd246dd1642d56737b00cbda30774f8631d94c21d044ae0bdc11756a84016",
+  "Repair": "2352793bb2739468d5dfaea275b8a5d1a2b6906f3f0c681259ab44c7afa7afd3",
+  "Fork": "7d9f52e28150d61e54af42375acada8915ccde3b68982fe035a76caeababbdad",
+  "Certificate": "81a7cc9f66a3f53f155e4ec68e572eee4a8e0e62e4bfa001853c82d3437193fc",
+  "Local": "f56a15905ef67bb2cde50c71733b0de3d4a25d4893807ed7397780fed87356cb",
+  "Improved": "ab98e03ac9fe63e5a1c1aa7943619e6745082c7a4721587ffb65d5c8cb7fc39a",
+  "AllResults": "2c365e55775b16558fb3531482978e7480a72ab3350c1507befea41ae202998f"
+ },
+ "calls": [
+  {
+   "tag": "version",
+   "cmd": [
+    "--version"
+   ],
+   "exit": 0,
+   "stdout": "ac45440c370c2409c4fda2e1693aa1f1354989a0bcf1563ee3133bb006806400",
+   "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "seconds": 0.3,
+   "minFreeMiB": 14681
+  },
+  {
+   "tag": "R10Core",
+   "cmd": [
+    "-j1",
+    "-s131072",
+    "-DwarningAsError=true",
+    "-DElab.async=false",
+    "-o",
+    "R10Core.olean",
+    "R10Core.lean"
+   ],
+   "exit": 0,
+   "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "seconds": 24.34,
+   "minFreeMiB": 14558
+  },
+  {
+   "tag": "FieldInstance",
+   "cmd": [
+    "-j1",
+    "-s131072",
+    "-DwarningAsError=true",
+    "-DElab.async=false",
+    "-o",
+    "FieldInstance.olean",
+    "FieldInstance.lean"
+   ],
+   "exit": 0,
+   "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "seconds": 7.52,
+   "minFreeMiB": 15434
+  },
+  {
+   "tag": "SumFive",
+   "cmd": [
+    "-j1",
+    "-s131072",
+    "-DwarningAsError=true",
+    "-DElab.async=false",
+    "-o",
+    "SumFive.olean",
+    "SumFive.lean"
+   ],
+   "exit": 0,
+   "stdout": "7d97387662d79d97ba06e66868ffc28117257b2a72a892d0254cc83745e4b6c7",
+   "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "seconds": 59.81,
+   "minFreeMiB": 9330
+  },
+  {
+   "tag": "Joint",
+   "cmd": [
+    "-j1",
+    "-s131072",
+    "-DwarningAsError=true",
+    "-DElab.async=false",
+    "-o",
+    "Joint.olean",
+    "Joint.lean"
+   ],
+   "exit": 0,
+   "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "seconds": 9.31,
+   "minFreeMiB": 15175
+  },
+  {
+   "tag": "Obstacle",
+   "cmd": [
+    "-j1",
+    "-s131072",
+    "-DwarningAsError=true",
+    "-DElab.async=false",
+    "-o",
+    "Obstacle.olean",
+    "Obstacle.lean"
+   ],
+   "exit": 0,
+   "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "seconds": 17.12,
+   "minFreeMiB": 14803
+  },
+  {
+   "tag": "Repair",
+   "cmd": [
+    "-j1",
+    "-s131072",
+    "-DwarningAsError=true",
+    "-DElab.async=false",
+    "-o",
+    "Repair.olean",
+    "Repair.lean"
+   ],
+   "exit": 0,
+   "stdout": "f44b9c54227241ddf555f2b817859a4c6f944ea09d772325994929c7949ff8dc",
+   "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "seconds": 9.33,
+   "minFreeMiB": 16062
+  },
+  {
+   "tag": "Fork",
+   "cmd": [
+    "-j1",
+    "-s131072",
+    "-DwarningAsError=true",
+    "-DElab.async=false",
+    "-o",
+    "Fork.olean",
+    "Fork.lean"
+   ],
+   "exit": 0,
+   "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "seconds": 9.31,
+   "minFreeMiB": 15101
+  },
+  {
+   "tag": "Certificate",
+   "cmd": [
+    "-j1",
+    "-s131072",
+    "-DwarningAsError=true",
+    "-DElab.async=false",
+    "-o",
+    "Certificate.olean",
+    "Certificate.lean"
+   ],
+   "exit": 0,
+   "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "seconds": 22.53,
+   "minFreeMiB": 14743
+  },
+  {
+   "tag": "Local",
+   "cmd": [
+    "-j1",
+    "-s131072",
+    "-DwarningAsError=true",
+    "-DElab.async=false",
+    "-o",
+    "Local.olean",
+    "Local.lean"
+   ],
+   "exit": 0,
+   "stdout": "90f7da84de03b61984c5b0fa22cafbe76b1d6fc94c15c6690c9672b192f86185",
+   "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "seconds": 12.33,
+   "minFreeMiB": 16156
+  },
+  {
+   "tag": "Improved",
+   "cmd": [
+    "-j1",
+    "-s131072",
+    "-DwarningAsError=true",
+    "-DElab.async=false",
+    "-o",
+    "Improved.olean",
+    "Improved.lean"
+   ],
+   "exit": 0,
+   "stdout": "8b44f30395d374a2bdd8c9530980fb8f9b14355b3b90d8afb86cac329a464d49",
+   "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "seconds": 55.89,
+   "minFreeMiB": 9675
+  },
+  {
+   "tag": "AllResults",
+   "cmd": [
+    "-j1",
+    "-s131072",
+    "-DwarningAsError=true",
+    "-DElab.async=false",
+    "-o",
+    "AllResults.olean",
+    "AllResults.lean"
+   ],
+   "exit": 0,
+   "stdout": "89feb5dde0add75db924b455139a81ee1f07b958419998fbeec03fa53795593b",
+   "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "seconds": 14.12,
+   "minFreeMiB": 8808
+  },
+  {
+   "tag": "Audit",
+   "cmd": [
+    "-j1",
+    "-s131072",
+    "-DwarningAsError=true",
+    "-DElab.async=false",
+    "Audit.lean"
+   ],
+   "exit": 0,
+   "stdout": "48780725fab402020e4582913bbd6c7efa1f0b8553499eb52df983588dc8a3d4",
+   "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "seconds": 9.94,
+   "minFreeMiB": 8634
+  },
+  {
+   "tag": "Replay",
+   "cmd": [
+    "-j1",
+    "-s131072",
+    "-DwarningAsError=true",
+    "-DElab.async=false",
+    "--run",
+    "Replay.lean"
+   ],
+   "exit": 0,
+   "stdout": "9369340f5288060d08bfd145d04f2b8661f4e1877ca9d9663fcf9f0675efbdbd",
+   "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "seconds": 143.06,
+   "minFreeMiB": 4279
+  }
+ ],
+ "version": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+ "external": "61b2f722f915c6d60fd0c84da836bf43da753b745b8674dbde2a9bf33c44abee",
+ "nBase": 2765,
+ "passed": true,
+ "modules": {
+  "R10Core": 166,
+  "FieldInstance": 17,
+  "SumFive": 65,
+  "Joint": 9,
+  "Obstacle": 30,
+  "Repair": 6,
+  "Fork": 32,
+  "Certificate": 415,
+  "Local": 25,
+  "Improved": 65,
+  "AllResults": 17
+ },
+ "declarations": 847,
+ "theorems": 318,
+ "axioms": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "probes": [
+  "Joint.shortest",
+  "Joint.transfer",
+  "Joint.join",
+  "Joint.charge",
+  "Joint.three",
+  "Repair.checkSound",
+  "Repair.accepted",
+  "Repair.incidences",
+  "Repair.local_iff",
+  "Repair.altNe",
+  "Repair.sharp",
+  "Repair.duplicates",
+  "Repair.distance",
+  "Repair.localAnswer",
+  "Repair.lower",
+  "Repair.fixed",
+  "Repair.six",
+  "Improved.achieved",
+  "SumFive.achieved"
+ ]
+}

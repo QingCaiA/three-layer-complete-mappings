@@ -1,0 +1,102 @@
+Joint.shortest {W R : Type} [DecidableEq R] [DecidableEq W] (w : Finset W) (use : W → Finset R) :
+  (∃ t, Joint.Represents w t use ∧ t.card = (Joint.minima (Finset.image use w)).card) ∧
+    ∀ (t : Finset W), Joint.Represents w t use → (Joint.minima (Finset.image use w)).card ≤ t.card
+'Joint.shortest' depends on axioms: [propext, Classical.choice, Quot.sound]
+Joint.transfer {W R : Type} [DecidableEq R] {w t : Finset W} {use : W → Finset R} :
+  Joint.Represents w t use ↔ t ⊆ w ∧ Joint.minima (Finset.image use w) ⊆ Finset.image use t
+'Joint.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+Joint.join {W R : Type} [DecidableEq R] {w t u v : Finset W} {use : W → Finset R} (h : Joint.Represents w t use)
+  (k : Joint.Represents u v use) (ban : Finset R) :
+  (∃ x ∈ w, ∃ y ∈ u, Disjoint (use x) (use y) ∧ Disjoint (use x ∪ use y) ban) ↔
+    ∃ x ∈ t, ∃ y ∈ v, Disjoint (use x) (use y) ∧ Disjoint (use x ∪ use y) ban
+'Joint.join' depends on axioms: [propext, Quot.sound]
+Joint.charge {R I J : Type} [Fintype I] [Fintype J] (E : Finset R) (own : J → I → R)
+  (inj : ∀ (j : J), Function.Injective (own j)) (hit : ∀ (i : I), ∃ j, own j i ∈ E) :
+  Fintype.card I ≤ Fintype.card J * E.card
+'Joint.charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+Joint.three {R I : Type} [Fintype I] (E : Finset R) (x y z : I → R) (a : Function.Injective x)
+  (b : Function.Injective y) (c : Function.Injective z) (hit : ∀ (i : I), x i ∈ E ∨ y i ∈ E ∨ z i ∈ E) :
+  Fintype.card I ≤ 3 * E.card
+'Joint.three' depends on axioms: [propext, Classical.choice, Quot.sound]
+Repair.checkSound (menu : ℕ → List Repair.Triple) (a b : ℕ → Repair.Triple) (S : Repair.Triple → Prop)
+  (provide : ∀ (j : ℕ), ∃ r ∈ menu j, S r) (separate : ∀ (r t : Repair.Triple), S r → S t → Repair.ok r t = true)
+  (tree : Repair.Fork) (seen : List Repair.Triple) (good : ∀ t ∈ seen, S t)
+  (pass : Repair.check menu a b tree seen = true) : (∀ (i : Fin 56), S (a ↑i)) ∨ ∀ (i : Fin 56), S (b ↑i)
+'Repair.checkSound' depends on axioms: [propext, Quot.sound]
+Repair.accepted : Repair.check Repair.menu (Repair.copy SumFive.f) (Repair.copy Repair.alt) Repair.tree [] = true
+'Repair.accepted' depends on axioms: [propext, Classical.choice, Quot.sound]
+Repair.incidences (i j : Fin 56) : Repair.seenTest ↑i ↑j = true
+'Repair.incidences' depends on axioms: [propext, Quot.sound]
+Repair.local_iff (F : SumFive.M → SumFive.M) :
+  (Repair.lock F ∧ Function.Bijective F ∧ Function.Bijective fun x => x * F x) ↔ F = SumFive.f ∨ F = Repair.alt
+'Repair.local_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Repair.altNe : Repair.alt ≠ SumFive.f
+'Repair.altNe' depends on axioms: [propext, Quot.sound]
+Repair.sharp (F : SumFive.M → SumFive.M) (h : Repair.lock F) (a : Function.Bijective F)
+  (b : Function.Bijective fun x => x * F x) : (Finset.image (fun x => x + F x) Finset.univ).card ≤ 597
+'Repair.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+Repair.duplicates (x : SumFive.M) : x ∈ Repair.inside ↔ ∃ y, y ≠ x ∧ y + SumFive.f y = x + SumFive.f x
+'Repair.duplicates' depends on axioms: [propext, Classical.choice, Quot.sound]
+Repair.distance (F : SumFive.M → SumFive.M) (a : Function.Bijective F) (b : Function.Bijective fun x => x * F x)
+  (c : Function.Bijective fun x => x + F x) : 34 ≤ (Repair.changed F).card
+'Repair.distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+Repair.localAnswer :
+  (∀ (F : SumFive.M → SumFive.M),
+      (Repair.lock F ∧ Function.Bijective F ∧ Function.Bijective fun x => x * F x) ↔ F = SumFive.f ∨ F = Repair.alt) ∧
+    Repair.alt ≠ SumFive.f ∧
+      (Finset.image (fun X => X + SumFive.f X) Finset.univ).card = 597 ∧
+        ∀ (F : SumFive.M → SumFive.M),
+          Repair.lock F →
+            Function.Bijective F →
+              (Function.Bijective fun x => x * F x) → (Finset.image (fun x => x + F x) Finset.univ).card ≤ 597
+'Repair.localAnswer' depends on axioms: [propext, Classical.choice, Quot.sound]
+Repair.lower (F : Matrix (Fin 2) (Fin 2) (ZMod 5) → Matrix (Fin 2) (Fin 2) (ZMod 5)) (a : Function.Bijective F)
+  (b : Function.Bijective fun x => x * F x) (c : Function.Bijective fun x => x + F x) :
+  Repair.inside.card = 56 ∧ 6 ≤ {x | x ∉ Repair.inside ∧ F x ≠ SumFive.f x}.card
+'Repair.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+Repair.fixed {F : SumFive.M → SumFive.M} (a : Function.Injective F) (b : Function.Injective fun x => x * F x)
+  (h : ∀ x ∉ Repair.inside, F x = SumFive.f x) (i : Fin 16) (x : SumFive.M) : x + F x ≠ Repair.wanted i
+'Repair.fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+Repair.six {F : SumFive.M → SumFive.M} (a : Function.Injective F) (b : Function.Injective fun x => x * F x)
+  (h : ∀ (i : Fin 16), ∃ x, x + F x = Repair.wanted i) : 6 ≤ (Repair.outside F).card
+'Repair.six' depends on axioms: [propext, Classical.choice, Quot.sound]
+Improved.achieved :
+  ∃ F,
+    Function.Bijective F ∧
+      (Function.Bijective fun X => X * F X) ∧
+        (∀ (X : Matrix (Fin 2) (Fin 2) (ZMod 5)), (F (F X).adjugate).adjugate = X) ∧
+          (Finset.image (fun X => X + F X) Finset.univ).card = 617
+'Improved.achieved' depends on axioms: [propext, Classical.choice, Quot.sound]
+SumFive.achieved :
+  ∃ F,
+    Function.Bijective F ∧
+      (Function.Bijective fun X => X * F X) ∧
+        (∀ (X : Matrix (Fin 2) (Fin 2) (ZMod 5)), (F (F X).adjugate).adjugate = X) ∧
+          (Finset.image (fun X => X + F X) Finset.univ).card = 597
+'SumFive.achieved' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Repair.inside : Finset SumFive.M :=
+Finset.image Repair.oldRow Finset.univ
+def Repair.oldRow : Fin 56 → SumFive.M :=
+fun i => SumFive.mat (Repair.row ↑i)
+def Repair.wanted : Fin 16 → SumFive.M :=
+fun i => SumFive.mat (Repair.value ↑i)
+def Repair.outside : (SumFive.M → SumFive.M) → Finset SumFive.M :=
+fun F => {X | X ∉ Repair.inside ∧ F X ≠ SumFive.f X}
+def Repair.lock : (SumFive.M → SumFive.M) → Prop :=
+fun F => ∀ x ∉ Repair.inside, F x = SumFive.f x
+def Repair.changed : (SumFive.M → SumFive.M) → Finset SumFive.M :=
+fun F => {x | F x ≠ SumFive.f x}
+def Repair.ok : Repair.Triple → Repair.Triple → Bool :=
+fun x y => x == y || x.1 != y.1 && x.2.1 != y.2.1 && x.2.2 != y.2.2
+def Repair.check : (ℕ → List Repair.Triple) →
+  (ℕ → Repair.Triple) → (ℕ → Repair.Triple) → Repair.Fork → List Repair.Triple → Bool :=
+fun menu a b =>
+  Repair.Fork.rec (motive := fun x => List Repair.Triple → Bool)
+    (fun seen => Repair.supports seen a || Repair.supports seen b) fun j x ih seen =>
+    (menu j).all fun r => if seen.all (Repair.ok r) = true then ih r (r :: seen) else true
+def Joint.minima : {R : Type} → [inst : DecidableEq R] → Finset (Finset R) → Finset (Finset R) :=
+fun {R} [DecidableEq R] s => {x ∈ s | ∀ y ∈ s, y ⊆ x → x ⊆ y}
+def Joint.Represents : {W R : Type} → Finset W → Finset W → (W → Finset R) → Prop :=
+fun {W R} w t use => t ⊆ w ∧ ∀ (ban : Finset R), Joint.Answers w use ban → Joint.Answers t use ban
+def Improved.f : Improved.M → Improved.M :=
+fun X => Improved.mat (Improved.ft (Improved.en X))

@@ -1,0 +1,701 @@
+module	line	name	axioms
+Common	25	_private.Common.0.Layers.codeLt	Quot.sound, propext
+Common	31	Layers.codeInjective	Quot.sound, propext
+Green	19	Layers.gradedMin	
+Green	32	Layers.unitsOfRegular	Quot.sound, propext
+Green	55	Layers.idealIff	Quot.sound, propext
+Green	69	Layers.jLeIff	Quot.sound, propext
+Green	74	Layers.jIff	Quot.sound, propext
+Green	85	Layers.idealsAgree	Quot.sound, propext
+Green	96	Layers.sameCellsOfEqual	
+Green	100	Layers.cellsSymm	
+Green	113	Layers.factorEq	Quot.sound, Classical.choice, propext
+Green	133	Layers.factorsAgree	Quot.sound, Classical.choice, propext
+Green	150	Layers.rightTrans	
+Green	158	Layers.leftTrans	
+Green	166	Layers.rightLocal	Quot.sound, propext
+Green	179	Layers.leftLocal	Quot.sound, propext
+Green	192	Layers.rightRank	propext
+Green	198	Layers.leftRank	propext
+Green	204	Layers.rIff	Quot.sound, propext
+Green	218	Layers.lIff	Quot.sound, propext
+Green	232	Layers.rTransfer	Quot.sound, propext
+Green	240	Layers.lTransfer	Quot.sound, propext
+Green	248	Layers.greenAgree	Quot.sound, propext
+Grid	27	Grid.countablyInfinite	Quot.sound, Classical.choice, propext
+Grid	66	Grid.assoc	Quot.sound, Classical.choice, propext
+Grid	76	Grid.connection	Quot.sound, Classical.choice, propext
+Grid	80	Grid.regular	Quot.sound, Classical.choice, propext
+Grid	90	Grid.nonInverse	Quot.sound, Classical.choice, propext
+Grid	93	Grid.graded	Quot.sound, Classical.choice, propext
+Grid	113	Grid.sameLevel	Quot.sound, Classical.choice, propext
+Capacity	21	Grid.finiteBound	Quot.sound, propext
+Capacity	34	Grid.swapBij	Quot.sound, Classical.choice, propext
+Capacity	40	Grid.finiteSlots	Quot.sound, Classical.choice, propext
+Capacity	70	Grid.narrow	Quot.sound, Classical.choice, propext
+Capacity	104	Grid.preimage	Quot.sound, Classical.choice, propext
+Capacity	109	Grid.forcedBottom	Quot.sound, Classical.choice, propext
+Capacity	117	Grid.slice	Quot.sound, Classical.choice, propext
+Capacity	156	Grid.necessary	Quot.sound, Classical.choice, propext
+CapacityCount	17	Grid.extendPrefix	Quot.sound, Classical.choice, propext
+CapacityCount	44	Grid.capacityIff	Quot.sound, Classical.choice, propext
+CapacityCount	69	Grid.crossSupport	
+CapacityCount	72	Grid.crossNarrow	Quot.sound, propext
+CapacityCount	78	Grid.crossDeep	
+CapacityCount	85	Grid.shiftMiss	Quot.sound, propext
+CapacityCount	93	Grid.sizeBound	Quot.sound, Classical.choice, propext
+CapacityCount	112	Grid.threshold	Quot.sound, Classical.choice, propext
+CapacityCount	123	Grid.crossId	Quot.sound, Classical.choice, propext
+CapacityCount	126	Grid.crossZero	Quot.sound, Classical.choice, propext
+CapacityCount	138	Grid.crossSucc	Quot.sound, Classical.choice, propext
+CapacityCount	141	Grid.crossTwo	Quot.sound, Classical.choice, propext
+Routing	29	Route.insertGood	Quot.sound, Classical.choice, propext
+Routing	61	Route.fillRow	Quot.sound, Classical.choice, propext
+Routing	74	Route.fillCol	Quot.sound, Classical.choice, propext
+Routing	90	Route.decodeCode	Quot.sound, Classical.choice, propext
+Routing	99	Route.extendBoth	Quot.sound, Classical.choice, propext
+Routing	107	Route.history	Quot.sound, Classical.choice, propext
+Routing	132	Route.infiniteRoute	Quot.sound, Classical.choice, propext
+Spread	11	Grid.spread	Quot.sound, Classical.choice, propext
+Assembly	20	Grid.increasing	
+Assembly	29	Grid.pick	Classical.choice
+Assembly	38	Grid.makePlan	Quot.sound, Classical.choice, propext
+Assembly	61	Grid.requestInj	Quot.sound, Classical.choice, propext
+Assembly	87	Grid.spareTop	Quot.sound, Classical.choice, propext
+Assembly	94	Grid.spareBot	Quot.sound, Classical.choice, propext
+Assembly	101	Grid.leftBij	Quot.sound, Classical.choice, propext
+Assembly	143	Grid.rightBij	propext
+Assembly	158	Grid.assemble	Quot.sound, Classical.choice
+Assembly	176	Grid.sufficient	Quot.sound, Classical.choice, propext
+Assembly	203	Grid.criterion	Quot.sound, Classical.choice, propext
+VerticalPairs	11	Grid.cofinalImage	Quot.sound, Classical.choice, propext
+VerticalPairs	26	Grid.labelBound	Quot.sound, Classical.choice, propext
+VerticalPairs	53	Grid.middleChoices	Quot.sound, Classical.choice, propext
+VerticalPairs	85	Grid.makePairs	Quot.sound, Classical.choice, propext
+VerticalNeed	15	Grid.boundOmissions	Quot.sound, Classical.choice, propext
+VerticalNeed	25	Grid.imageBound	Quot.sound, Classical.choice, propext
+VerticalNeed	43	Grid.middleRight	Quot.sound, Classical.choice, propext
+VerticalNeed	87	Grid.escapeBoth	Quot.sound, Classical.choice, propext
+VerticalNeed	103	Grid.transposeNarrow	
+VerticalNeed	111	Grid.fewGaps	Quot.sound, Classical.choice, propext
+VerticalNeed	123	Grid.verticalNecessary	Quot.sound, Classical.choice, propext
+Vertical	29	Grid.Vert.avoid	Quot.sound, Classical.choice, propext
+Vertical	53	Grid.Vert.emptyValid	Quot.sound, Classical.choice, propext
+Vertical	65	Grid.Vert.addGap	Quot.sound, Classical.choice, propext
+Vertical	99	Grid.Vert.addColumn	Quot.sound, Classical.choice, propext
+Vertical	132	Grid.Vert.extendPair	Quot.sound, Classical.choice, propext
+Vertical	141	Grid.Vert.stages	Quot.sound, Classical.choice, propext
+Vertical	160	Grid.verticalRoute	Quot.sound, Classical.choice, propext
+RightFill	8	Grid.fillOdds	Quot.sound, Classical.choice, propext
+RightFill	50	Grid.rightFill	Quot.sound, Classical.choice, propext
+Classification	11	Grid.verticalSufficient	Quot.sound, Classical.choice, propext
+Classification	36	Grid.classification	Quot.sound, Classical.choice, propext
+Classification	58	Grid.homIff	
+Classification	70	Grid.fixedOmits	propext
+Classification	73	Grid.horizontalThreshold	Quot.sound, Classical.choice, propext
+Classification	86	Grid.dualSupport	
+Classification	89	Grid.tailKey	Quot.sound, propext
+Classification	102	Grid.dualNoFit	Quot.sound, propext
+Classification	112	Grid.verticalThreshold	Quot.sound, Classical.choice, propext
+Model	26	Lift.tagInj	
+Model	29	Lift.tagLt	
+Structure	18	Lift.makeLines	Quot.sound, propext
+Structure	83	Lift.homIff	
+Structure	105	_private.Structure.0.Lift.projectIf	propext
+Structure	110	Lift.connectionIff	Quot.sound, Classical.choice, propext
+Structure	133	Lift.sameLevel	Quot.sound, Classical.choice, propext
+Structure	138	Lift.nonInverse	Quot.sound, Classical.choice, propext
+Structure	152	_private.Structure.0.Lift.cancelTail	
+Structure	156	Lift.compatIff	Quot.sound
+Structure	181	Lift.admitsIff	Quot.sound
+Structure	188	Lift.flatIff	
+Structure	204	Lift.flatOfSingleton	
+Structure	211	Lift.crossCompat	Quot.sound
+Structure	217	Lift.dualCompat	Quot.sound
+Structure	223	_private.Structure.0.Lift.opIfLeft	Quot.sound, Classical.choice, propext
+Structure	228	_private.Structure.0.Lift.opIfRight	Quot.sound, Classical.choice, propext
+Structure	233	Lift.assoc	Quot.sound, Classical.choice, propext
+Structure	244	Lift.assocIff	Quot.sound, Classical.choice, propext
+Structure	260	_private.Structure.0.Lift.solveR	
+Structure	263	_private.Structure.0.Lift.solveL	
+Structure	266	Lift.regular	Quot.sound, Classical.choice, propext
+Structure	279	Lift.regularIff	Quot.sound, Classical.choice, propext
+Structure	300	Lift.graded	Quot.sound, Classical.choice, propext
+Structure	326	Lift.coordinates	Quot.sound, Classical.choice, propext
+Structure	360	Lift.midIdempotentIff	Quot.sound, Classical.choice, propext
+Structure	379	Lift.localGroup	Quot.sound, Classical.choice, propext
+Cancel	14	Lift.Count.enumerate	Quot.sound, Classical.choice, propext
+Cancel	23	Lift.Count.realize	Quot.sound, Classical.choice, propext
+Cancel	42	Lift.Count.taggedLength	Quot.sound, propext
+Cancel	48	Lift.Count.taggedMem	Quot.sound, propext
+Cancel	53	Lift.Count.taggedNodup	Quot.sound, propext
+Cancel	69	Lift.Count.measure	Quot.sound, Classical.choice, propext
+Cancel	101	Lift.Count.cancel	Quot.sound, Classical.choice, propext
+Cancel	127	Lift.Count.boundTags	Quot.sound, Classical.choice, propext
+Cancel	137	Lift.Count.boundBox	Quot.sound, Classical.choice, propext
+Orbit	25	Bi.reaches	
+Orbit	29	Bi.codeBig	Quot.sound, Classical.choice, propext
+Orbit	43	Bi.fixedAbundant	Quot.sound, Classical.choice, propext
+Orbit	57	Bi.selfReach	Quot.sound, Classical.choice, propext
+Orbit	62	Bi.manyOfHit	Quot.sound, Classical.choice, propext
+Orbit	72	Bi.composeReach	Quot.sound, Classical.choice, propext
+Bounds	7	Bi.uniformBound	Quot.sound, Classical.choice, propext
+Bounds	19	Bi.boundedMiss	Quot.sound, Classical.choice, propext
+Marriage	13	Bi.ontoFinite	Quot.sound, Classical.choice, propext
+Marriage	39	Bi.permCore	Quot.sound, Classical.choice, propext
+Marriage	87	Bi.Hall.insertEdge	
+Marriage	118	Bi.Hall.grow	Quot.sound, Classical.choice, propext
+Marriage	179	Bi.marriage	Quot.sound, Classical.choice, propext
+Completion	28	Lift.encInj	Quot.sound, Classical.choice, propext
+Completion	34	Lift.denumerable	Quot.sound, Classical.choice, propext
+Completion	37	Lift.backfill	Quot.sound, Classical.choice, propext
+Completion	82	Lift.fillLeft	Quot.sound, Classical.choice, propext
+Completion	159	Lift.fillRight	Quot.sound, Classical.choice, propext
+Completion	216	Lift.complete	Quot.sound, Classical.choice, propext
+Supply	12	Bi.allocate	Quot.sound, Classical.choice, propext
+Supply	43	Bi.tnInj	Quot.sound, propext
+Supply	53	_private.Supply.0.Bi.enumerateRows	Quot.sound, Classical.choice, propext
+Supply	73	Bi.useTopInj	propext
+Supply	79	_private.Supply.0.Bi.completeLeft	Quot.sound, Classical.choice, propext
+Supply	160	Bi.finish	Quot.sound, Classical.choice, propext
+Core	15	Bi.coreBound	Quot.sound, Classical.choice, propext
+Core	41	Bi.stays	Quot.sound, Classical.choice, propext
+Core	56	Bi.reduceHall	Quot.sound, Classical.choice, propext
+Core	69	Bi.layout	Quot.sound, Classical.choice, propext
+Core	97	Bi.stabilize	Quot.sound, Classical.choice, propext
+Necessity	20	Lift.Count.viaGap	Quot.sound, Classical.choice, propext
+Necessity	25	Lift.Count.viaRight	Quot.sound, Classical.choice, propext
+Necessity	31	Lift.Count.noFall	Quot.sound, Classical.choice, propext
+Necessity	42	Lift.Count.prefixes	Quot.sound, Classical.choice, propext
+Necessity	59	Lift.Count.horizontal	Quot.sound, Classical.choice, propext
+Necessity	98	Lift.Count.extraCell	Quot.sound, Classical.choice, propext
+Necessity	125	Lift.Count.vertical	Quot.sound, Classical.choice, propext
+Necessity	174	Lift.necessary	Quot.sound, Classical.choice, propext
+Horizontal	12	Lift.Hori.undo	
+Horizontal	15	Lift.Hori.reverseUndo	
+Horizontal	18	Lift.Hori.preimages	Quot.sound, Classical.choice, propext
+Horizontal	34	Lift.horizontalPairs	Quot.sound, Classical.choice, propext
+Horizontal	118	Lift.horizontalCountable	Quot.sound, Classical.choice, propext
+Horizontal	124	Lift.horizontal	Quot.sound, Classical.choice, propext
+Tags	45	Lift.Tags.putGood	Quot.sound, Classical.choice, propext
+Tags	87	Lift.Tags.emptyValid	Quot.sound, Classical.choice, propext
+Tags	100	Lift.Tags.addGap	Quot.sound, Classical.choice, propext
+Tags	135	Lift.Tags.addColumn	Quot.sound, Classical.choice, propext
+Tags	167	Lift.Tags.extendPair	Quot.sound, Classical.choice, propext
+Tags	177	Lift.Tags.stages	Quot.sound, Classical.choice, propext
+Tags	209	Lift.tagRouteCountable	Quot.sound, Classical.choice, propext
+Tags	243	Lift.tagRoute	Quot.sound, Classical.choice, propext
+FinishTags	15	Lift.Tags.boundRows	Quot.sound, Classical.choice, propext
+FinishTags	47	Lift.Tags.choices	Quot.sound, Classical.choice, propext
+FinishTags	89	Lift.verticalPairs	Quot.sound, Classical.choice, propext
+FinishTags	135	Lift.vertical	Quot.sound, Classical.choice, propext
+InfiniteTags	32	Lift.Infinite.putSafe	Quot.sound, Classical.choice, propext
+InfiniteTags	67	Lift.Infinite.empty	
+InfiniteTags	78	Lift.Infinite.freshPair	Quot.sound, Classical.choice, propext
+InfiniteTags	107	Lift.Infinite.fillOutput	Quot.sound, Classical.choice, propext
+InfiniteTags	122	Lift.Infinite.fillRight	Quot.sound, Classical.choice, propext
+InfiniteTags	134	Lift.Infinite.fillLeft	Quot.sound, Classical.choice, propext
+InfiniteTags	152	Lift.Infinite.extendTriple	Quot.sound, Classical.choice, propext
+InfiniteTags	160	Lift.Infinite.stages	Quot.sound, Classical.choice, propext
+InfiniteTags	193	Lift.infiniteTriple	Quot.sound, Classical.choice, propext
+InfiniteTags	229	Lift.infiniteTags	Quot.sound, Classical.choice, propext
+Infinite	20	Lift.extendBij	propext
+Infinite	37	Lift.unlimited	Quot.sound, Classical.choice, propext
+Criterion	14	Lift.classification	Quot.sound, Classical.choice, propext
+Criterion	25	Lift.finiteReduction	Quot.sound, Classical.choice, propext
+Criterion	29	Lift.unrestricted	Quot.sound, Classical.choice, propext
+Criterion	40	Lift.thresholds	Quot.sound, Classical.choice, propext
+Criterion	54	Lift.sameGrid	Quot.sound, Classical.choice, propext
+Criterion	64	Lift.sharpTwins	Quot.sound, Classical.choice, propext
+Criterion	71	Lift.dualTwins	Quot.sound, Classical.choice, propext
+Criterion	78	Lift.imageBand	Quot.sound, Classical.choice, propext
+Criterion	89	Lift.classesInfinite	Quot.sound, Classical.choice, propext
+Weave	33	Bi.Weave.lm	
+Weave	37	Bi.Weave.ltTop	propext
+Weave	41	Bi.Weave.fresh	
+Weave	47	Bi.Weave.insert	Quot.sound, Classical.choice, propext
+Weave	76	Bi.Weave.oldL	
+Weave	81	Bi.Weave.oldR	
+Weave	86	Bi.Weave.pending	
+Weave	89	Bi.Weave.grows	
+Weave	90	Bi.Weave.added	
+Weave	96	Bi.Weave.done	
+MirrorFinish	19	Bi.topShift	Quot.sound, Classical.choice, propext
+MirrorFinish	60	_private.MirrorFinish.0.Bi.fillSide	Quot.sound, Classical.choice, propext
+MirrorFinish	110	Bi.tightFinish	Quot.sound, Classical.choice, propext
+Duality	18	Compact.Transpose.pairing	Quot.sound, Classical.choice, propext
+Duality	33	Compact.Transpose.atZero	
+Duality	46	Compact.Transpose.supports	
+Duality	48	Compact.Transpose.linked	
+Duality	51	Compact.Transpose.omitted	
+Duality	59	Compact.Transpose.missed	
+Duality	69	Compact.Transpose.extra	Quot.sound, propext
+Duality	76	Compact.Transpose.plus	Quot.sound, propext
+Duality	85	Compact.Transpose.invOf	
+Duality	88	Compact.Transpose.invInv	
+Duality	90	Compact.Transpose.invMul	
+Duality	94	Compact.Transpose.invTriple	
+Duality	103	Compact.Transpose.compatible	
+Duality	115	Compact.Transpose.twice	propext
+Duality	124	Compact.Transpose.exchanges	Quot.sound, Classical.choice, propext
+Duality	147	Compact.Transpose.mapTight	Classical.choice, propext
+Duality	183	Compact.Transpose.duality	Quot.sound, Classical.choice, propext
+Mirror	12	Bi.Mirror.inverseCM	Classical.choice
+Mirror	33	Bi.Mirror.oppositeCM	Classical.choice
+Mirror	37	Bi.Mirror.transport	Classical.choice
+Mirror	59	Bi.Mirror.antiIff	Classical.choice
+Mirror	72	Bi.Mirror.swapSwap	propext
+Mirror	75	Bi.Mirror.swapMul	
+Mirror	79	Bi.Mirror.wide	
+Mirror	82	Bi.Mirror.deep	
+Mirror	84	Bi.Mirror.rich	
+Mirror	98	Bi.Mirror.law	
+Mirror	114	Bi.Mirror.twiceAct	Quot.sound, propext
+Mirror	118	Bi.Mirror.laws	Quot.sound, propext
+Mirror	125	Bi.Mirror.hit	Quot.sound, Classical.choice, propext
+Mirror	139	Bi.Mirror.miss	propext
+Mirror	148	Bi.Mirror.gaps	Quot.sound, propext
+Mirror	151	Bi.Mirror.hits	Quot.sound, Classical.choice, propext
+Mirror	156	Bi.Mirror.swapBound	Quot.sound, Classical.choice, propext
+Mirror	166	Bi.Mirror.swapLarge	Quot.sound, Classical.choice, propext
+Mirror	177	Bi.Mirror.reach	Quot.sound, Classical.choice, propext
+Mirror	185	Bi.Mirror.hall	Quot.sound, Classical.choice, propext
+MirrorPool	18	Bi.fixedRight	Quot.sound, Classical.choice, propext
+MirrorPool	32	_private.MirrorPool.0.Bi.suffixLarge	Quot.sound, propext
+MirrorPool	40	Bi.stock	Quot.sound, Classical.choice, propext
+StrictHigh	21	Bi.Weave.keepHigh	
+StrictHigh	47	Bi.Weave.highFresh	propext
+Demand	20	Bi.Demand.shortTop	Quot.sound, Classical.choice, propext
+Demand	36	Bi.Demand.finiteRare	Quot.sound, Classical.choice, propext
+Demand	64	Bi.demand	Quot.sound, Classical.choice, propext
+Demand	131	Bi.hallNecessary	Quot.sound, Classical.choice, propext
+Strict	17	Bi.strictMatch	Quot.sound, Classical.choice, propext
+Strict	31	Bi.strictHall	
+Strict	36	Bi.reserveOne	Quot.sound, Classical.choice, propext
+Strict	51	Bi.fewR	Quot.sound, Classical.choice, propext
+Strict	60	Bi.fewGaps	Quot.sound, Classical.choice, propext
+Strict	71	Bi.freshDeep	Quot.sound, Classical.choice, propext
+Strict	118	Bi.strictDemand	Quot.sound, Classical.choice, propext
+Strict	200	Bi.strictNecessary	Quot.sound, Classical.choice, propext
+Exchange	9	Bi.exchanges	Quot.sound, Classical.choice, propext
+Exchange	47	Bi.weights	Quot.sound, Classical.choice, propext
+Exchange	87	Bi.rewire	Quot.sound, Classical.choice, propext
+Exchange	148	Bi.wideDesign	Quot.sound, Classical.choice, propext
+Realize	9	_private.Realize.0.Bi.undo	
+Realize	12	_private.Realize.0.Bi.reverseUndo	
+Realize	17	_private.Realize.0.Bi.arrange	Quot.sound, Classical.choice, propext
+Realize	52	Bi.realizeCountable	Quot.sound, Classical.choice, propext
+Realize	130	Bi.realize	Quot.sound, Classical.choice, propext
+Single	16	Bi.Single.atTop	Quot.sound, Classical.choice, propext
+Single	26	Bi.Single.full	Quot.sound, Classical.choice, propext
+Single	40	Bi.Single.tail	Quot.sound, Classical.choice, propext
+Single	58	Bi.Single.force	Quot.sound, Classical.choice, propext
+Single	122	Bi.Single.swaps	Quot.sound, Classical.choice, propext
+Single	154	Bi.simplifyHall	Quot.sound, Classical.choice, propext
+Block	21	Bi.Block.cannotAdd	Quot.sound, Classical.choice, propext
+Block	42	Bi.Block.escape	Quot.sound, Classical.choice, propext
+Block	93	Bi.Block.load	Quot.sound, Classical.choice, propext
+Block	160	Bi.suffixCapacity	Quot.sound, Classical.choice, propext
+Block	178	Bi.obstruction	Quot.sound, Classical.choice, propext
+Block	204	Bi.blocked	Quot.sound, Classical.choice, propext
+Dual	30	Bi.Dual.uniform	
+Dual	33	Bi.Dual.law	
+Dual	42	Bi.Dual.dualHall	Quot.sound, Classical.choice, propext
+Dual	65	Bi.Dual.tail	Quot.sound, Classical.choice, propext
+Dual	79	Bi.simplifyRight	Quot.sound, Classical.choice, propext
+Dual	86	Bi.rightPerm	Quot.sound, Classical.choice, propext
+Dual	97	Bi.rightNeed	Quot.sound, Classical.choice, propext
+Pool	8	Bi.pool	Quot.sound, Classical.choice, propext
+Pool	47	Bi.fillPool	Quot.sound, Classical.choice, propext
+Distribute	9	Bi.distribute	Quot.sound, Classical.choice, propext
+Serve	9	_private.Serve.0.Bi.fillServe	Quot.sound, Classical.choice, propext
+Serve	30	_private.Serve.0.Bi.fixRow	Quot.sound, Classical.choice, propext
+Serve	49	Bi.sameMultiplier	
+Serve	65	_private.Serve.0.Bi.cancelR	
+Serve	75	Bi.serve	Quot.sound, Classical.choice, propext
+Algebra	10	_private.Algebra.0.Bi.ifLeft	Quot.sound, Classical.choice, propext
+Algebra	15	_private.Algebra.0.Bi.ifRight	Quot.sound, Classical.choice, propext
+Algebra	21	_private.Algebra.0.Bi.tripleIff	propext
+Algebra	27	_private.Algebra.0.Bi.collapse	propext
+Algebra	31	_private.Algebra.0.Bi.topBase	Quot.sound, Classical.choice, propext
+Algebra	34	_private.Algebra.0.Bi.baseTop	Quot.sound, Classical.choice, propext
+Algebra	37	_private.Algebra.0.Bi.midBase	Quot.sound, Classical.choice, propext
+Algebra	40	_private.Algebra.0.Bi.baseMid	Quot.sound, Classical.choice, propext
+Algebra	43	_private.Algebra.0.Bi.topLeftIff	Quot.sound, Classical.choice, propext
+Algebra	51	_private.Algebra.0.Bi.topRightIff	Quot.sound, Classical.choice, propext
+Algebra	59	_private.Algebra.0.Bi.linkedIff	Quot.sound, Classical.choice, propext
+Algebra	67	Bi.assoc	Quot.sound, Classical.choice, propext
+Algebra	83	Bi.assocIff	Quot.sound, Classical.choice, propext
+Algebra	104	Bi.nonzeroIff	
+Algebra	114	Bi.everywhere	
+Algebra	122	Bi.zeroIff	
+Algebra	133	Bi.zeroAll	
+Algebra	142	Bi.nonInverse	Quot.sound, Classical.choice, propext
+Algebra	146	Bi.sameLevel	Quot.sound, Classical.choice, propext
+Algebra	150	_private.Algebra.0.Bi.solveM	
+Algebra	153	Bi.regular	Quot.sound, Classical.choice, propext
+Algebra	165	Bi.regularIff	Quot.sound, Classical.choice, propext
+Algebra	186	Bi.rankBound	Quot.sound, Classical.choice, propext
+Algebra	190	Bi.graded	Quot.sound, Classical.choice, propext
+Algebra	217	Bi.separate	Quot.sound, Classical.choice, propext
+Algebra	249	Bi.gradedIff	Quot.sound, Classical.choice, propext
+Branches	22	Bi.viaCore	Quot.sound, Classical.choice, propext
+Branches	27	Bi.horizontal	Quot.sound, Classical.choice, propext
+Branches	34	Bi.bySets	Quot.sound, Classical.choice, propext
+Branches	41	Bi.byCore	Quot.sound, Classical.choice, propext
+Branches	45	Bi.byLeft	Quot.sound, Classical.choice, propext
+Branches	51	Bi.vertical	Quot.sound, Classical.choice, propext
+Branches	56	Bi.byRight	Quot.sound, Classical.choice, propext
+Branches	64	Bi.zeroClass	Quot.sound, Classical.choice, propext
+StrictClosure	13	Bi.ClosedSide.edge	Quot.sound, Classical.choice, propext
+StrictClosure	21	Bi.holesBound	Quot.sound, Classical.choice, propext
+StrictClosure	30	Bi.finiteSources	Quot.sound, Classical.choice, propext
+StrictClosure	47	Bi.closeSide	Quot.sound, Classical.choice, propext
+StrictClosure	70	Bi.closeDeep	Quot.sound, Classical.choice, propext
+Rules	14	Bi.Weave.member	
+Rules	21	Bi.Weave.retain	
+Rules	32	Bi.Weave.stable	
+Rules	43	Bi.Weave.highLeft	
+Rules	49	Bi.Weave.highRight	
+Rules	54	Bi.Weave.fixSelf	Quot.sound, Classical.choice, propext
+Redeem	10	Bi.Weave.redeem	Quot.sound, Classical.choice, propext
+StrictCore	15	Bi.addPoint	propext
+StrictCore	34	Bi.strictIffPlusOne	Quot.sound, Classical.choice, propext
+StrictCore	50	Bi.deepExists	Quot.sound, Classical.choice, propext
+StrictCore	62	Bi.strictByCore	Quot.sound, Classical.choice, propext
+DualCriterion	10	Compact.forgetBottom	
+DualCriterion	14	Compact.missesBounded	Quot.sound, Classical.choice, propext
+DualCriterion	22	Compact.necessary	Quot.sound, Classical.choice, propext
+DualCriterion	38	Compact.byHorizontal	Quot.sound, Classical.choice, propext
+DualCriterion	50	Compact.crossPlus	Quot.sound, Classical.choice, propext
+DualCriterion	64	Compact.crossCondition	Quot.sound, Classical.choice, propext
+DualCriterion	74	Compact.dualCondition	Quot.sound, Classical.choice, propext
+Reserve	16	Compact.Steps.reserve	Quot.sound, Classical.choice, propext
+Reserve	33	Compact.Steps.high	Quot.sound, Classical.choice, propext
+Reserve	81	Compact.Steps.empty	Quot.sound, Classical.choice, propext
+Reserve	89	Compact.Steps.insert	Quot.sound, Classical.choice, propext
+ExtendNet	10	Compact.Steps.force	Quot.sound, Classical.choice, propext
+ExtendNet	25	Compact.Steps.takeOutput	Quot.sound, Classical.choice, propext
+ExtendNet	57	Compact.Steps.takeRight	Quot.sound, Classical.choice, propext
+ExtendNet	85	Compact.Steps.takeLeft	Quot.sound, Classical.choice, propext
+Schedule	12	Compact.Steps.step	Quot.sound, Classical.choice, propext
+Schedule	21	Compact.Steps.stages	Quot.sound, Classical.choice, propext
+Schedule	52	Compact.Steps.requests	Quot.sound, Classical.choice, propext
+Exhaust	10	Compact.Steps.finish	Quot.sound, Classical.choice, propext
+Exhaust	83	Compact.exhaust	Quot.sound, Classical.choice, propext
+Exhaust	126	Compact.horizontal	Quot.sound, Classical.choice, propext
+TightClassification	10	Compact.classification	Quot.sound, Classical.choice, propext
+StrictInner	10	Bi.rowsBound	Quot.sound, Classical.choice, propext
+StrictInner	34	Bi.Inner.law	
+StrictInner	48	Bi.Inner.product	Quot.sound, Classical.choice, propext
+StrictInner	52	Bi.Inner.gaps	
+StrictInner	61	Bi.Inner.miss	
+StrictInner	69	Bi.Inner.tight	Quot.sound, Classical.choice, propext
+MirrorPlans	17	Bi.Weave.hitRoom	
+MirrorPlans	29	_private.MirrorPlans.0.Bi.Weave.chartOfMatch	Quot.sound, Classical.choice, propext
+MirrorPlans	55	Bi.Weave.horizontalPlans	Quot.sound, Classical.choice, propext
+StrictServe	12	Bi.Weave.highTarget	Quot.sound, Classical.choice, propext
+StrictServe	59	Bi.Weave.flexTarget	Quot.sound, Classical.choice, propext
+MirrorChain	13	Bi.Weave.chain	Quot.sound, Classical.choice, propext
+AllRequests	13	Bi.Weave.keepUsed	
+AllRequests	53	Bi.Weave.output	Quot.sound, Classical.choice, propext
+AllRequests	68	Bi.Weave.right	Quot.sound, Classical.choice, propext
+AllRequests	117	Bi.Weave.left	Quot.sound, Classical.choice, propext
+AllRequests	174	Bi.Weave.extend	Quot.sound, Classical.choice, propext
+Window	24	Bi.Window.keyInj	Quot.sound, propext
+Normalize	16	_private.Normalize.0.Bi.Window.slots	Quot.sound, Classical.choice, propext
+Normalize	51	_private.Normalize.0.Bi.Window.changeCell	Quot.sound, Classical.choice, propext
+Normalize	117	Bi.Window.normalize	Quot.sound, Classical.choice, propext
+Compact	25	_private.Compact.0.Bi.Window.shrink	Quot.sound, Classical.choice, propext
+Compact	125	_private.Compact.0.Bi.Window.offer	Quot.sound, Classical.choice, propext
+Compact	159	Bi.Window.expandMenu	Quot.sound, Classical.choice, propext
+Compact	252	Bi.Window.compactIff	Quot.sound, Classical.choice, propext
+FloorSparse	10	_private.FloorSparse.0.Bi.intervalChoices	Quot.sound, Classical.choice, propext
+FloorSparse	38	_private.FloorSparse.0.Bi.intervalDistinct	
+FloorSparse	87	_private.FloorSparse.0.Bi.renew	Quot.sound, Classical.choice, propext
+FloorSparse	138	Bi.rawNecessary	Quot.sound, Classical.choice, propext
+FloorSparse	150	Bi.sparsify	Quot.sound, Classical.choice, propext
+FloorSparse	223	Bi.sparseNecessary	Quot.sound, Classical.choice, propext
+FloorStart	16	_private.FloorStart.0.Bi.Weave.patchPlan	Quot.sound, Classical.choice, propext
+FloorStart	30	Bi.Weave.boxMend	Quot.sound, Classical.choice, propext
+FloorStart	44	_private.FloorStart.0.Bi.Weave.midLeft	Quot.sound, Classical.choice, propext
+FloorStart	48	_private.FloorStart.0.Bi.Weave.midRight	Quot.sound, Classical.choice, propext
+FloorStart	52	Bi.Weave.boxStart	Quot.sound, Classical.choice, propext
+Factors	10	_private.Factors.0.Bi.solveR	
+Factors	21	Bi.leftRepresentation	Quot.sound, Classical.choice, propext
+Factors	54	Bi.rightRepresentation	Quot.sound, Classical.choice, propext
+Factors	87	_private.Factors.0.Bi.solveL	
+Factors	90	_private.Factors.0.Bi.cancelTail	
+Factors	94	Bi.coordinates	Quot.sound, Classical.choice, propext
+Factors	128	Bi.midIdempotentIff	Quot.sound, Classical.choice, propext
+Factors	147	Bi.localGroup	Quot.sound, Classical.choice, propext
+Factors	184	Bi.sameGrid	Quot.sound, Classical.choice, propext
+Factors	194	Bi.classesInfinite	Quot.sound, Classical.choice, propext
+Factors	215	_private.Factors.0.Bi.realize	Quot.sound, Classical.choice, propext
+Factors	250	Bi.middleFactor	Quot.sound, Classical.choice, propext
+Factors	271	Bi.topFactor	Quot.sound, Classical.choice, propext
+Factors	284	Bi.bottomFactor	Quot.sound, Classical.choice, propext
+Twins	18	Bi.forkLaw	Quot.sound, Classical.choice, propext
+Twins	37	Bi.forkGaps	Quot.sound, propext
+Twins	44	Bi.forkLive	
+Twins	47	Bi.forkUniform	
+Twins	50	Bi.forkMiss	Quot.sound, Classical.choice, propext
+Twins	62	Bi.forkOld	Quot.sound, Classical.choice, propext
+Twins	69	Bi.forkConflict	Quot.sound, Classical.choice, propext
+Twins	81	Bi.forkHall	Quot.sound, Classical.choice, propext
+Twins	95	Bi.forkSame	Quot.sound, Classical.choice, propext
+Twins	124	Bi.forkSlice	Quot.sound, Classical.choice, propext
+Twins	143	Bi.forkNoTrivial	Quot.sound, Classical.choice, propext
+FiniteBase	45	Compact.denumerable	Quot.sound, Classical.choice, propext
+FiniteBase	79	_private.FiniteBase.0.Compact.projectIf	propext
+FiniteBase	84	Compact.connectionIff	Quot.sound, Classical.choice, propext
+FiniteBase	107	Compact.sameLevel	Quot.sound, Classical.choice, propext
+FiniteBase	112	Compact.nonInverse	Quot.sound, Classical.choice, propext
+FiniteBase	116	_private.FiniteBase.0.Compact.cancelTail	
+FiniteBase	120	_private.FiniteBase.0.Compact.opIfLeft	Quot.sound, Classical.choice, propext
+FiniteBase	125	_private.FiniteBase.0.Compact.opIfRight	Quot.sound, Classical.choice, propext
+FiniteBase	130	Compact.assoc	Quot.sound, Classical.choice, propext
+FiniteBase	141	Compact.assocIff	Quot.sound, Classical.choice, propext
+FiniteBase	157	_private.FiniteBase.0.Compact.solveR	
+FiniteBase	160	_private.FiniteBase.0.Compact.solveL	
+FiniteBase	163	Compact.regular	Quot.sound, Classical.choice, propext
+FiniteBase	176	Compact.regularIff	Quot.sound, Classical.choice, propext
+FiniteBase	197	Compact.graded	Quot.sound, Classical.choice, propext
+FiniteBase	223	Compact.coordinates	Quot.sound, Classical.choice, propext
+FiniteBase	257	Compact.midIdempotentIff	Quot.sound, Classical.choice, propext
+FiniteBase	276	Compact.localGroup	Quot.sound, Classical.choice, propext
+FiniteBase	303	Compact.sameGrid	Quot.sound, Classical.choice, propext
+Cut	29	Cut.smallOfNumbered	Quot.sound, Classical.choice, propext
+Cut	49	Cut.smallSubset	Quot.sound, Classical.choice, propext
+Cut	56	Cut.saturate	Quot.sound, Classical.choice, propext
+Cut	79	Cut.conserve	Quot.sound, Classical.choice, propext
+Cut	93	Cut.restrictPerm	
+Cut	101	Cut.pieceOf	
+Cut	106	Cut.outsideOf	
+Cut	111	Cut.insideIff	Quot.sound
+Cut	123	Cut.spliceBij	Quot.sound, Classical.choice, propext
+Cut	143	Cut.extend	Quot.sound, Classical.choice, propext
+Cut	161	Cut.splitSmall	Quot.sound, Classical.choice, propext
+Cut	171	Cut.splitIff	Quot.sound, Classical.choice, propext
+Bridge	28	_private.Bridge.0.Compact.isLowUp	
+Bridge	31	_private.Bridge.0.Compact.isLowDown	
+Bridge	34	_private.Bridge.0.Compact.upDown	
+Bridge	37	_private.Bridge.0.Compact.downUp	
+Bridge	40	_private.Bridge.0.Compact.splice	Quot.sound, Classical.choice, propext
+Bridge	72	Compact.bottomSmall	Quot.sound, Classical.choice, propext
+Bridge	97	Compact.bottomIdeal	Quot.sound, Classical.choice, propext
+Bridge	104	Compact.upMul	Quot.sound, Classical.choice, propext
+Bridge	108	Compact.downMul	Quot.sound, Classical.choice, propext
+Bridge	112	Compact.conserve	Quot.sound, Classical.choice, propext
+Bridge	117	Compact.toTight	Quot.sound, Classical.choice, propext
+Bridge	137	_private.Bridge.0.Compact.fixedLow	
+Bridge	149	Compact.transfer	Quot.sound, Classical.choice, propext
+Bridge	175	Compact.bridge	Quot.sound, Classical.choice, propext
+Bridge	182	Compact.unlimited	Quot.sound, Classical.choice, propext
+CutChain	23	Cut.selectSome	Quot.sound, Classical.choice, propext
+CutChain	33	Cut.collapseZero	Quot.sound, Classical.choice, propext
+CutChain	40	Cut.collapseOnto	Quot.sound, Classical.choice, propext
+CutChain	46	Cut.collapseMul	Quot.sound, Classical.choice, propext
+CutChain	59	Cut.quotientAssoc	Quot.sound, Classical.choice, propext
+CutChain	72	Cut.zeroFixed	
+CutChain	80	Cut.somePerm	Classical.choice
+CutChain	97	Cut.optionBij	
+CutChain	109	Cut.partIff	Quot.sound, Classical.choice, propext
+CutChain	131	Cut.quotientIff	Quot.sound, Classical.choice, propext
+CutChain	133	Cut.glue	Quot.sound, Classical.choice, propext
+CutChain	138	Cut.reesIff	Quot.sound, Classical.choice, propext
+CutChain	149	Cut.fuseEq	
+CutChain	154	Cut.fuseBij	
+CutChain	167	Cut.combine	Quot.sound, Classical.choice
+CutChain	176	Cut.partitionIff	Quot.sound, Classical.choice, propext
+CutChain	191	Cut.familyIff	Quot.sound, Classical.choice, propext
+CutChain	198	Cut.principal	
+CutChain	214	Cut.principalLeast	
+CutChain	224	Cut.coreUnion	Quot.sound, Classical.choice, propext
+CutChain	229	Cut.coreIdeal	Quot.sound, Classical.choice, propext
+CutChain	240	Cut.localClass	Quot.sound, Classical.choice, propext
+CutChain	248	Cut.symbolEq	Quot.sound, Classical.choice, propext
+CutChain	261	Cut.coreRigid	Quot.sound, Classical.choice, propext
+CutChain	267	Cut.symbolNone	Quot.sound, Classical.choice, propext
+CutChain	272	Cut.symbolSome	Quot.sound, Classical.choice, propext
+CutChain	286	Cut.factorIff	Quot.sound, Classical.choice, propext
+CutChain	293	Cut.emptyPiece	
+CutChain	300	Cut.coreIff	Quot.sound, Classical.choice, propext
+CutChain	326	Cut.allFinitePrincipal	Quot.sound, Classical.choice, propext
+Floor	18	_private.Floor.0.Floor.isLowUp	
+Floor	21	_private.Floor.0.Floor.isLowDown	
+Floor	24	_private.Floor.0.Floor.upDown	
+Floor	27	_private.Floor.0.Floor.downUp	
+Floor	30	_private.Floor.0.Floor.splice	Quot.sound, Classical.choice, propext
+Floor	79	Floor.bottomIdeal	Quot.sound, Classical.choice, propext
+Floor	86	Floor.upMul	Quot.sound, Classical.choice, propext
+Floor	90	Floor.downMul	Quot.sound, Classical.choice, propext
+Floor	94	Floor.conserve	Quot.sound, Classical.choice, propext
+Floor	99	Floor.toTight	Quot.sound, Classical.choice, propext
+Floor	119	_private.Floor.0.Floor.fixedLow	
+Floor	131	Floor.transfer	Quot.sound, Classical.choice, propext
+Floor	157	Floor.bridge	Quot.sound, Classical.choice, propext
+Floor	165	Floor.single	Quot.sound, Classical.choice, propext
+Floor	169	Floor.insideCM	Quot.sound, Classical.choice, propext
+Floor	180	Floor.quotientIff	Quot.sound, Classical.choice, propext
+MirrorZero	17	Bi.Mirror.undo	propext
+MirrorZero	24	Bi.Mirror.anti	Quot.sound, Classical.choice, propext
+MirrorZero	46	Bi.Mirror.zeroCM	Quot.sound, Classical.choice, propext
+MirrorZero	51	Bi.Mirror.duality	Quot.sound, Classical.choice, propext
+MirrorZero	56	Bi.Mirror.finiteCM	Quot.sound, Classical.choice, propext
+MirrorWide	8	Bi.Weave.wide	Quot.sound, Classical.choice, propext
+Joined	25	Bi.frames	Quot.sound, Classical.choice, propext
+Joined	61	Bi.forget	Quot.sound, Classical.choice, propext
+Joined	67	Bi.windowIff	Quot.sound, Classical.choice, propext
+Joined	79	Bi.cofinite	Quot.sound, Classical.choice, propext
+Joined	87	Bi.withoutGaps	Quot.sound, Classical.choice, propext
+Joined	110	Bi.horizontalIff	Quot.sound, Classical.choice, propext
+Joined	119	Bi.bothMissing	Quot.sound, Classical.choice, propext
+Joined	128	Bi.zeroAction	Quot.sound, Classical.choice, propext
+Sizes	18	Cell.Sz.rel	
+Sizes	22	Cell.Sz.sub	Quot.sound, Classical.choice, propext
+Sizes	27	Cell.Sz.eq	Quot.sound, Classical.choice, propext
+Sizes	30	Cell.Sz.pos	
+Sizes	34	Cell.Sz.one	propext
+Sizes	40	Cell.Sz.part	Quot.sound, Classical.choice, propext
+Sizes	49	Cell.Sz.rest	Quot.sound, Classical.choice, propext
+Sizes	55	Cell.Sz.someSub	Quot.sound, Classical.choice, propext
+Sizes	59	Cell.Sz.join	Quot.sound, propext
+Sizes	68	Cell.Sz.extra	Quot.sound, propext
+Sizes	71	Cell.Sz.empty	propext
+Sizes	73	Cell.Sz.range	Quot.sound, Classical.choice, propext
+Sizes	76	Cell.Sz.map	Quot.sound, propext
+Sizes	83	Cell.Sz.compare	Quot.sound, Classical.choice, propext
+Sizes	86	Cell.Sz.embed	Quot.sound, Classical.choice, propext
+Sizes	102	Cell.Sz.rect	Quot.sound, Classical.choice, propext
+Sizes	118	Cell.sizeNat	Quot.sound, Classical.choice, propext
+Sizes	122	Cell.Sz.bound	Quot.sound, propext
+Sizes	135	Cell.labels	Quot.sound, Classical.choice, propext
+Diagonal	8	Cell.Sz.select	Quot.sound, Classical.choice, propext
+Diagonal	19	Cell.vacant	Quot.sound, Classical.choice, propext
+Diagonal	37	Cell.lc	
+Diagonal	41	Cell.rc	
+Diagonal	45	Cell.putPick	Quot.sound, propext
+Diagonal	70	Cell.exchangeSlot	Quot.sound, Classical.choice, propext
+Diagonal	134	Cell.weakDiagonal	Quot.sound, Classical.choice, propext
+Board	19	Cell.areaSize	Quot.sound, Classical.choice, propext
+Board	23	Cell.slotSize	Quot.sound, Classical.choice, propext
+Board	35	Cell.index_inj	Quot.sound, propext
+Board	40	Cell.number_inj	Quot.sound, propext
+Board	51	Cell.rectCost	Quot.sound, propext
+Board	70	Cell.budget	Quot.sound, Classical.choice, propext
+Board	97	Cell.hallSlots	Quot.sound, Classical.choice, propext
+Board	138	Cell.centerHall	Quot.sound, Classical.choice, propext
+Packing	15	Cell.emptyPack	propext
+Packing	21	Cell.packing	Quot.sound, Classical.choice, propext
+Cuts	11	Cell.endIff	Quot.sound, Classical.choice, propext
+Cuts	33	Cell.Border.support	propext
+Cuts	38	Cell.Shape.border	Quot.sound, propext
+Cuts	51	Cell.Shape.exactAxes	Quot.sound, Classical.choice, propext
+Cuts	71	Cell.invariance	propext
+Cuts	96	Cell.boundary	Quot.sound, propext
+Cuts	131	Cell.sealedAxes	Quot.sound, propext
+Cuts	138	Cell.activeAxes	propext
+Charge	10	Cell.touches	Quot.sound, Classical.choice, propext
+Charge	34	Cell.cut	Quot.sound, Classical.choice, propext
+Charge	63	Cell.arith	Quot.sound, Classical.choice, propext
+Charge	67	Cell.necessary	Quot.sound, Classical.choice, propext
+Repairs	17	Cell.twoBills	Quot.sound, Classical.choice, propext
+Repairs	29	Cell.sumBills	Quot.sound, Classical.choice, propext
+Repairs	41	Cell.repairs	Quot.sound, Classical.choice, propext
+Execution	14	Cell.addr_inj	Quot.sound, Classical.choice, propext
+Execution	18	Cell.middle_inj	Quot.sound, Classical.choice, propext
+Execution	33	Cell.booked_unique	
+Execution	47	Cell.use_unique	Quot.sound, Classical.choice, propext
+Execution	70	Cell.Bank.allow	
+Execution	75	Cell.realPay	Quot.sound, Classical.choice, propext
+Execution	94	Cell.payPair	Quot.sound, Classical.choice, propext
+Execution	102	Cell.realizeBoard	Quot.sound, Classical.choice, propext
+ClassificationCell	11	Cell.grant	Quot.sound, Classical.choice, propext
+ClassificationCell	56	Cell.finiteSuccess	Quot.sound, Classical.choice, propext
+ClassificationCell	75	Cell.finiteCell	Quot.sound, Classical.choice, propext
+ClassificationCell	100	Cell.noMissLeft	Quot.sound, Classical.choice, propext
+ClassificationCell	110	Cell.noMissRight	Quot.sound, Classical.choice, propext
+ClassificationCell	125	Cell.unboundedSizes	Quot.sound, Classical.choice, propext
+ClassificationCell	137	Cell.classification	Quot.sound, Classical.choice, propext
+Uniform	9	Cell.syncUniform	Quot.sound, Classical.choice, propext
+Uniform	44	Cell.uniformTight	Quot.sound, Classical.choice, propext
+Uniform	63	Cell.largeRight	Quot.sound, Classical.choice, propext
+Uniform	70	Cell.largeLeft	Quot.sound, Classical.choice, propext
+Uniform	79	Cell.uniformCell	Quot.sound, Classical.choice, propext
+Uniform	91	Cell.commonCell	Quot.sound, Classical.choice, propext
+Uniform	102	Cell.cross	Quot.sound, Classical.choice, propext
+Models	16	Cell.sing	Quot.sound, propext
+Models	18	Cell.folded	Quot.sound, Classical.choice, propext
+Models	32	Cell.misses	Quot.sound, Classical.choice, propext
+Models	52	Cell.forecast	Quot.sound, Classical.choice, propext
+Models	70	Cell.originalFlip	Quot.sound, Classical.choice, propext
+Models	76	Cell.relocatedFlip	Quot.sound, Classical.choice, propext
+Footprint	24	Cell.footprint	Quot.sound, Classical.choice, propext
+Transactions	33	Cell.topSame	Quot.sound, Classical.choice, propext
+Transactions	40	Cell.splitDeal	Quot.sound, Classical.choice, propext
+Transactions	79	Cell.readDeals	Quot.sound, Classical.choice, propext
+Residual	18	Cell.cannotBank	Quot.sound, Classical.choice, propext
+Residual	30	Cell.claimUnique	Quot.sound, Classical.choice, propext
+Residual	55	Cell.redeemDeals	Quot.sound, Classical.choice, propext
+Residual	107	Cell.patchIff	Quot.sound, Classical.choice, propext
+T2Cell	11	Cell.patchSeal	Quot.sound, Classical.choice, propext
+T2Cell	42	Cell.infiniteV	Quot.sound, Classical.choice, propext
+T2Cell	64	Cell.infiniteU	Quot.sound, Classical.choice, propext
+T2Cell	87	Cell.allPatches	Quot.sound, Classical.choice, propext
+T2Cell	107	Cell.result	Quot.sound, Classical.choice, propext
+DoubleHall	7	Two.rectDouble	Quot.sound, propext
+DoubleHall	40	Two.costPair	Quot.sound, Classical.choice, propext
+DoubleHall	83	Two.lost	Quot.sound, Classical.choice, propext
+DoubleHall	104	Two.doubleHall	Quot.sound, Classical.choice, propext
+Team	12	Two.arrange	Quot.sound, Classical.choice, propext
+Team	36	Two.singleSubset	
+Team	40	Two.distribute	Quot.sound, Classical.choice, propext
+Team	78	Two.rectanglesOf	Quot.sound, Classical.choice, propext
+Team	92	Two.clearTeam	Quot.sound, Classical.choice, propext
+Layout	43	Two.domSz	Quot.sound, Classical.choice, propext
+Layout	47	Two.limits	Quot.sound, Classical.choice, propext
+Layout	78	Two.surj	Quot.sound, Classical.choice, propext
+Layout	87	Two.thin	Quot.sound, Classical.choice, propext
+Layout	108	Two.deploy	Quot.sound, Classical.choice, propext
+Bands	9	Two.turns	Quot.sound, propext
+Bands	13	Two.turnBound	Quot.sound, propext
+Bands	16	Two.colors	Quot.sound, propext
+Bands	20	Two.gap	Quot.sound, propext
+Bands	33	Two.bands	Quot.sound, Classical.choice, propext
+Bands	67	Two.occ	Quot.sound, Classical.choice, propext
+Bands	91	Two.same	Quot.sound, Classical.choice, propext
+Bands	100	Two.flat	Quot.sound, Classical.choice, propext
+Spare	9	Two.hitOcc	Quot.sound, propext
+Spare	29	Two.outIn	Quot.sound, propext
+Spare	35	Two.outNe	Quot.sound, propext
+Spare	45	Two.disjoint	Quot.sound, propext
+Spare	52	Two.spare	Quot.sound, Classical.choice, propext
+TwoBounds	15	Two.Shape.patch	Quot.sound, Classical.choice, propext
+TwoBounds	31	Two.Shape.turn	
+TwoBounds	41	Two.Shape.swap	
+TwoBounds	48	Two.outsideX	Quot.sound, Classical.choice, propext
+TwoBounds	52	Two.outsideY	Quot.sound, Classical.choice, propext
+TwoBounds	56	Two.uniforms	propext
+TwoBounds	62	Two.rightFixed	Quot.sound, Classical.choice, propext
+TwoBounds	69	Two.leftFixed	Quot.sound, Classical.choice, propext
+TwoBounds	74	Two.paired	Quot.sound, Classical.choice, propext
+TwoBounds	98	Two.extend	Quot.sound, Classical.choice, propext
+TwoBounds	126	Two.boundL	Quot.sound, Classical.choice, propext
+TwoBounds	153	Two.boundR	Quot.sound, Classical.choice, propext
+TwoBounds	178	Two.crossBound	Quot.sound, Classical.choice, propext
+Capacity2	15	Two.sumFlip	Quot.sound, Classical.choice, propext
+Capacity2	20	Two.Test.swap	Quot.sound, Classical.choice, propext
+Capacity2	24	Two.Caps.swap	
+Capacity2	29	Two.caps	Quot.sound, Classical.choice, propext
+Capacity2	37	Two.ordinary	Quot.sound, Classical.choice, propext
+Capacity2	54	Two.mixed	Quot.sound, Classical.choice, propext
+Capacity2	73	Two.create	Quot.sound, Classical.choice, propext
+TwoCells	11	Two.coreSize	Quot.sound, propext
+TwoCells	17	Two.ample	Quot.sound, Classical.choice, propext
+TwoCells	28	Two.oriented	Quot.sound, Classical.choice, propext
+TwoCells	56	Two.finite	Quot.sound, Classical.choice, propext
+TwoCells	94	Two.result	Quot.sound, Classical.choice, propext
+MixedFamily	17	Two.compatible	Quot.sound, Classical.choice, propext
+MixedFamily	31	Two.threshold	Quot.sound, Classical.choice, propext
+MixedFamily	67	Two.borderline	Quot.sound, Classical.choice, propext

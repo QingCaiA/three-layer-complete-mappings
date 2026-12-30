@@ -1,0 +1,994 @@
+Bi.windowIff {G : Type} [Lift.Grp G] {P : Nat → Nat → Prop} {A : Bi.Act G} {q : Nat → Nat → G} {I J : Nat → Prop}
+  [Lift.Numbered G] (h : Grid.Support P) (c : Bi.Law P q A) (nw : ¬Grid.Wide P) (w : Bi.Frame P A I J) :
+  Compact.Tight (Bi.prod P q A) ↔ Bi.RawBox P q A I J
+'Bi.windowIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bi.frames {G : Type} [Lift.Grp G] {P : Nat → Nat → Prop} {A : Bi.Act G} {q : Nat → Nat → G} (h : Grid.Support P)
+  (c : Bi.Law P q A) (nw : ¬Grid.Wide P) (a : ¬Bi.Holes A) (b : ¬Bi.Gaps A) (n : Nat) :
+  ∃ I J, Bi.Frame P A I J ∧ (∀ (i : Nat), i ≤ n → I i) ∧ ∀ (m : Nat), m ≤ n → J m
+'Bi.frames' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bi.rawNecessary {G : Type} {P : Nat → Nat → Prop} {q : Nat → Nat → G} {A : Bi.Act G} [Lift.Grp G] (I J : Nat → Prop)
+  (cm : Layers.HasCM (Bi.prod P q A)) : Bi.RawBox P q A I J
+'Bi.rawNecessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bi.fixedRight {G : Type} [Lift.Grp G] {A : Bi.Act G} {P : Nat → Nat → Prop} {q : Nat → Nat → G} (c : Bi.Law P q A)
+  {m : Nat} (h : ¬Bi.MissEnd A m) : Bi.Unbd Bi.tn fun t => A.ran t m ∧ A.b t m = m ∧ A.v t m = Lift.Grp.one
+'Bi.fixedRight' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bi.fixedAbundant {G : Type} [Lift.Grp G] {P : Nat → Nat → Prop} {q : Nat → Nat → G} {A : Bi.Act G} (c : Bi.Law P q A)
+  {i : Nat} (hi : Bi.Hit A i) (n : Nat) :
+  ∃ t, n < Layers.code (t.fst, Layers.code t.snd) ∧ A.dom t i ∧ A.a t i = i ∧ A.u t i = Lift.Grp.one
+'Bi.fixedAbundant' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bi.marriage {R : Nat → Nat → Prop} {X : Nat → Prop} (fin : Bi.Bdd X)
+  (h : ∀ (Y : Nat → Prop), (∀ (i : Nat), Y i → X i) → Lift.Count.FitsIn Y (Bi.Neigh R Y)) :
+  ∃ f, (∀ (i : Nat), X i → R i (f i)) ∧ ∀ (i j : Nat), X i → X j → f i = f j → i = j
+'Bi.marriage' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bi.withoutGaps {G : Type} [Lift.Grp G] {P : Nat → Nat → Prop} {A : Bi.Act G} {q : Nat → Nat → G} [Lift.Numbered G]
+  (h : Grid.Support P) (c : Bi.Law P q A) (nw : ¬Grid.Wide P) (hall : Bi.Hall P A) (more : Bi.ManyR A ∨ Bi.Strict P A) :
+  Compact.Tight (Bi.prod P q A)
+'Bi.withoutGaps' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bi.horizontalIff {G : Type} [Lift.Grp G] {P : Nat → Nat → Prop} {A : Bi.Act G} {q : Nat → Nat → G} [Lift.Numbered G]
+  (h : Grid.Support P) (c : Bi.Law P q A) (om : Bi.Gaps A) :
+  Compact.Tight (Bi.prod P q A) ↔ Grid.Wide P ∨ Bi.Hall P A ∧ (Bi.ManyR A ∨ Bi.Strict P A)
+'Bi.horizontalIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bi.Mirror.finiteCM (C : Compact.Transpose.Pairing) {G : Type} [Lift.Grp G] {P : Nat → Nat → Prop} {q : Nat → Nat → G}
+  {A : Bi.Act G} {B B' : Type} [Lift.Numbered B] [Lift.Numbered B'] (o : B) (o' : B') :
+  Layers.HasCM (Floor.mul o P q A) ↔
+    Layers.HasCM (Floor.mul o' (Compact.Transpose.flip P) (Compact.Transpose.label q) (Bi.Mirror.act C A))
+'Bi.Mirror.finiteCM' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bi.Single.tail {G : Type} {P : Nat → Nat → Prop} {A : Bi.Act G} (nw : ¬Grid.Wide P) (h : Bi.Hall P A) :
+  ∃ n, (∀ (j : Nat), Grid.Deep P j → j < n) ∧ ∀ (j : Nat), n ≤ j → Bi.Hit A j
+'Bi.Single.tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bi.allocate {I X : Type} {num : X → Nat} (enc : I → Nat) (inj : Function.Injective enc) (R : I → X → Prop)
+  (h : ∀ (i : I), Bi.Unbd num (R i)) : ∃ f, Function.Injective f ∧ ∀ (i : I), R i (f i)
+'Bi.allocate' depends on axioms: [propext, Classical.choice, Quot.sound]
+Floor.bridge {G B : Type} [Lift.Grp G] {P : Nat → Nat → Prop} {q : Nat → Nat → G} {A : Bi.Act G} (o : B)
+  [Lift.Numbered B] : Layers.HasCM (Floor.mul o P q A) ↔ Compact.Tight (Bi.prod P q A)
+'Floor.bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bi.Mirror.duality (C : Compact.Transpose.Pairing) {G : Type} [Lift.Grp G] {P : Nat → Nat → Prop} {q : Nat → Nat → G}
+  {A : Bi.Act G} :
+  Compact.Tight (Bi.prod P q A) ↔
+    Compact.Tight (Bi.prod (Compact.Transpose.flip P) (Compact.Transpose.label q) (Bi.Mirror.act C A))
+'Bi.Mirror.duality' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bi.fewGaps {G : Type} {A : Bi.Act G} (h : ¬Bi.ManyR A) : Bi.Gaps A
+'Bi.fewGaps' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bi.selfReach {G : Type} [Lift.Grp G] {P : Nat → Nat → Prop} {q : Nat → Nat → G} {A : Bi.Act G} (c : Bi.Law P q A)
+  {i : Nat} (h : Bi.Hit A i) : Bi.Reach A i i
+'Bi.selfReach' depends on axioms: [propext, Classical.choice, Quot.sound]
+Cell.Sz.rel {U : Type} {X X' : U → Prop} {p : Nat} (a : Cell.Sz X p) (e : ∀ (x : U), X x ↔ X' x) : Cell.Sz X' p
+'Cell.Sz.rel' does not depend on any axioms
+Cell.Sz.sub {U : Type} {X X' : U → Prop} {p q : Nat} (a : Cell.Sz X p) (b : Cell.Sz X' q) (s : ∀ (x : U), X x → X' x) :
+  p ≤ q
+'Cell.Sz.sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+Cell.Sz.eq {U : Type} {X : U → Prop} {p q : Nat} (a : Cell.Sz X p) (b : Cell.Sz X q) : p = q
+'Cell.Sz.eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+Cell.Sz.pos {U : Type} {X : U → Prop} {p : Nat} (a : Cell.Sz X p) {x : U} (h : X x) : 0 < p
+'Cell.Sz.pos' does not depend on any axioms
+Cell.Sz.one {U : Type} {X : U → Prop} {p : Nat} (a : Cell.Sz X p) (hp : 0 < p) : ∃ x, X x
+'Cell.Sz.one' depends on axioms: [propext]
+Cell.Sz.part {U : Type} {X : U → Prop} {p : Nat} (a : Cell.Sz X p) (F : U → Prop) :
+  ∃ r s, Cell.Sz (fun i => X i ∧ F i) r ∧ Cell.Sz (fun i => X i ∧ ¬F i) s ∧ r + s = p
+'Cell.Sz.part' depends on axioms: [propext, Classical.choice, Quot.sound]
+Cell.Sz.rest {U : Type} {X X' : U → Prop} {p q : Nat} (a : Cell.Sz X p) (b : Cell.Sz X' q) (s : ∀ (i : U), X' i → X i) :
+  Cell.Sz (fun i => X i ∧ ¬X' i) (p - q)
+'Cell.Sz.rest' depends on axioms: [propext, Classical.choice, Quot.sound]
+Cell.Sz.someSub {U : Type} {X X' : U → Prop} {p : Nat} (a : Cell.Sz X p) (s : ∀ (x : U), X' x → X x) : ∃ k, Cell.Sz X' k
+'Cell.Sz.someSub' depends on axioms: [propext, Classical.choice, Quot.sound]
+Cell.Sz.join {U : Type} {X X' : U → Prop} {p q : Nat} (a : Cell.Sz X p) (b : Cell.Sz X' q)
+  (s : ∀ (i : U), X i → X' i → False) : Cell.Sz (fun i => X i ∨ X' i) (p + q)
+'Cell.Sz.join' depends on axioms: [propext, Quot.sound]
+Cell.Sz.extra {U : Type} {X : U → Prop} {p : Nat} (a : Cell.Sz X p) (i : U) (u : ¬X i) :
+  Cell.Sz (fun j => X j ∨ j = i) (p + 1)
+'Cell.Sz.extra' depends on axioms: [propext, Quot.sound]
+Cell.Sz.empty {U : Type} : Cell.Sz (fun x => False) 0
+'Cell.Sz.empty' depends on axioms: [propext]
+Cell.Sz.range (p : Nat) : Cell.Sz (fun i => i < p) p
+'Cell.Sz.range' depends on axioms: [propext, Classical.choice, Quot.sound]
+Cell.Sz.map {U V : Type} {X : U → Prop} {p : Nat} (a : Cell.Sz X p) {f : U → V} (h : Cell.MonoOn X f) :
+  Cell.Sz (Cell.img X f) p
+'Cell.Sz.map' depends on axioms: [propext, Quot.sound]
+Cell.Sz.compare {U V : Type} {X : U → Prop} {Y : V → Prop} {p q : Nat} (a : Cell.Sz X p) (b : Cell.Sz Y q) {f : U → V}
+  (h : Cell.Into X Y f) : p ≤ q
+'Cell.Sz.compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+Cell.Sz.embed {U V : Type} {X : U → Prop} {Y : V → Prop} {p q : Nat} [Inhabited V] (a : Cell.Sz X p) (b : Cell.Sz Y q)
+  (le : p ≤ q) : ∃ f, Cell.Into X Y f
+'Cell.Sz.embed' depends on axioms: [propext, Classical.choice, Quot.sound]
+Cell.Sz.rect {U V : Type} {X : U → Prop} {Y : V → Prop} {p q : Nat} (a : Cell.Sz X p) (b : Cell.Sz Y q) :
+  Cell.Sz (fun z => X z.fst ∧ Y z.snd) (p * q)
+'Cell.Sz.rect' depends on axioms: [propext, Classical.choice, Quot.sound]
+Cell.sizeNat {X : Nat → Prop} (h : Bi.Bdd X) : ∃ n, Cell.Sz X n
+'Cell.sizeNat' depends on axioms: [propext, Classical.choice, Quot.sound]
+Cell.Sz.bound {p : Nat} {X : Nat → Prop} (a : Cell.Sz X p) : Bi.Bdd X
+'Cell.Sz.bound' depends on axioms: [propext, Quot.sound]
+Cell.labels (G : Type) [Lift.Numbered G] : Cell.Sz (fun x => True) (Lift.Numbered.size G)
+'Cell.labels' depends on axioms: [propext, Classical.choice, Quot.sound]
+Cell.Sz.select {U V : Type} {X : U → Prop} {Y : V → Prop} {p q : Nat} [Inhabited V] (a : Cell.Sz X p) (b : Cell.Sz Y q)
+  {R : U → V → Prop} (ok : ∀ (u : U), X u → ∃ v, Y v ∧ R u v)
+  (single : ∀ (u w : U) (v : V), X u → X w → R u v → R w v → u = w) : p ≤ q
+'Cell.Sz.select' depends on axioms: [propext, Classical.choice, Quot.sound]
+Cell.vacant {U V : Type} {X : U → Prop} {Y : V → Prop} {p q : Nat} [Inhabited U] [Inhabited V] (a : Cell.Sz X p)
+  (b : Cell.Sz Y q) (lt : p < q) (f : U → V) : ∃ v, Y v ∧ ¬Cell.img X f v
+'Cell.vacant' depends on axioms: [propext, Classical.choice, Quot.sound]
+Cell.lc {G : Type} [Lift.Grp G] {x y z : G} (h : x * y = x * z) : y = z
+'Cell.lc' does not depend on any axioms
+Cell.rc {G : Type} [Lift.Grp G] {x y z : G} (h : y * x = z * x) : y = z
+'Cell.rc' does not depend on any axioms
+Cell.putPick {G : Type} [Lift.Grp G] {X : Cell.Pick G → Prop} {n : Nat} (s : Cell.Sz X n) (d : Cell.Diag X) (x y : G)
+  (u : ¬Cell.img X Prod.fst x) (w : ¬Cell.img X (fun t => t.snd.fst) y) (c : Bool) (z : Cell.OpenSlot X (x * y) c) :
+  Cell.Sz (fun i => X i ∨ i = (x, y, c)) (n + 1) ∧ Cell.Diag fun i => X i ∨ i = (x, y, c)
+'Cell.putPick' depends on axioms: [propext, Quot.sound]
+Cell.exchangeSlot {G : Type} [Lift.Grp G] [Lift.Numbered G] {X : Cell.Pick G → Prop} {n : Nat} (s : Cell.Sz X n)
+  (d : Cell.Diag X) (lt : n < Lift.Numbered.size G) (x y : G) :
+  ∃ b,
+    ¬Cell.img X Cell.symbol (x * b) ∧
+      (¬Cell.img X (fun t => t.snd.fst) b ∨ ∃ u, X u ∧ u.snd.fst = b ∧ ∃ c, Cell.OpenSlot X (u.fst * y) c)
+'Cell.exchangeSlot' depends on axioms: [propext, Classical.choice, Quot.sound]
+Cell.weakDiagonal (G : Type) [Lift.Grp G] [Lift.Numbered G] :
+  ∃ y c, Function.Injective y ∧ Function.Injective fun x => (x * y x, c x)
+'Cell.weakDiagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+Cell.areaSize {X Y : Nat → Prop} {p q : Nat} (G : Type) [Lift.Numbered G] (sx : Cell.Sz X p) (sy : Cell.Sz Y q) :
+  Cell.Sz (Cell.Area X Y) (p * q * Lift.Numbered.size G)
+'Cell.areaSize' depends on axioms: [propext, Classical.choice, Quot.sound]
+Cell.slotSize {D H X Y : Nat → Prop} {a b p q : Nat} (G : Type) [Lift.Numbered G] (sd : Cell.Sz D a) (sh : Cell.Sz H b)
+  (sx : Cell.Sz X p) (sy : Cell.Sz Y q) : Cell.Sz (Cell.Slots D H X Y) ((p * b + q * a) * Lift.Numbered.size G)
+'Cell.slotSize' depends on axioms: [propext, Classical.choice, Quot.sound]
+Cell.index_inj {G : Type} [Lift.Numbered G] : Function.Injective Cell.index
+'Cell.index_inj' depends on axioms: [propext, Quot.sound]
+Cell.number_inj {G : Type} [Lift.Numbered G] : Function.Injective Cell.number
+'Cell.number_inj' depends on axioms: [propext, Quot.sound]
+Cell.rectCost {a b p q k x y : Nat} (xp : x ≤ p) (yq : y ≤ q) (need : x * b + y * a < x * y)
+  (ok : p * q ≤ p * b + q * a + k) : x * y + (p - x) + (q - y) ≤ x * b + y * a + k
+'Cell.rectCost' depends on axioms: [propext, Quot.sound]
+Cell.budget {G : Type} {X Y I J : Nat → Prop} {a b p q k x y n : Nat} [Lift.Numbered G] {Z W : Cell.Item G → Prop}
+  (sx : Cell.Sz X p) (sy : Cell.Sz Y q) (si : Cell.Sz I x) (sj : Cell.Sz J y) (ix : ∀ (i : Nat), I i → X i)
+  (jy : ∀ (m : Nat), J m → Y m) (sw : Cell.Sz W n) (wi : ∀ (t : Cell.Item G), W t → Cell.Area I J t ∧ ¬Z t)
+  (sz : Cell.Sz Z (k * Lift.Numbered.size G)) (zw : ∀ (t : Cell.Item G), Z t → Cell.Area X Y t) (thin : Cell.Thin Z)
+  (ok : p * q ≤ p * b + q * a + k) : n ≤ (x * b + y * a) * Lift.Numbered.size G
+'Cell.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+Cell.hallSlots {G : Type} {D H X Y : Nat → Prop} {a b p q : Nat} [Lift.Numbered G] [Lift.Grp G] (sx : Cell.Sz X p)
+  (sy : Cell.Sz Y q) (sd : Cell.Sz D a) (sh : Cell.Sz H b) {F : Cell.Item G → Prop}
+  (inside : ∀ (t : Cell.Item G), F t → Cell.Area X Y t) (ok : Cell.Rectangles F a b) : Cell.OneSlot D H F
+'Cell.hallSlots' depends on axioms: [propext, Classical.choice, Quot.sound]
+Cell.centerHall {G : Type} {D H X Y : Nat → Prop} {a b p q k : Nat} [Lift.Numbered G] {Z : Cell.Item G → Prop}
+  [Lift.Grp G] (sx : Cell.Sz X p) (sy : Cell.Sz Y q) (sd : Cell.Sz D a) (sh : Cell.Sz H b)
+  (sz : Cell.Sz Z (k * Lift.Numbered.size G)) (zw : ∀ (t : Cell.Item G), Z t → Cell.Area X Y t) (thin : Cell.Thin Z)
+  (ok : p * q ≤ p * b + q * a + k) : Cell.OneSlot D H (Cell.DropSet X Y Z)
+'Cell.centerHall' depends on axioms: [propext, Classical.choice, Quot.sound]
+Cell.emptyPack {G : Type} [Lift.Grp G] [Lift.Numbered G] (X Y : Nat → Prop) (w : G) :
+  Cell.Pack X Y w 0 (fun x => False) (fun x => Lift.Grp.one) fun x => Lift.Grp.one
+'Cell.emptyPack' depends on axioms: [propext]
+Cell.packing {G : Type} [Lift.Grp G] [Lift.Numbered G] {X Y : Nat → Prop} {p q k : Nat} (sx : Cell.Sz X p)
+  (sy : Cell.Sz Y q) (kp : k ≤ p) (kq : k ≤ q) (two : k ≠ 0 → 2 ≤ q) (w : G) : ∃ Z l r, Cell.Pack X Y w k Z l r
+'Cell.packing' depends on axioms: [propext, Classical.choice, Quot.sound]
+Cell.endIff {G : Type} {A : Bi.Act G} {m : Nat} : Cell.EndHit A m ↔ ¬Bi.MissEnd A m
+'Cell.endIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Cell.Border.support {P : Nat → Nat → Prop} {D H : Nat → Prop} {a b : Nat} (s : Cell.Border P D H a b) : Grid.Support P
+'Cell.Border.support' depends on axioms: [propext]
+Cell.Shape.border {P : Nat → Nat → Prop} {D H : Nat → Prop} {a b L J : Nat} {E : Prop} (s : Cell.Shape P D H L J E)
+  (d : Cell.Sz D a) (h : Cell.Sz H b) (u : 0 < a) (v : 0 < b) : Cell.Border P D H a b
+'Cell.Shape.border' depends on axioms: [propext, Quot.sound]
+Cell.Shape.exactAxes {P : Nat → Nat → Prop} {D H : Nat → Prop} {a b L J : Nat} {E : Prop} (s : Cell.Shape P D H L J E)
+  (d : Cell.Sz D a) (h : Cell.Sz H b) : (∀ (j : Nat), Grid.Deep P j ↔ D j) ∧ ∀ (l : Nat), Grid.Rich P l ↔ H l
+'Cell.Shape.exactAxes' depends on axioms: [propext, Classical.choice, Quot.sound]
+Cell.invariance {G : Type} [Lift.Grp G] {A : Bi.Act G} {P : Nat → Nat → Prop} {Q : Nat → Nat → G} (c : Bi.Law P Q A)
+  {i m : Nat} (u : Bi.Hit A i) (v : Cell.EndHit A m) (t : Bi.T) :
+  A.dom t i ∧ A.ran t m ∧ (P m (A.a t i) ↔ P m i) ∧ (P (A.b t m) i ↔ P m i)
+'Cell.invariance' depends on axioms: [propext]
+Cell.boundary {G : Type} [Lift.Grp G] {A : Bi.Act G} {P : Nat → Nat → Prop} {Q : Nat → Nat → G} {D H : Nat → Prop}
+  {a b L J : Nat} {E : Prop} (s : Cell.Shape P D H L J E) (d : Cell.Sz D a) (h : Cell.Sz H b) (c : Bi.Law P Q A)
+  (ml : Bi.Many A) (mr : Bi.ManyR A) :
+  (∀ (t : Bi.T) (j : Nat), A.dom t j → D (A.a t j) → D j ∨ E ∧ j = J ∧ Cell.EndHit A L ∧ ¬Bi.Hit A J) ∧
+    ∀ (t : Bi.T) (l : Nat), A.ran t l → H (A.b t l) → H l ∨ E ∧ l = L ∧ Bi.Hit A J ∧ ¬Cell.EndHit A L
+'Cell.boundary' depends on axioms: [propext, Quot.sound]
+Cell.sealedAxes {G : Type} [Lift.Grp G] {A : Bi.Act G} {P : Nat → Nat → Prop} {Q : Nat → Nat → G} {D H : Nat → Prop}
+  {a b L J : Nat} {E : Prop} (s : Cell.Shape P D H L J E) (d : Cell.Sz D a) (h : Cell.Sz H b) (c : Bi.Law P Q A)
+  (ml : Bi.Many A) (mr : Bi.ManyR A) (sync : E → (Bi.Hit A J ↔ Cell.EndHit A L)) : Cell.Seal A D H
+'Cell.sealedAxes' depends on axioms: [propext, Quot.sound]
+Cell.activeAxes {G : Type} [Lift.Grp G] {A : Bi.Act G} {P : Nat → Nat → Prop} {Q : Nat → Nat → G} {D H : Nat → Prop}
+  {L J : Nat} {E : Prop} (s : Cell.Shape P D H L J E) (c : Bi.Law P Q A) (e : E) (u : Bi.Hit A J) (v : Cell.EndHit A L)
+  (f : Cell.Seal A D H) : Cell.Seal A (Cell.plus D J) (Cell.plus H L)
+'Cell.activeAxes' depends on axioms: [propext]
+Cell.touches {G : Type} [Lift.Grp G] {P : Nat → Nat → Prop} {Q : Nat → Nat → G} {A : Bi.Act G} {D H X Y : Nat → Prop}
+  (cover : ∀ (l j : Nat), P l j → H l ∨ D j) (lc : ∀ (t : Bi.T) (j : Nat), A.dom t j → X (A.a t j) → D j)
+  (rc : ∀ (t : Bi.T) (l : Nat), A.ran t l → Y (A.b t l) → H l) {i m : Nat} {g : G} (u : X i) (v : Y m) {l r : Lift.S G}
+  (p : Bi.prod P Q A l r = Lift.S.mid i g m) :
+  ∃ w, Cell.Slots D H X Y w ∧ (if w.fst = true then r else l) = Cell.marked w
+'Cell.touches' depends on axioms: [propext, Classical.choice, Quot.sound]
+Cell.cut {G B : Type} [Lift.Grp G] {P : Nat → Nat → Prop} {Q : Nat → Nat → G} {A : Bi.Act G} {D H X Y : Nat → Prop}
+  {a b p q : Nat} [Lift.Numbered G] [Lift.Numbered B] {o : B} (cm : Layers.HasCM (Floor.mul o P Q A))
+  (cover : ∀ (l j : Nat), P l j → H l ∨ D j) (lc : ∀ (t : Bi.T) (j : Nat), A.dom t j → X (A.a t j) → D j)
+  (rc : ∀ (t : Bi.T) (l : Nat), A.ran t l → Y (A.b t l) → H l) (sd : Cell.Sz D a) (sh : Cell.Sz H b) (sx : Cell.Sz X p)
+  (sy : Cell.Sz Y q) : p * q ≤ p * b + q * a
+'Cell.cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+Cell.arith {a b r s k : Nat} : (a + r) * (b + s) ≤ (a + r) * b + (b + s) * a + k ↔ r * s ≤ a * b + k
+'Cell.arith' depends on axioms: [propext, Classical.choice, Quot.sound]
+Cell.necessary {G B : Type} [Lift.Grp G] {P : Nat → Nat → Prop} {Q : Nat → Nat → G} {A : Bi.Act G} {D H : Nat → Prop}
+  {a b L J : Nat} {E : Prop} [Lift.Numbered G] [Lift.Numbered B] {o : B} (t : Cell.Shape P D H L J E) (d : Cell.Sz D a)
+  (h : Cell.Sz H b) (c : Bi.Law P Q A) (ml : Bi.Many A) (mr : Bi.ManyR A) (sync : E → (Bi.Hit A J ↔ Cell.EndHit A L))
+  (cm : Layers.HasCM (Floor.mul o P Q A)) : Cell.Test A D H J E a b
+'Cell.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+Cell.twoBills {G : Type} {U V : Cell.Item G → Prop} {f g : Cell.Item G → Cell.Slot G} (u : Cell.MonoOn U f)
+  (v : Cell.MonoOn V g) (h : ∀ (x y : Cell.Item G), U x → V y → f x ≠ g y) :
+  Cell.MonoOn (fun t => U t ∨ V t) fun t => if U t then f t else g t
+'Cell.twoBills' depends on axioms: [propext, Classical.choice, Quot.sound]
+Cell.sumBills {G : Type} {H D : Nat → Prop} {U V : Cell.Item G → Prop} {f g : Cell.Item G → Cell.Slot G}
+  (u : Cell.MonoOn U f) (v : Cell.MonoOn V g) (h : ∀ (x y : Cell.Item G), U x → V y → f x ≠ g y)
+  (p : ∀ (t : Cell.Item G), U t → Cell.Pay D H t (f t)) (q : ∀ (t : Cell.Item G), V t → Cell.Pay D H t (g t)) :
+  Cell.OneSlot D H fun t => U t ∨ V t
+'Cell.sumBills' depends on axioms: [propext, Classical.choice, Quot.sound]
+Cell.repairs {G : Type} {X Y H D : Nat → Prop} {a b L J k : Nat} {Z : Cell.Item G → Prop} {l r : Cell.Item G → G}
+  [Lift.Grp G] [Lift.Numbered G] {w : G} (d : Cell.Sz D a) (h : Cell.Sz H b) (z : Cell.Pack X Y w k Z l r)
+  (ua : ¬Y L → k ≤ a) (ub : ¬X J → k ≤ b) (core : Cell.OneSlot D H (Cell.DropSet X Y Z)) :
+  Cell.OneSlot D H (Cell.Bills X Y Z L J l r)
+'Cell.repairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+Cell.addr_inj {G : Type} (b : Bool) : Function.Injective (Cell.addr b)
+'Cell.addr_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+Cell.middle_inj {G : Type} : Function.Injective Cell.middle
+'Cell.middle_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+Cell.booked_unique {G : Type} {D : Nat → Prop} {Z W : Cell.Item G → Prop} {F : Cell.Item G → Cell.Slot G}
+  {M : Cell.Item G → Cell.Item G} {b : Bool} (f : Cell.MonoOn W F) (m : Cell.MonoOn Z M) {t s v : Cell.Item G}
+  (x : Cell.Booked b D W F Z M t v) (y : Cell.Booked b D W F Z M s v) : t = s
+'Cell.booked_unique' does not depend on any axioms
+Cell.use_unique {G : Type} {D : Nat → Prop} {Z W : Cell.Item G → Prop} {F : Cell.Item G → Cell.Slot G}
+  {M : Cell.Item G → Cell.Item G} {n : Nat} {b : Bool} {u : Cell.Item G → Bi.T} [Lift.Numbered G] (f : Cell.MonoOn W F)
+  (m : Cell.MonoOn Z M) (i : Function.Injective u) {t s : Cell.Item G} {x : Lift.S G}
+  (r : Cell.Allowed n u b D W F Z M t x) (q : Cell.Allowed n u b D W F Z M s x) : t = s
+'Cell.use_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+Cell.Bank.allow {G : Type} {D : Nat → Prop} {Z W : Cell.Item G → Prop} {F : Cell.Item G → Cell.Slot G}
+  {M : Cell.Item G → Cell.Item G} {n : Nat} {b : Bool} {u : Cell.Item G → Bi.T} [Lift.Numbered G] {t : Cell.Item G}
+  {x : Lift.S G} (h : Cell.Bank n b D W F t x) : Cell.Allowed n u b D W F Z M t x
+'Cell.Bank.allow' does not depend on any axioms
+Cell.realPay {G : Type} {H D : Nat → Prop} {W : Cell.Item G → Prop} {F : Cell.Item G → Cell.Slot G} {n : Nat}
+  [Lift.Numbered G] [Lift.Grp G] {P : Nat → Nat → Prop} {Q : Nat → Nat → G} {A : Bi.Act G} {a h : Nat}
+  (s : Cell.Border P D H a h) (t : Cell.Item G) (d : ∀ (i : Nat), D i → i ≤ n) (e : ∀ (i : Nat), H i → i ≤ n) (w : W t)
+  (f : Cell.Pay D H t (F t)) :
+  ∃ x y, Cell.Bank n false H W F t x ∧ Cell.Bank n true D W F t y ∧ Bi.prod P Q A x y = Cell.middle t
+'Cell.realPay' depends on axioms: [propext, Classical.choice, Quot.sound]
+Cell.payPair {G : Type} {H D : Nat → Prop} {Z W : Cell.Item G → Prop} {F : Cell.Item G → Cell.Slot G} {n : Nat}
+  [Lift.Numbered G] [Lift.Grp G] {P : Nat → Nat → Prop} {Q : Nat → Nat → G} {A : Bi.Act G} {a h : Nat}
+  (s : Cell.Border P D H a h) (t : Cell.Item G) (d : ∀ (i : Nat), D i → i ≤ n) (e : ∀ (i : Nat), H i → i ≤ n)
+  (u v : Cell.Item G → Bi.T) (M N : Cell.Item G → Cell.Item G) (w : W t) (f : Cell.Pay D H t (F t)) :
+  ∃ x y, Cell.Allowed n u false H W F Z M t x ∧ Cell.Allowed n v true D W F Z N t y ∧ Bi.prod P Q A x y = Cell.middle t
+'Cell.payPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+Cell.realizeBoard {G : Type} {I J H D X Y : Nat → Prop} {Z : Cell.Item G → Prop} [Lift.Numbered G] [Lift.Grp G]
+  {P : Nat → Nat → Prop} {Q : Nat → Nat → G} {A : Bi.Act G} {a h l0 j0 k : Nat} {l r : Cell.Item G → G}
+  (s : Cell.Border P D H a h) (c : Bi.Law P Q A) (dx : ∀ (i : Nat), D i → X i) (hy : ∀ (m : Nat), H m → Y m)
+  (ix : ∀ (i : Nat), ¬X i → Bi.Hit A i) (my : ∀ (m : Nat), ¬Y m → Cell.EndHit A m) (dj : ¬D j0) (hl : ¬H l0)
+  (z : Cell.Pack X Y (Q l0 j0) k Z l r) (ex : ∀ (t : Cell.Item G), Z t → P l0 j0)
+  (bills : Cell.OneSlot D H (Cell.Bills X Y Z l0 j0 l r)) (bi : Bi.Bdd I) (bj : Bi.Bdd J) : Bi.RawBox P Q A I J
+'Cell.realizeBoard' depends on axioms: [propext, Classical.choice, Quot.sound]
+Cell.grant {G B : Type} [Lift.Grp G] [Lift.Numbered G] [Lift.Numbered B] {A : Bi.Act G} {P : Nat → Nat → Prop}
+  {Q : Nat → Nat → G} {D H : Nat → Prop} {a b r s L J : Nat} (o : B) (border : Cell.Border P D H a b) (c : Bi.Law P Q A)
+  (dj : ¬D J) (hl : ¬H L) (sx : Cell.Sz (Cell.U A D) r) (sy : Cell.Sz (Cell.V A H) s) {k : Nat} (ok : r * s ≤ a * b + k)
+  (kp : k ≤ a + r) (kq : k ≤ b + s) (ku : Cell.EndHit A L → k ≤ a) (kv : Bi.Hit A J → k ≤ b) (yes : k ≠ 0 → P L J) :
+  Layers.HasCM (Floor.mul o P Q A)
+'Cell.grant' depends on axioms: [propext, Classical.choice, Quot.sound]
+Cell.finiteSuccess {G B : Type} [Lift.Grp G] [Lift.Numbered G] [Lift.Numbered B] {A : Bi.Act G} {P : Nat → Nat → Prop}
+  {Q : Nat → Nat → G} {D H : Nat → Prop} {a b r s L J : Nat} {E : Prop} (o : B) (t : Cell.Shape P D H L J E)
+  (d : Cell.Sz D a) (h : Cell.Sz H b) (da : 0 < a) (hb : 0 < b) (c : Bi.Law P Q A)
+  (sync : E → (Bi.Hit A J ↔ Cell.EndHit A L)) (sx : Cell.Sz (Cell.U A D) r) (sy : Cell.Sz (Cell.V A H) s)
+  (ok : r * s ≤ a * b + Cell.bonus E (Bi.Hit A J) a b (a + r) (b + s)) : Layers.HasCM (Floor.mul o P Q A)
+'Cell.finiteSuccess' depends on axioms: [propext, Classical.choice, Quot.sound]
+Cell.finiteCell {G B : Type} [Lift.Grp G] [Lift.Numbered G] [Lift.Numbered B] {A : Bi.Act G} {P : Nat → Nat → Prop}
+  {Q : Nat → Nat → G} {D H : Nat → Prop} {a b r s L J : Nat} {E : Prop} (o : B) (t : Cell.Shape P D H L J E)
+  (d : Cell.Sz D a) (h : Cell.Sz H b) (da : 0 < a) (hb : 0 < b) (c : Bi.Law P Q A)
+  (sync : E → (Bi.Hit A J ↔ Cell.EndHit A L)) (sx : Cell.Sz (Cell.U A D) r) (sy : Cell.Sz (Cell.V A H) s) :
+  Layers.HasCM (Floor.mul o P Q A) ↔ r * s ≤ a * b + Cell.bonus E (Bi.Hit A J) a b (a + r) (b + s)
+'Cell.finiteCell' depends on axioms: [propext, Classical.choice, Quot.sound]
+Cell.noMissLeft {G B : Type} [Lift.Grp G] [Lift.Numbered G] [Lift.Numbered B] {A : Bi.Act G} {P : Nat → Nat → Prop}
+  {Q : Nat → Nat → G} {D H : Nat → Prop} {a b : Nat} (o : B) (bdr : Cell.Border P D H a b) (c : Bi.Law P Q A)
+  (mr : Bi.ManyR A) (u : ∀ (i : Nat), ¬Cell.U A D i) : Layers.HasCM (Floor.mul o P Q A)
+'Cell.noMissLeft' depends on axioms: [propext, Classical.choice, Quot.sound]
+Cell.noMissRight {G B : Type} [Lift.Grp G] [Lift.Numbered G] [Lift.Numbered B] {A : Bi.Act G} {P : Nat → Nat → Prop}
+  {Q : Nat → Nat → G} {D H : Nat → Prop} {a b : Nat} (o : B) (bdr : Cell.Border P D H a b) (c : Bi.Law P Q A)
+  (ml : Bi.Many A) (v : ∀ (m : Nat), ¬Cell.V A H m) : Layers.HasCM (Floor.mul o P Q A)
+'Cell.noMissRight' depends on axioms: [propext, Classical.choice, Quot.sound]
+Cell.unboundedSizes {X : Nat → Prop} (u : ¬Bi.Bdd X) (n : Nat) : ∃ Y, Cell.Sz Y n ∧ ∀ (i : Nat), Y i → X i
+'Cell.unboundedSizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+Cell.classification {G B : Type} [Lift.Grp G] [Lift.Numbered G] [Lift.Numbered B] {A : Bi.Act G} {P : Nat → Nat → Prop}
+  {Q : Nat → Nat → G} {D H : Nat → Prop} {a b L J : Nat} {E : Prop} (o : B) (t : Cell.Shape P D H L J E)
+  (d : Cell.Sz D a) (h : Cell.Sz H b) (da : 0 < a) (hb : 0 < b) (c : Bi.Law P Q A) (ml : Bi.Many A) (mr : Bi.ManyR A)
+  (sync : E → (Bi.Hit A J ↔ Cell.EndHit A L)) : Layers.HasCM (Floor.mul o P Q A) ↔ Cell.Test A D H J E a b
+'Cell.classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+Cell.syncUniform {G : Type} [Lift.Grp G] {A : Bi.Act G} {P : Nat → Nat → Prop} {Q : Nat → Nat → G} {D H : Nat → Prop}
+  {a b L J : Nat} {E : Prop} (s : Cell.Shape P D H L J E) (d : Cell.Sz D a) (h : Cell.Sz H b) (c : Bi.Law P Q A)
+  (ml : Bi.Many A) (mr : Bi.ManyR A) (u : Bi.UniformL A) (v : Bi.UniformR A) (e : E) : Bi.Hit A J ↔ Cell.EndHit A L
+'Cell.syncUniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+Cell.uniformTight {G : Type} [Lift.Grp G] {A : Bi.Act G} {P : Nat → Nat → Prop} {Q : Nat → Nat → G} (nw : ¬Grid.Wide P)
+  (c : Bi.Law P Q A) (u : Bi.UniformL A) : ¬Bi.Strict P A
+'Cell.uniformTight' depends on axioms: [propext, Classical.choice, Quot.sound]
+Cell.largeRight {G B : Type} [Lift.Grp G] {A : Bi.Act G} {P : Nat → Nat → Prop} {Q : Nat → Nat → G} [Lift.Numbered G]
+  [Lift.Numbered B] {o : B} (h : Grid.Support P) (nw : ¬Grid.Wide P) (c : Bi.Law P Q A) (u : Bi.UniformL A)
+  (cm : Layers.HasCM (Floor.mul o P Q A)) : Bi.ManyR A
+'Cell.largeRight' depends on axioms: [propext, Classical.choice, Quot.sound]
+Cell.largeLeft {G B : Type} [Lift.Grp G] {A : Bi.Act G} {P : Nat → Nat → Prop} {Q : Nat → Nat → G} [Lift.Numbered G]
+  [Lift.Numbered B] {o : B} (h : Grid.Support P) (nw : ¬Grid.Wide P) (c : Bi.Law P Q A) (u : Bi.UniformR A)
+  (cm : Layers.HasCM (Floor.mul o P Q A)) : Bi.Many A
+'Cell.largeLeft' depends on axioms: [propext, Classical.choice, Quot.sound]
+Cell.uniformCell {G B : Type} [Lift.Grp G] {A : Bi.Act G} {P : Nat → Nat → Prop} {Q : Nat → Nat → G} {D H : Nat → Prop}
+  {a b L J : Nat} {E : Prop} [Lift.Numbered G] [Lift.Numbered B] (o : B) (t : Cell.Shape P D H L J E) (d : Cell.Sz D a)
+  (h : Cell.Sz H b) (da : 0 < a) (hb : 0 < b) (c : Bi.Law P Q A) (u : Bi.UniformL A) (v : Bi.UniformR A) :
+  Layers.HasCM (Floor.mul o P Q A) ↔ Bi.Many A ∧ Bi.ManyR A ∧ Cell.Test A D H J E a b
+'Cell.uniformCell' depends on axioms: [propext, Classical.choice, Quot.sound]
+Cell.commonCell {G B : Type} [Lift.Grp G] {A : Bi.Act G} {P : Nat → Nat → Prop} {Q : Nat → Nat → G} {D H : Nat → Prop}
+  {a b L J : Nat} {E : Prop} [Lift.Numbered G] [Lift.Numbered B] (o : B) (t : Cell.Shape P D H L J E) (d : Cell.Sz D a)
+  (h : Cell.Sz H b) (da : 0 < a) (hb : 0 < b) (c : Bi.Law P Q A) (w : Bi.Window.Common A) :
+  Layers.HasCM (Floor.mul o P Q A) ↔ Bi.Many A ∧ Bi.ManyR A ∧ Cell.Test A D H J E a b
+'Cell.commonCell' depends on axioms: [propext, Classical.choice, Quot.sound]
+Cell.cross {G B : Type} [Lift.Grp G] {A : Bi.Act G} {P : Nat → Nat → Prop} {Q : Nat → Nat → G} {D H : Nat → Prop}
+  {a b : Nat} [Lift.Numbered G] [Lift.Numbered B] (o : B) (s : ∀ (l j : Nat), P l j ↔ H l ∨ D j) (d : Cell.Sz D a)
+  (h : Cell.Sz H b) (da : 0 < a) (hb : 0 < b) (c : Bi.Law P Q A) (ml : Bi.Many A) (mr : Bi.ManyR A) :
+  Layers.HasCM (Floor.mul o P Q A) ↔
+    ∀ (X Y : Nat → Prop) (r s : Nat),
+      Cell.Sz X r → Cell.Sz Y s → (∀ (i : Nat), X i → Cell.U A D i) → (∀ (m : Nat), Y m → Cell.V A H m) → r * s ≤ a * b
+'Cell.cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+Cell.sing : Cell.Sz Cell.baseAxis 1
+'Cell.sing' depends on axioms: [propext, Quot.sound]
+Cell.folded {n c : Nat} (hn : 4 ≤ n) (hc : c = 1 ∨ c = 2) (E : Prop) :
+  Bi.Law (Cell.stripped E c) (Bi.unitQ Unit) (Cell.folds n)
+'Cell.folded' depends on axioms: [propext, Classical.choice, Quot.sound]
+Cell.misses {n : Nat} (hn : 4 ≤ n) :
+  Cell.Sz (Cell.U (Cell.folds n) Cell.baseAxis) 1 ∧ Cell.Sz (Cell.V (Cell.folds n) Cell.baseAxis) (n - 2)
+'Cell.misses' depends on axioms: [propext, Classical.choice, Quot.sound]
+Cell.forecast {B : Type} [Lift.Numbered B] (o : B) {n c : Nat} (hn : 4 ≤ n) (hc : c = 1 ∨ c = 2) (E : Prop) :
+  Layers.HasCM (Floor.mul o (Cell.stripped E c) (Bi.unitQ Unit) (Cell.folds n)) ↔
+    n - 2 ≤ 1 + if E then if c = 1 then 1 else 2 else 0
+'Cell.forecast' depends on axioms: [propext, Classical.choice, Quot.sound]
+Cell.originalFlip {B : Type} [Lift.Numbered B] (o : B) :
+  ¬Layers.HasCM (Floor.mul o (Cell.stripped False 1) (Bi.unitQ Unit) (Cell.folds 4)) ∧
+    Layers.HasCM (Floor.mul o (Cell.stripped True 1) (Bi.unitQ Unit) (Cell.folds 4))
+'Cell.originalFlip' depends on axioms: [propext, Classical.choice, Quot.sound]
+Cell.relocatedFlip {B : Type} [Lift.Numbered B] (o : B) :
+  ¬Layers.HasCM (Floor.mul o (Cell.stripped True 1) (Bi.unitQ Unit) (Cell.folds 5)) ∧
+    Layers.HasCM (Floor.mul o (Cell.stripped True 2) (Bi.unitQ Unit) (Cell.folds 5))
+'Cell.relocatedFlip' depends on axioms: [propext, Classical.choice, Quot.sound]
+Cell.footprint {G : Type} [Lift.Grp G] {A : Bi.Act G} {P : Nat → Nat → Prop} {Q : Nat → Nat → G} {D H : Nat → Prop}
+  {a b : Nat} (d : Cell.Patch P D H a b) (c : Bi.Law P Q A) (ux : Bi.Bdd (Cell.U A D)) (vy : Bi.Bdd (Cell.V A H))
+  (u : Bi.UniformL A) (v : Bi.UniformR A) :
+  have I := Cell.First P A D H;
+  have J := Cell.Last P A D H;
+  Bi.Frame P A I J ∧ Cell.Closed P A D H I J ∧ Cell.Seal A D H
+'Cell.footprint' depends on axioms: [propext, Classical.choice, Quot.sound]
+Cell.topSame {G : Type} [Lift.Grp G] {A : Bi.Act G} {P : Nat → Nat → Prop} {Q : Nat → Nat → G} (u : Bi.Window.Common A)
+  (t : Bi.T) (x : Lift.S G) (h : ∃ v, x = Cell.middle v) :
+  Bi.prod P Q A (Bi.useTop t) x = Bi.prod P Q A (Lift.S.top 0 0 0) x ∧
+    Bi.prod P Q A x (Bi.useTop t) = Bi.prod P Q A x (Lift.S.top 0 0 0)
+'Cell.topSame' depends on axioms: [propext, Classical.choice, Quot.sound]
+Cell.splitDeal {G : Type} [Lift.Grp G] {A : Bi.Act G} {P : Nat → Nat → Prop} {Q : Nat → Nat → G} {I J D H : Nat → Prop}
+  (cl : Cell.Closed P A D H I J) (u : Bi.Window.Common A) {t : Cell.Item G} (m : Cell.Area I J t) {x y : Lift.S G}
+  (e : Bi.prod P Q A x y = Cell.middle t) :
+  (∃ w, Cell.Pay D H t w ∧ (if w.fst = true then y else x) = Cell.marked w) ∨
+    Cell.Loose I J H false x ∧ Cell.Loose I J D true y ∨
+      Cell.Loose I J H false x ∧ Cell.Free P Q A false t x ∨ Cell.Loose I J D true y ∧ Cell.Free P Q A true t y
+'Cell.splitDeal' depends on axioms: [propext, Classical.choice, Quot.sound]
+Cell.readDeals {G : Type} [Lift.Grp G] {A : Bi.Act G} {P : Nat → Nat → Prop} {Q : Nat → Nat → G} {I J D H : Nat → Prop}
+  {a b : Nat} [Lift.Numbered G] (cl : Cell.Closed P A D H I J) (u : Bi.Window.Common A) (sd : Cell.Sz D a)
+  (sh : Cell.Sz H b) (raw : Bi.RawBox P Q A I J) : Cell.Certificate P Q A I J D H a b
+'Cell.readDeals' depends on axioms: [propext, Classical.choice, Quot.sound]
+Cell.cannotBank {G : Type} [Lift.Numbered G] {I J H : Nat → Prop} {n : Nat} {flag : Bool}
+  {F : Cell.Item G → Cell.Slot G} {W : Cell.Item G → Prop} {t : Cell.Item G} {x : Lift.S G}
+  (bi : ∀ (i : Nat), I i → i ≤ n) (bj : ∀ (j : Nat), J j → j ≤ n) (p : Cell.Bank n flag H W F t x)
+  (h : Cell.Loose I J H flag x) : False
+'Cell.cannotBank' depends on axioms: [propext, Classical.choice, Quot.sound]
+Cell.claimUnique {G : Type} [Lift.Grp G] [Lift.Numbered G] {A : Bi.Act G} {P : Nat → Nat → Prop} {Q : Nat → Nat → G}
+  {I J H : Nat → Prop} {n : Nat} {flag : Bool} {F : Cell.Item G → Cell.Slot G} {Z W : Cell.Item G → Prop}
+  {M : Cell.Item G → Lift.S G} (bi : ∀ (i : Nat), I i → i ≤ n) (bj : ∀ (j : Nat), J j → j ≤ n) (f : Cell.MonoOn W F)
+  (m : Cell.MonoOn Z M) {t s : Cell.Item G} {x : Lift.S G} (p : Cell.Claim P Q A I J H n flag Z M W F t x)
+  (q : Cell.Claim P Q A I J H n flag Z M W F s x) : t = s
+'Cell.claimUnique' depends on axioms: [propext, Classical.choice, Quot.sound]
+Cell.redeemDeals {G : Type} [Lift.Grp G] [Lift.Numbered G] {A : Bi.Act G} {P : Nat → Nat → Prop} {Q : Nat → Nat → G}
+  {I J D H : Nat → Prop} {a b : Nat} (br : Cell.Border P D H a b) (cl : Cell.Closed P A D H I J)
+  (u : Bi.Window.Common A) (bi : Bi.Bdd I) (bj : Bi.Bdd J) (cert : Cell.Certificate P Q A I J D H a b) :
+  Bi.RawBox P Q A I J
+'Cell.redeemDeals' depends on axioms: [propext, Classical.choice, Quot.sound]
+Cell.patchIff {G B : Type} [Lift.Grp G] [Lift.Numbered G] {A : Bi.Act G} {P : Nat → Nat → Prop} {Q : Nat → Nat → G}
+  {D H : Nat → Prop} {a b : Nat} [Lift.Numbered B] (o : B) (d : Cell.Patch P D H a b) (c : Bi.Law P Q A)
+  (ux : Bi.Bdd (Cell.U A D)) (vy : Bi.Bdd (Cell.V A H)) (u : Bi.Window.Common A) :
+  Layers.HasCM (Floor.mul o P Q A) ↔ Cell.Certificate P Q A (Cell.First P A D H) (Cell.Last P A D H) D H a b
+'Cell.patchIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Cell.patchSeal {G : Type} [Lift.Grp G] {A : Bi.Act G} {P : Nat → Nat → Prop} {Q : Nat → Nat → G} {a b : Nat}
+  {D H : Nat → Prop} (d : Cell.Patch P D H a b) (c : Bi.Law P Q A) (ml : Bi.Many A) (mr : Bi.ManyR A)
+  (u : Bi.UniformL A) (v : Bi.UniformR A) :
+  Cell.Seal A D H ∧ (∀ (i : Nat), Grid.Deep P i → D i) ∧ ∀ (m : Nat), Grid.Rich P m → H m
+'Cell.patchSeal' depends on axioms: [propext, Classical.choice, Quot.sound]
+Cell.infiniteV {G B : Type} [Lift.Grp G] [Lift.Numbered G] [Lift.Numbered B] {A : Bi.Act G} {P : Nat → Nat → Prop}
+  {Q : Nat → Nat → G} {a b : Nat} {D H : Nat → Prop} {o : B} (d : Cell.Patch P D H a b) (c : Bi.Law P Q A)
+  (u : Bi.UniformL A) (v : Bi.UniformR A) (g : ¬Bi.Bdd (Cell.V A H)) (cm : Layers.HasCM (Floor.mul o P Q A)) (i : Nat) :
+  ¬Cell.U A D i
+'Cell.infiniteV' depends on axioms: [propext, Classical.choice, Quot.sound]
+Cell.infiniteU {G B : Type} [Lift.Grp G] [Lift.Numbered G] [Lift.Numbered B] {A : Bi.Act G} {P : Nat → Nat → Prop}
+  {Q : Nat → Nat → G} {a b : Nat} {D H : Nat → Prop} {o : B} (d : Cell.Patch P D H a b) (c : Bi.Law P Q A)
+  (u : Bi.UniformL A) (v : Bi.UniformR A) (g : ¬Bi.Bdd (Cell.U A D)) (cm : Layers.HasCM (Floor.mul o P Q A)) (i : Nat) :
+  ¬Cell.V A H i
+'Cell.infiniteU' depends on axioms: [propext, Classical.choice, Quot.sound]
+Cell.allPatches {G B : Type} [Lift.Grp G] [Lift.Numbered G] [Lift.Numbered B] {A : Bi.Act G} {P : Nat → Nat → Prop}
+  {Q : Nat → Nat → G} {a b : Nat} {D H : Nat → Prop} (o : B) (d : Cell.Patch P D H a b) (c : Bi.Law P Q A)
+  (w : Bi.Window.Common A) : Layers.HasCM (Floor.mul o P Q A) ↔ Cell.CheckPatch P Q A D H a b
+'Cell.allPatches' depends on axioms: [propext, Classical.choice, Quot.sound]
+Cell.result {G B : Type} [Lift.Grp G] [Lift.Numbered G] [Lift.Numbered B] {A : Bi.Act G} {P : Nat → Nat → Prop}
+  {Q : Nat → Nat → G} {a b : Nat} {D H : Nat → Prop} (o : B) (d : Cell.Patch P D H a b) (c : Bi.Law P Q A)
+  (w : Bi.Window.Common A) :
+  (Layers.HasCM (Floor.mul o P Q A) ↔ Cell.CheckPatch P Q A D H a b) ∧
+    ∀ (L J : Nat) (E : Prop),
+      Cell.Shape P D H L J E →
+        ((∃ f, Function.Bijective f ∧ Function.Bijective fun x => Floor.mul o P Q A x (f x)) ↔
+          Bi.Many A ∧ Bi.ManyR A ∧ Cell.Test A D H J E a b)
+'Cell.result' depends on axioms: [propext, Classical.choice, Quot.sound]
+Two.rectDouble {a b p q k x y : Nat} (xp : x ≤ p) (yq : y ≤ q) (da : 0 < a) (hb : 0 < b) (need : x * b + y * a < x * y)
+  (ok : p * q ≤ p * b + q * a + k) (rr : 2 ≤ p - a) (ss : 2 ≤ q - b) :
+  x * y + 2 * (p - x) + 2 * (q - y) ≤ x * b + y * a + k
+'Two.rectDouble' depends on axioms: [propext, Quot.sound]
+Two.costPair {a b p q k x y : Nat} (xp : x ≤ p) (yq : y ≤ q) (da : 0 < a) (hb : 0 < b) (need : x * b + y * a < x * y)
+  (eq : k = p * q - (p * b + q * a)) :
+  ((x * y + if k ≤ p then p - x else 2 * (p - x)) + if k ≤ q then q - y else 2 * (q - y)) ≤ x * b + y * a + k
+'Two.costPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+Two.lost {G : Type} {X : Nat → Prop} {p k n : Nat} [Lift.Numbered G] {Z U : Cell.Item G → Prop} {d : Cell.Item G → Nat}
+  {x : Nat} (line : Two.Lines Z d (k ≤ p)) (su : Cell.Sz U n) (sx : Cell.Sz X (p - x))
+  (inside : ∀ (i : Cell.Item G), U i → Z i ∧ X (d i)) :
+  n ≤ (if k ≤ p then p - x else 2 * (p - x)) * Lift.Numbered.size G
+'Two.lost' depends on axioms: [propext, Classical.choice, Quot.sound]
+Two.doubleHall {G : Type} {X Y D H : Nat → Prop} {a b p q k : Nat} [Lift.Numbered G] {Z : Cell.Item G → Prop}
+  [Lift.Grp G] (sx : Cell.Sz X p) (sy : Cell.Sz Y q) (sd : Cell.Sz D a) (sh : Cell.Sz H b) (da : 0 < a) (hb : 0 < b)
+  (eq : k = p * q - (p * b + q * a)) (sz : Cell.Sz Z (k * Lift.Numbered.size G))
+  (zw : ∀ (t : Cell.Item G), Z t → Cell.Area X Y t) (left : Two.Lines Z (fun t => t.fst.fst) (k ≤ p))
+  (right : Two.Lines Z (fun t => t.fst.snd) (k ≤ q)) : Cell.OneSlot D H (Cell.DropSet X Y Z)
+'Two.doubleHall' depends on axioms: [propext, Classical.choice, Quot.sound]
+Two.arrange {G : Type} {Y D : Nat → Prop} {a : Nat} [Lift.Grp G] [Lift.Numbered G] {L : Cell.Item G → Prop}
+  {d : Cell.Item G → Nat} (h : Two.Limit L d Y a) (sd : Cell.Sz D a) :
+  ∃ f, (∀ (t : Cell.Item G), L t → ¬Y (d t) → D (f t).fst) ∧ Cell.MonoOn (fun t => ¬Y (d t) ∧ L t) fun t => (d t, f t)
+'Two.arrange' depends on axioms: [propext, Classical.choice, Quot.sound]
+Two.singleSubset {G : Type} {D H : Nat → Prop} {Z W : Cell.Item G → Prop} (u : Cell.OneSlot D H W)
+  (sub : ∀ (t : Cell.Item G), Z t → W t) : Cell.OneSlot D H Z
+'Two.singleSubset' does not depend on any axioms
+Two.distribute {G : Type} {X Y D H : Nat → Prop} {a b : Nat} [Lift.Grp G] [Lift.Numbered G] {W L R : Cell.Item G → Prop}
+  (sd : Cell.Sz D a) (sh : Cell.Sz H b) (w : Cell.OneSlot D H W) (iw : ∀ (t : Cell.Item G), W t → Cell.Area X Y t)
+  (l : Two.Limit L (fun t => t.fst.snd) Y a) (r : Two.Limit R (fun t => t.fst.fst) X b) :
+  Cell.OneSlot D H (Two.Total W L R X Y)
+'Two.distribute' depends on axioms: [propext, Classical.choice, Quot.sound]
+Two.rectanglesOf {G : Type} {D H : Nat → Prop} {a b : Nat} [Lift.Numbered G] {W : Cell.Item G → Prop} (sd : Cell.Sz D a)
+  (sh : Cell.Sz H b) (u : Cell.OneSlot D H W) : Cell.Rectangles W a b
+'Two.rectanglesOf' depends on axioms: [propext, Classical.choice, Quot.sound]
+Two.clearTeam {G B : Type} {X Y D H : Nat → Prop} {a b p q : Nat} [Lift.Grp G] [Lift.Numbered G] {A : Bi.Act G}
+  {P : Nat → Nat → Prop} {Q : Nat → Nat → G} [Lift.Numbered B] (o : B) (d : Cell.Patch P D H a b) (c : Bi.Law P Q A)
+  (com : Bi.Window.Common A) (sx : Cell.Sz X p) (sy : Cell.Sz Y q) (dx : ∀ (i : Nat), D i → X i)
+  (hy : ∀ (m : Nat), H m → Y m) (ix : ∀ (i : Nat), ¬X i → Bi.Hit A i) (my : ∀ (m : Nat), ¬Y m → Cell.EndHit A m)
+  (E : Two.Job G → Prop) (z l r : Two.Job G → Cell.Item G) (inj : Cell.MonoOn E z) (li : Cell.MonoOn E l)
+  (ri : Cell.MonoOn E r)
+  (deal :
+    ∀ (t : Two.Job G),
+      E t →
+        Cell.Area (Cell.First P A D H) (Cell.Last P A D H) (z t) ∧
+          Cell.Loose (Cell.First P A D H) (Cell.Last P A D H) H false (Cell.middle (l t)) ∧
+            Cell.Loose (Cell.First P A D H) (Cell.Last P A D H) D true (Cell.middle (r t)) ∧
+              Bi.prod P Q A (Cell.middle (l t)) (Cell.middle (r t)) = Cell.middle (z t))
+  (board : Cell.OneSlot D H (Cell.DropSet X Y (Cell.img E z)))
+  (left : Two.Limit (fun t => Cell.img E l t ∧ ¬Cell.img E z t) (fun t => t.fst.snd) Y a)
+  (right : Two.Limit (fun t => Cell.img E r t ∧ ¬Cell.img E z t) (fun t => t.fst.fst) X b) :
+  Layers.HasCM (Floor.mul o P Q A)
+'Two.clearTeam' depends on axioms: [propext, Classical.choice, Quot.sound]
+Two.domSz (G : Type) [Lift.Numbered G] (n : Nat) : Cell.Sz (Two.domain n) (n * Lift.Numbered.size G)
+'Two.domSz' depends on axioms: [propext, Classical.choice, Quot.sound]
+Two.limits {G : Type} {Y : Nat → Prop} {a n : Nat} [Lift.Numbered G] {f z : Two.Job G → Cell.Item G}
+  {cost : Cell.Item G → Nat} {h : Nat → Nat} (i : Cell.MonoOn (Two.domain n) f)
+  (e : ∀ (t : Two.Job G), cost (f t) = h t.fst)
+  (m :
+    ∀ (j : Nat),
+      ¬Y j →
+        Two.AtMost (Two.Occ h n j) a ∨
+          Two.AtMost (Two.Occ h n j) (a + 1) ∧
+            ∃ V,
+              Cell.Sz V (Lift.Numbered.size G) ∧
+                ∀ (t : Cell.Item G), V t → Cell.img (Two.domain n) f t ∧ Cell.img (Two.domain n) z t ∧ cost t = j) :
+  Two.Limit (fun t => Cell.img (Two.domain n) f t ∧ ¬Cell.img (Two.domain n) z t) cost Y a
+'Two.limits' depends on axioms: [propext, Classical.choice, Quot.sound]
+Two.surj {G : Type} [Lift.Numbered G] {f : G → G} (h : Function.Injective f) : Function.Surjective f
+'Two.surj' depends on axioms: [propext, Classical.choice, Quot.sound]
+Two.thin {G : Type} {k : Nat} {z : Two.Job G → Cell.Item G} {m : Cell.Item G → Nat} {d : Nat} {e : Prop}
+  (i : Cell.MonoOn (Two.domain k) z)
+  (h : ∀ (t w : Nat), t < k → w < k → ∀ (x : G), m (z (t, x)) = m (z (w, x)) → e ∨ (t < d ↔ w < d) → t = w) :
+  Two.Lines (Cell.img (Two.domain k) z) m e
+'Two.thin' depends on axioms: [propext, Classical.choice, Quot.sound]
+Two.deploy {G B : Type} {X Y D H : Nat → Prop} {a b p q k : Nat} [Lift.Grp G] [Lift.Numbered G] {A : Bi.Act G}
+  {P : Nat → Nat → Prop} {Q : Nat → Nat → G} [Lift.Numbered B] (o : B) (h : Cell.Patch P D H a b) (c : Bi.Law P Q A)
+  (com : Bi.Window.Common A) (sx : Cell.Sz X p) (sy : Cell.Sz Y q) (dx : ∀ (i : Nat), D i → X i)
+  (hy : ∀ (m : Nat), H m → Y m) (ix : ∀ (i : Nat), ¬X i → Bi.Hit A i) (my : ∀ (m : Nat), ¬Y m → Cell.EndHit A m)
+  (fx : ∀ (i : Nat), X i → Cell.First P A D H i) (fy : ∀ (i : Nat), Y i → Cell.Last P A D H i)
+  (eq : k = p * q - (p * b + q * a)) {d : Two.Map2} (v : Two.Plan P X Y D H a b p q k d) :
+  Layers.HasCM (Floor.mul o P Q A)
+'Two.deploy' depends on axioms: [propext, Classical.choice, Quot.sound]
+Two.turns {q i j : Nat} (_l : i < q) (_r : j < q) (c : Bool) (e : Two.turn q i c = Two.turn q j c) : i = j
+'Two.turns' depends on axioms: [propext, Quot.sound]
+Two.turnBound {q i : Nat} (l : i < q) (c : Bool) : Two.turn q i c < q
+'Two.turnBound' depends on axioms: [propext, Quot.sound]
+Two.colors {q i : Nat} (t : 2 ≤ q) (_l : i < q) (c e : Bool) (h : Two.turn q i c = Two.turn q i e) : c = e
+'Two.colors' depends on axioms: [propext, Quot.sound]
+Two.gap {q i j : Nat} (l : i < q) (r : j < q) (g : i + 2 ≤ j ∧ j + 2 ≤ i + q ∨ j + 2 ≤ i ∧ i + 2 ≤ j + q) (c e : Bool)
+  (h : Two.turn q i c = Two.turn q j e) : False
+'Two.gap' depends on axioms: [propext, Quot.sound]
+Two.bands {p q k u v : Nat} (two : 2 ≤ p) (pq : p ≤ q) (eq : k = u + v) (uv : v ≤ u) (up : u ≤ p)
+  (big : p < k → 4 ≤ q) : ∃ i j, Two.Bands u k p q i j
+'Two.bands' depends on axioms: [propext, Classical.choice, Quot.sound]
+Two.occ {Y : Nat → Prop} {a p k u v l m j : Nat} (h : Two.Caps Y a p l m u v) (eq : k = u + v) (z : ¬Y j) :
+  Two.AtMost (Two.Occ (Two.pair u l m) k j) a
+'Two.occ' depends on axioms: [propext, Classical.choice, Quot.sound]
+Two.same {Y : Nat → Prop} {a p u v l m t w : Nat} (h : Two.Caps Y a p l m u v)
+  (e : Two.pair u l m t = Two.pair u l m w) : u + v ≤ p ∨ (t < u ↔ w < u)
+'Two.same' depends on axioms: [propext, Classical.choice, Quot.sound]
+Two.flat {X Y D H : Nat → Prop} {a b p q k u v : Nat} {P : Nat → Nat → Prop} {l j m n : Nat} (sx : Cell.Sz X p)
+  (sy : Cell.Sz Y q) (two : 2 ≤ p) (pq : p ≤ q) (big : p < k → 4 ≤ q) (one : Two.Edge P D H l j)
+  (other : Two.Edge P D H m n) (left : Two.Caps Y a p l m u v) (right : Two.Caps X b q j n u v) (eq : k = u + v)
+  (uv : v ≤ u) : ∃ d, Two.Plan P X Y D H a b p q k d
+'Two.flat' depends on axioms: [propext, Classical.choice, Quot.sound]
+Two.hitOcc {Y : Nat → Prop} {a b p k l m j : Nat} (h : Y l) (z : ¬Y j) (e : k = p + b + 1) :
+  Two.AtMost (Two.Occ (Two.edgeAt p k l m) (k + 1) j) (b + 1) ∧
+    (j = m ∨ Two.AtMost (Two.Occ (Two.edgeAt p k l m) (k + 1) j) a)
+'Two.hitOcc' depends on axioms: [propext, Quot.sound]
+Two.outIn {b p q k t w : Nat} {c : Bool} (pq : p < q) (h : t < p) (g : w < p)
+  (z : Two.outer p q b k t c = Two.outer p q b k w c) : t = w
+'Two.outIn' depends on axioms: [propext, Quot.sound]
+Two.outNe {b p q k t : Nat} {c : Bool} (pq : p < q) (hb : 0 < b) (h : t < p)
+  (z : Two.outer p q b k t c = Two.turn q 0 c) : False
+'Two.outNe' depends on axioms: [propext, Quot.sound]
+Two.disjoint {b p q k h : Nat} (g : b + 4 ≤ q) (r : h ≤ b) (c e : Bool)
+  (u : Two.outer p q b k (h + 1) c = Two.turn (b + 1) h e) : False
+'Two.disjoint' depends on axioms: [propext, Quot.sound]
+Two.spare {X Y D H : Nat → Prop} {a b p q k : Nat} {P : Nat → Nat → Prop} {l j m n : Nat} (sx : Cell.Sz X p)
+  (sy : Cell.Sz Y q) (hb : 0 < b) (pq : p < q) (ba : b < a) (ap : a < p) (g : b + 4 ≤ q) (one : Two.Edge P D H l j)
+  (other : Two.Edge P D H m n) (live : ¬Y m) (hot : ¬X n) (miss : Y l) (cold : X j) (eq : k = p + b + 1) :
+  ∃ d, Two.Plan P X Y D H a b p q k d
+'Two.spare' depends on axioms: [propext, Classical.choice, Quot.sound]
+Two.Shape.patch {D H : Nat → Prop} {a b n : Nat} {P : Nat → Nat → Prop} {l j m : Nat} (d : Two.Shape P D H l j m n)
+  (sd : Cell.Sz D a) (sh : Cell.Sz H b) (da : 0 < a) (hb : 0 < b) (left : ∀ (i t : Nat), H i → P i t)
+  (right : ∀ (i t : Nat), D t → P i t) : Cell.Patch P D H a b
+'Two.Shape.patch' depends on axioms: [propext, Classical.choice, Quot.sound]
+Two.Shape.turn {D H : Nat → Prop} {n : Nat} {P : Nat → Nat → Prop} {l j m : Nat} (d : Two.Shape P D H l j m n) :
+  Two.Shape (Compact.Transpose.flip P) H D j l n m
+'Two.Shape.turn' does not depend on any axioms
+Two.Shape.swap {D H : Nat → Prop} {n : Nat} {P : Nat → Nat → Prop} {l j m : Nat} (d : Two.Shape P D H l j m n) :
+  Two.Shape P D H m n l j
+'Two.Shape.swap' does not depend on any axioms
+Two.outsideX {G : Type} {D : Nat → Prop} {A : Bi.Act G} (i : Nat) (u : ¬Two.X0 A D i) : Bi.Hit A i
+'Two.outsideX' depends on axioms: [propext, Classical.choice, Quot.sound]
+Two.outsideY {G : Type} {H : Nat → Prop} {A : Bi.Act G} (m : Nat) (u : ¬Two.Y0 A H m) : Cell.EndHit A m
+'Two.outsideY' depends on axioms: [propext, Classical.choice, Quot.sound]
+Two.uniforms {G : Type} {A : Bi.Act G} (h : Bi.Window.Common A) : Bi.UniformL A ∧ Bi.UniformR A
+'Two.uniforms' depends on axioms: [propext]
+Two.rightFixed {G : Type} [Lift.Grp G] {A : Bi.Act G} {P : Nat → Nat → Prop} {Q : Nat → Nat → G} (c : Bi.Law P Q A)
+  (h : Bi.Window.Common A) (i : Nat) (v : Cell.EndHit A i) (t : Bi.T) : A.ran t i ∧ A.b t i = i
+'Two.rightFixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+Two.leftFixed {G : Type} [Lift.Grp G] {A : Bi.Act G} {P : Nat → Nat → Prop} {Q : Nat → Nat → G} (c : Bi.Law P Q A)
+  (h : Bi.Window.Common A) (i : Nat) (v : Bi.Hit A i) (t : Bi.T) : A.dom t i ∧ A.a t i = i
+'Two.leftFixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+Two.paired {G : Type} {D H : Nat → Prop} {n : Nat} [Lift.Grp G] {A : Bi.Act G} {P : Nat → Nat → Prop}
+  {Q : Nat → Nat → G} {l j m : Nat} (d : Two.Shape P D H l j m n) (c : Bi.Law P Q A) (h : Bi.Window.Common A)
+  (f : Cell.Seal A D H) (u : l ≠ m) (v : j ≠ n) : Two.Y0 A H l ↔ Two.X0 A D j
+'Two.paired' depends on axioms: [propext, Classical.choice, Quot.sound]
+Two.extend {Y H : Nat → Prop} {b q l m : Nat} (sy : Cell.Sz Y q) (sh : Cell.Sz H b) (v : ¬H l) (w : ¬H m) (a p : Nat) :
+  ∃ s t,
+    Cell.Sz (Cell.plus (Cell.plus H l) m) s ∧
+      Cell.Sz (Cell.plus (Cell.plus Y l) m) t ∧ p * s + t * a + q * p = p * b + q * a + Two.sum Y a p l m + t * p
+'Two.extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+Two.boundL {G B : Type} {D H : Nat → Prop} {a b p q n : Nat} [Lift.Grp G] [Lift.Numbered G] {A : Bi.Act G}
+  {P : Nat → Nat → Prop} {Q : Nat → Nat → G} {l j m : Nat} [Lift.Numbered B] {o : B} (d : Two.Shape P D H l j m n)
+  (c : Bi.Law P Q A) (_h : Bi.Window.Common A) (f : Cell.Seal A D H) (sd : Cell.Sz D a) (sh : Cell.Sz H b)
+  (sx : Cell.Sz (Two.X0 A D) p) (sy : Cell.Sz (Two.Y0 A H) q) (cm : Layers.HasCM (Floor.mul o P Q A)) :
+  p * q - (p * b + q * a) ≤ Two.sum (Two.Y0 A H) a p l m
+'Two.boundL' depends on axioms: [propext, Classical.choice, Quot.sound]
+Two.boundR {G B : Type} {D H : Nat → Prop} {a b p q n : Nat} [Lift.Grp G] [Lift.Numbered G] {A : Bi.Act G}
+  {P : Nat → Nat → Prop} {Q : Nat → Nat → G} {l j m : Nat} [Lift.Numbered B] {o : B} (d : Two.Shape P D H l j m n)
+  (c : Bi.Law P Q A) (_h : Bi.Window.Common A) (f : Cell.Seal A D H) (sd : Cell.Sz D a) (sh : Cell.Sz H b)
+  (sx : Cell.Sz (Two.X0 A D) p) (sy : Cell.Sz (Two.Y0 A H) q) (cm : Layers.HasCM (Floor.mul o P Q A)) :
+  p * q - (p * b + q * a) ≤ Two.sum (Two.X0 A D) b q j n
+'Two.boundR' depends on axioms: [propext, Classical.choice, Quot.sound]
+Two.crossBound {G B : Type} {D H : Nat → Prop} {a b p q n : Nat} [Lift.Grp G] [Lift.Numbered G] {A : Bi.Act G}
+  {P : Nat → Nat → Prop} {Q : Nat → Nat → G} {l j m : Nat} [Lift.Numbered B] {o : B} (d : Two.Shape P D H l j m n)
+  (c : Bi.Law P Q A) (_h : Bi.Window.Common A) (f : Cell.Seal A D H) (sd : Cell.Sz D a) (sh : Cell.Sz H b)
+  (sx : Cell.Sz (Two.X0 A D) p) (sy : Cell.Sz (Two.Y0 A H) q) (cm : Layers.HasCM (Floor.mul o P Q A))
+  (live : ¬Two.Y0 A H m) (hot : ¬Two.X0 A D n) (e : l ≠ m) : p * q - (p * b + q * a) ≤ p + b + 1
+'Two.crossBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Two.sumFlip (Y : Nat → Prop) (a p l m : Nat) : Two.sum Y a p l m = Two.sum Y a p m l
+'Two.sumFlip' depends on axioms: [propext, Classical.choice, Quot.sound]
+Two.Test.swap {X Y : Nat → Prop} {a b p q n l j m : Nat} (h : Two.Test X Y a b p q l j m n) :
+  Two.Test X Y a b p q m n l j
+'Two.Test.swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Two.Caps.swap {Y : Nat → Prop} {a p u v l m : Nat} (h : Two.Caps Y a p l m u v) : Two.Caps Y a p m l v u
+'Two.Caps.swap' does not depend on any axioms
+Two.caps {Y : Nat → Prop} {a p u v l m : Nat} (ap : a ≤ p) (u1 : u ≤ Two.weight Y a p l) (v1 : v ≤ Two.weight Y a p m)
+  (w : u + v ≤ Two.sum Y a p l m) : Two.Caps Y a p l m u v
+'Two.caps' depends on axioms: [propext, Classical.choice, Quot.sound]
+Two.ordinary {X Y D H : Nat → Prop} {a b p q k n : Nat} {P : Nat → Nat → Prop} {l j m : Nat} (sx : Cell.Sz X p)
+  (sy : Cell.Sz Y q) (two : 2 ≤ p) (pq : p ≤ q) (big : p < k → 4 ≤ q) (ap : a ≤ p) (bq : b ≤ q)
+  (d : Two.Shape P D H l j m n) (lmax : k ≤ Two.sum Y a p l m) (rmax : k ≤ Two.sum X b q j n)
+  (sumok : k ≤ min (Two.weight Y a p l) (Two.weight X b q j) + min (Two.weight Y a p m) (Two.weight X b q n)) :
+  ∃ d, Two.Plan P X Y D H a b p q k d
+'Two.ordinary' depends on axioms: [propext, Classical.choice, Quot.sound]
+Two.mixed {X Y D H : Nat → Prop} {a b p q k n : Nat} {P : Nat → Nat → Prop} {l j m : Nat} (sx : Cell.Sz X p)
+  (sy : Cell.Sz Y q) (pq : p ≤ q) (ap : a < p) (hb : 0 < b) (d : Two.Shape P D H l j m n) (lmax : k ≤ Two.sum Y a p l m)
+  (rmax : k ≤ Two.sum X b q j n) (miss : Y l) (cold : X j) (live : ¬Y m) (hot : ¬X n) (eq : k = p * q - (p * b + q * a))
+  (large : p + min a b < k) (fee : k ≤ p + b + 1) : ∃ d, Two.Plan P X Y D H a b p q k d
+'Two.mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+Two.create {X Y D H : Nat → Prop} {a b p q k n : Nat} {P : Nat → Nat → Prop} {l j m : Nat} (sx : Cell.Sz X p)
+  (sy : Cell.Sz Y q) (pq : p ≤ q) (da : 0 < a) (hb : 0 < b) (d : Two.Shape P D H l j m n)
+  (eq : k = p * q - (p * b + q * a)) (pos : 0 < k) (pairing : l ≠ m → j ≠ n → (Y l ↔ X j) ∧ (Y m ↔ X n))
+  (test : Two.Test X Y a b p q l j m n) : ∃ d, Two.Plan P X Y D H a b p q k d
+'Two.create' depends on axioms: [propext, Classical.choice, Quot.sound]
+Two.coreSize {G : Type} {D H : Nat → Prop} {a b r s : Nat} {A : Bi.Act G} (d : Cell.Sz D a) (h : Cell.Sz H b)
+  (x : Cell.Sz (Cell.U A D) r) (y : Cell.Sz (Cell.V A H) s) :
+  Cell.Sz (Two.X0 A D) (a + r) ∧ Cell.Sz (Two.Y0 A H) (b + s)
+'Two.coreSize' depends on axioms: [propext, Quot.sound]
+Two.ample {G : Type} {D H : Nat → Prop} {a b r s : Nat} {A : Bi.Act G} (d : Cell.Sz D a) (h : Cell.Sz H b)
+  (x : Cell.Sz (Cell.U A D) r) (y : Cell.Sz (Cell.V A H) s) : Bi.Many A ∧ Bi.ManyR A
+'Two.ample' depends on axioms: [propext, Classical.choice, Quot.sound]
+Two.oriented {G B : Type} {D H : Nat → Prop} {a b r s n : Nat} [Lift.Grp G] [Lift.Numbered G] {A : Bi.Act G}
+  {P : Nat → Nat → Prop} {Q : Nat → Nat → G} [Lift.Numbered B] {l j m : Nat} (o : B) (d : Two.Shape P D H l j m n)
+  (h : Cell.Patch P D H a b) (c : Bi.Law P Q A) (w : Bi.Window.Common A) (x : Cell.Sz (Cell.U A D) r)
+  (y : Cell.Sz (Cell.V A H) s) (pq : a + r ≤ b + s) :
+  Layers.HasCM (Floor.mul o P Q A) ↔ Two.Test (Two.X0 A D) (Two.Y0 A H) a b (a + r) (b + s) l j m n
+'Two.oriented' depends on axioms: [propext, Classical.choice, Quot.sound]
+Two.finite {G B : Type} {D H : Nat → Prop} {a b r s n : Nat} [Lift.Grp G] [Lift.Numbered G] {A : Bi.Act G}
+  {P : Nat → Nat → Prop} {Q : Nat → Nat → G} [Lift.Numbered B] {l j m : Nat} (o : B) (d : Two.Shape P D H l j m n)
+  (h : Cell.Patch P D H a b) (c : Bi.Law P Q A) (w : Bi.Window.Common A) (x : Cell.Sz (Cell.U A D) r)
+  (y : Cell.Sz (Cell.V A H) s) : Layers.HasCM (Floor.mul o P Q A) ↔ Two.Check A D H a b r s l j m n
+'Two.finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+Two.result {G B : Type} {D H : Nat → Prop} {a b n : Nat} [Lift.Grp G] [Lift.Numbered G] {A : Bi.Act G}
+  {P : Nat → Nat → Prop} {Q : Nat → Nat → G} [Lift.Numbered B] {l j m : Nat} (o : B) (d : Two.Shape P D H l j m n)
+  (sd : Cell.Sz D a) (sh : Cell.Sz H b) (da : 0 < a) (hb : 0 < b) (left : ∀ (i t : Nat), H i → P i t)
+  (right : ∀ (i t : Nat), D t → P i t) (c : Bi.Law P Q A) (w : Bi.Window.Common A) :
+  (∃ F, Function.Bijective F ∧ Function.Bijective fun x => Floor.mul o P Q A x (F x)) ↔ Two.Criterion A D H a b l j m n
+'Two.result' depends on axioms: [propext, Classical.choice, Quot.sound]
+Two.compatible {n : Nat} (G : Type) [Lift.Grp G] (a : Nat) (hn : 4 ≤ n) :
+  Bi.Law (Two.mix a) (Bi.unitQ G) (Two.fold G a n)
+'Two.compatible' depends on axioms: [propext, Classical.choice, Quot.sound]
+Two.threshold {B : Type} {a n : Nat} (G : Type) [Lift.Grp G] [Lift.Numbered G] [Lift.Numbered B] (o : B) (ha : 2 ≤ a)
+  (hn : a + 2 ≤ n) : Layers.HasCM (Floor.mul o (Two.mix a) (Bi.unitQ G) (Two.fold G a n)) ↔ n ≤ 2 * a + 5
+'Two.threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+Two.borderline {B : Type} {a : Nat} (G : Type) [Lift.Grp G] [Lift.Numbered G] [Lift.Numbered B] (o : B) (ha : 2 ≤ a) :
+  Layers.HasCM (Floor.mul o (Two.mix a) (Bi.unitQ G) (Two.fold G a (2 * a + 5))) ∧
+    ¬Layers.HasCM (Floor.mul o (Two.mix a) (Bi.unitQ G) (Two.fold G a (2 * a + 6)))
+'Two.borderline' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Layers.HasCM : {S : Type} → (S → S → S) → Prop :=
+fun {S} op => ∃ f, Function.Bijective f ∧ Function.Bijective fun x => op x (f x)
+structure Bi.Act (G : Type) : Type
+number of parameters: 1
+fields:
+  Bi.Act.dom : Bi.T → Nat → Prop
+  Bi.Act.a : Bi.T → Nat → Nat
+  Bi.Act.u : Bi.T → Nat → G
+  Bi.Act.ran : Bi.T → Nat → Prop
+  Bi.Act.b : Bi.T → Nat → Nat
+  Bi.Act.v : Bi.T → Nat → G
+constructor:
+  Bi.Act.mk {G : Type} (dom : Bi.T → Nat → Prop) (a : Bi.T → Nat → Nat) (u : Bi.T → Nat → G) (ran : Bi.T → Nat → Prop)
+    (b : Bi.T → Nat → Nat) (v : Bi.T → Nat → G) : Bi.Act G
+structure Bi.Law {G : Type} [Lift.Grp G] (P : Nat → Nat → Prop) (q : Nat → Nat → G) (A : Bi.Act G) : Prop
+number of parameters: 5
+fields:
+  Bi.Law.ld : ∀ (t s : Bi.T) (j : Nat), A.dom (Bi.mulT t s) j ↔ A.dom s j ∧ A.dom t (A.a s j)
+  Bi.Law.left : ∀ (t s : Bi.T) (j : Nat),
+      A.dom (Bi.mulT t s) j → A.a (Bi.mulT t s) j = A.a t (A.a s j) ∧ A.u (Bi.mulT t s) j = A.u t (A.a s j) * A.u s j
+  Bi.Law.rd : ∀ (t s : Bi.T) (l : Nat), A.ran (Bi.mulT t s) l ↔ A.ran t l ∧ A.ran s (A.b t l)
+  Bi.Law.right : ∀ (t s : Bi.T) (l : Nat),
+      A.ran (Bi.mulT t s) l → A.b (Bi.mulT t s) l = A.b s (A.b t l) ∧ A.v (Bi.mulT t s) l = A.v t l * A.v s (A.b t l)
+  Bi.Law.link : ∀ (t : Bi.T) (l j : Nat), A.dom t j ∧ P l (A.a t j) ↔ A.ran t l ∧ P (A.b t l) j
+  Bi.Law.label : ∀ (t : Bi.T) (l j : Nat), A.dom t j → P l (A.a t j) → q l (A.a t j) * A.u t j = A.v t l * q (A.b t l) j
+constructor:
+  Bi.Law.mk {G : Type} [Lift.Grp G] {P : Nat → Nat → Prop} {q : Nat → Nat → G} {A : Bi.Act G}
+    (ld : ∀ (t s : Bi.T) (j : Nat), A.dom (Bi.mulT t s) j ↔ A.dom s j ∧ A.dom t (A.a s j))
+    (left :
+      ∀ (t s : Bi.T) (j : Nat),
+        A.dom (Bi.mulT t s) j → A.a (Bi.mulT t s) j = A.a t (A.a s j) ∧ A.u (Bi.mulT t s) j = A.u t (A.a s j) * A.u s j)
+    (rd : ∀ (t s : Bi.T) (l : Nat), A.ran (Bi.mulT t s) l ↔ A.ran t l ∧ A.ran s (A.b t l))
+    (right :
+      ∀ (t s : Bi.T) (l : Nat),
+        A.ran (Bi.mulT t s) l → A.b (Bi.mulT t s) l = A.b s (A.b t l) ∧ A.v (Bi.mulT t s) l = A.v t l * A.v s (A.b t l))
+    (link : ∀ (t : Bi.T) (l j : Nat), A.dom t j ∧ P l (A.a t j) ↔ A.ran t l ∧ P (A.b t l) j)
+    (label : ∀ (t : Bi.T) (l j : Nat), A.dom t j → P l (A.a t j) → q l (A.a t j) * A.u t j = A.v t l * q (A.b t l) j) :
+    Bi.Law P q A
+def Bi.Hit : {G : Type} → Bi.Act G → Nat → Prop :=
+fun {G} A i => ∃ t j, A.dom t j ∧ A.a t j = i
+def Bi.MissEnd : {G : Type} → Bi.Act G → Nat → Prop :=
+fun {G} A m => ∀ (t : Bi.T) (l : Nat), A.ran t l → A.b t l ≠ m
+def Bi.Many : {G : Type} → Bi.Act G → Prop :=
+fun {G} A => ∀ (n : Nat), ∃ i, n < i ∧ Bi.Hit A i
+def Bi.ManyR : {G : Type} → Bi.Act G → Prop :=
+fun {G} A => ∀ (n : Nat), ∃ t l, n < A.b t l ∧ A.ran t l
+def Bi.UniformL : {G : Type} → Bi.Act G → Prop :=
+fun {G} A => ∀ (t s : Bi.T) (j : Nat), (A.dom t j ↔ A.dom s j) ∧ (A.dom t j → A.a t j = A.a s j)
+def Bi.UniformR : {G : Type} → Bi.Act G → Prop :=
+fun {G} A => ∀ (t s : Bi.T) (l : Nat), (A.ran t l ↔ A.ran s l) ∧ (A.ran t l → A.b t l = A.b s l)
+def Bi.Window.Common : {G : Type} → Bi.Act G → Prop :=
+fun {G} A =>
+  ∀ (t s : Bi.T), A.dom t = A.dom s ∧ A.a t = A.a s ∧ A.u t = A.u s ∧ A.ran t = A.ran s ∧ A.b t = A.b s ∧ A.v t = A.v s
+def Floor.mul : {G B : Type} →
+  [Lift.Grp G] → B → (Nat → Nat → Prop) → (Nat → Nat → G) → Bi.Act G → Compact.F G B → Compact.F G B → Compact.F G B :=
+fun {G B} [Lift.Grp G] o P q A x x_1 =>
+  match x, x_1 with
+  | Compact.F.bot a, Compact.F.bot j => Compact.F.bot j
+  | Compact.F.top a a_1 a_2, Compact.F.bot j => Compact.F.bot j
+  | Compact.F.mid a a_1 a_2, Compact.F.bot j => Compact.F.bot j
+  | Compact.F.bot a, Compact.F.top a_1 a_2 a_3 => Compact.F.bot o
+  | Compact.F.bot a, Compact.F.mid a_1 a_2 a_3 => Compact.F.bot o
+  | Compact.F.top i a a_1, Compact.F.top a_2 m n => Compact.F.top i m n
+  | Compact.F.top t l n, Compact.F.mid j y m =>
+    if A.dom (t, l, n) j then Compact.F.mid (A.a (t, l, n) j) (A.u (t, l, n) j * y) m else Compact.F.bot o
+  | Compact.F.mid i x l, Compact.F.top t m n =>
+    if A.ran (t, m, n) l then Compact.F.mid i (x * A.v (t, m, n) l) (A.b (t, m, n) l) else Compact.F.bot o
+  | Compact.F.mid i x l, Compact.F.mid j y m => if P l j then Compact.F.mid i (x * q l j * y) m else Compact.F.bot o
+structure Bi.Frame {G : Type} (P : Nat → Nat → Prop) (A : Bi.Act G) (I J : Nat → Prop) : Prop
+number of parameters: 5
+fields:
+  Bi.Frame.cs : Bi.ClosedSide A I
+  Bi.Frame.bj : Bi.Bdd J
+  Bi.Frame.hj : ∀ (m : Nat), ¬J m → ¬Bi.MissEnd A m
+  Bi.Frame.di : ∀ (j : Nat), Grid.Deep P j → I j
+  Bi.Frame.dj : ∀ (l : Nat), Grid.Rich P l → J l
+  Bi.Frame.near : ∀ (l j : Nat), ¬J l → P l j → Grid.Deep P j
+  Bi.Frame.far : ∀ (l j : Nat), ¬I j → P l j → Grid.Rich P l
+  Bi.Frame.rows : ∀ (l : Nat), ∃ j, I j ∧ P l j
+  Bi.Frame.cr : ∀ (m l : Nat),
+      J m →
+        ¬J l →
+          ∀ (t : Bi.T),
+            A.ran t l → A.b t l = m → ∀ (n : Nat), ∃ k, n < k ∧ ∀ (b : Nat), ∃ s, b < Bi.tn s ∧ A.ran s k ∧ A.b s k = m
+constructor:
+  Bi.Frame.mk {G : Type} {P : Nat → Nat → Prop} {A : Bi.Act G} {I J : Nat → Prop} (cs : Bi.ClosedSide A I)
+    (bj : Bi.Bdd J) (hj : ∀ (m : Nat), ¬J m → ¬Bi.MissEnd A m) (di : ∀ (j : Nat), Grid.Deep P j → I j)
+    (dj : ∀ (l : Nat), Grid.Rich P l → J l) (near : ∀ (l j : Nat), ¬J l → P l j → Grid.Deep P j)
+    (far : ∀ (l j : Nat), ¬I j → P l j → Grid.Rich P l) (rows : ∀ (l : Nat), ∃ j, I j ∧ P l j)
+    (cr :
+      ∀ (m l : Nat),
+        J m →
+          ¬J l →
+            ∀ (t : Bi.T),
+              A.ran t l →
+                A.b t l = m → ∀ (n : Nat), ∃ k, n < k ∧ ∀ (b : Nat), ∃ s, b < Bi.tn s ∧ A.ran s k ∧ A.b s k = m) :
+    Bi.Frame P A I J
+def Bi.RawBox : {G : Type} →
+  [Lift.Grp G] → (Nat → Nat → Prop) → (Nat → Nat → G) → Bi.Act G → (Nat → Prop) → (Nat → Prop) → Prop :=
+fun {G} [Lift.Grp G] P q A I J =>
+  ∃ L R,
+    Bi.Window.UniqueOn (fun i m => I i ∧ J m) L ∧
+      Bi.Window.UniqueOn (fun i m => I i ∧ J m) R ∧
+        ∀ (i : Nat) (g : G) (m : Nat), I i → J m → Bi.prod P q A (L i g m) (R i g m) = Lift.S.mid i g m
+def Cell.Sz : {U : Type} → (U → Prop) → Nat → Prop :=
+fun {U} X p => ∃ L, L.Nodup ∧ (∀ (x : U), x ∈ L ↔ X x) ∧ L.length = p
+def Cell.EndHit : {G : Type} → Bi.Act G → Nat → Prop :=
+fun {G} A m => ∃ t l, A.ran t l ∧ A.b t l = m
+def Cell.U : {G : Type} → Bi.Act G → (Nat → Prop) → Nat → Prop :=
+fun {G} A D i => ¬D i ∧ ¬Bi.Hit A i
+def Cell.V : {G : Type} → Bi.Act G → (Nat → Prop) → Nat → Prop :=
+fun {G} A H m => ¬H m ∧ ¬Cell.EndHit A m
+structure Cell.Shape (P : Nat → Nat → Prop) (D H : Nat → Prop) (L J : Nat) (E : Prop) : Prop
+number of parameters: 6
+fields:
+  Cell.Shape.col : ¬D J
+  Cell.Shape.row : ¬H L
+  Cell.Shape.eq : ∀ (l j : Nat), P l j ↔ H l ∨ D j ∨ E ∧ l = L ∧ j = J
+constructor:
+  Cell.Shape.mk {P : Nat → Nat → Prop} {D H : Nat → Prop} {L J : Nat} {E : Prop} (col : ¬D J) (row : ¬H L)
+    (eq : ∀ (l j : Nat), P l j ↔ H l ∨ D j ∨ E ∧ l = L ∧ j = J) : Cell.Shape P D H L J E
+def Cell.bonus : Prop → Prop → Nat → Nat → Nat → Nat → Nat :=
+fun E live a b p q => if E then if live then min a b else min p q else 0
+def Cell.Test : {G : Type} → Bi.Act G → (Nat → Prop) → (Nat → Prop) → Nat → Prop → Nat → Nat → Prop :=
+fun {G} A D H J E a b =>
+  ∀ (X Y : Nat → Prop) (r s : Nat),
+    Cell.Sz X r →
+      Cell.Sz Y s →
+        (∀ (i : Nat), X i → Cell.U A D i) →
+          (∀ (m : Nat), Y m → Cell.V A H m) → r * s ≤ a * b + Cell.bonus E (Bi.Hit A J) a b (a + r) (b + s)
+structure Cell.Pack {G : Type} [Lift.Grp G] [Lift.Numbered G] (X Y : Nat → Prop) (w : G) (k : Nat)
+  (Z : Cell.Item G → Prop) (l r : Cell.Item G → G) : Prop
+number of parameters: 10
+fields:
+  Cell.Pack.size : Cell.Sz Z (k * Lift.Numbered.size G)
+  Cell.Pack.inside : ∀ (t : Cell.Item G), Z t → Cell.Area X Y t
+  Cell.Pack.left : Cell.MonoOn Z fun t => (t.fst.fst, l t)
+  Cell.Pack.right : Cell.MonoOn Z fun t => (t.fst.snd, r t)
+  Cell.Pack.mul : ∀ (t : Cell.Item G), Z t → l t * w * r t = t.snd
+constructor:
+  Cell.Pack.mk {G : Type} [Lift.Grp G] [Lift.Numbered G] {X Y : Nat → Prop} {w : G} {k : Nat} {Z : Cell.Item G → Prop}
+    {l r : Cell.Item G → G} (size : Cell.Sz Z (k * Lift.Numbered.size G))
+    (inside : ∀ (t : Cell.Item G), Z t → Cell.Area X Y t) (left : Cell.MonoOn Z fun t => (t.fst.fst, l t))
+    (right : Cell.MonoOn Z fun t => (t.fst.snd, r t)) (mul : ∀ (t : Cell.Item G), Z t → l t * w * r t = t.snd) :
+    Cell.Pack X Y w k Z l r
+def Cell.Bills : {G : Type} →
+  (Nat → Prop) →
+    (Nat → Prop) → (Cell.Item G → Prop) → Nat → Nat → (Cell.Item G → G) → (Cell.Item G → G) → Cell.Item G → Prop :=
+fun {G} X Y Z L J l r t =>
+  Cell.DropSet X Y Z t ∨
+    ¬Y t.fst.snd ∧ Cell.img Z (Cell.leftUse L l) t ∨ ¬X t.fst.fst ∧ Cell.img Z (Cell.rightUse J r) t
+structure Cell.Patch (P : Nat → Nat → Prop) (D H : Nat → Prop) (a b : Nat) : Prop
+number of parameters: 5
+parents:
+  Cell.Patch.toBorder : Cell.Border P D H a b
+fields:
+  Cell.Border.sd : Cell.Sz D a
+  Cell.Border.sh : Cell.Sz H b
+  Cell.Border.da : 0 < a
+  Cell.Border.hb : 0 < b
+  Cell.Border.left : ∀ (l j : Nat), H l → P l j
+  Cell.Border.right : ∀ (l j : Nat), D j → P l j
+  Cell.Border.nw : ¬Grid.Wide P
+  Cell.Patch.finite : ∃ n, ∀ (l j : Nat), P l j → ¬H l → ¬D j → l ≤ n ∧ j ≤ n
+constructor:
+  Cell.Patch.mk {P : Nat → Nat → Prop} {D H : Nat → Prop} {a b : Nat} (toBorder : Cell.Border P D H a b)
+    (finite : ∃ n, ∀ (l j : Nat), P l j → ¬H l → ¬D j → l ≤ n ∧ j ≤ n) : Cell.Patch P D H a b
+field notation resolution order:
+  Cell.Patch, Cell.Border
+def Cell.First : {G : Type} → (Nat → Nat → Prop) → Bi.Act G → (Nat → Prop) → (Nat → Prop) → Nat → Prop :=
+fun {G} P A D H i => D i ∨ ¬Bi.Hit A i ∨ ∃ l, ¬H l ∧ P l i
+def Cell.Last : {G : Type} → (Nat → Nat → Prop) → Bi.Act G → (Nat → Prop) → (Nat → Prop) → Nat → Prop :=
+fun {G} P A D H m => H m ∨ ¬Cell.EndHit A m ∨ ∃ j, ¬D j ∧ P m j
+def Cell.Loose : {G : Type} → (Nat → Prop) → (Nat → Prop) → (Nat → Prop) → Bool → Lift.S G → Prop :=
+fun {G} I J B b x => ∃ v, Cell.Area I J v ∧ ¬B (Cell.cost b v) ∧ x = Cell.middle v
+def Cell.Free : {G : Type} →
+  [Lift.Grp G] → (Nat → Nat → Prop) → (Nat → Nat → G) → Bi.Act G → Bool → Cell.Item G → Lift.S G → Prop :=
+fun {G} [Lift.Grp G] P Q A b t x =>
+  (if b = true then Bi.prod P Q A (Lift.S.top 0 0 0) x else Bi.prod P Q A x (Lift.S.top 0 0 0)) = Cell.middle t
+def Cell.Solo : {G : Type} →
+  [Lift.Grp G] →
+    (Nat → Nat → Prop) →
+      (Nat → Nat → G) →
+        Bi.Act G →
+          (Nat → Prop) →
+            (Nat → Prop) → (Nat → Prop) → Bool → (Cell.Item G → Prop) → (Cell.Item G → Lift.S G) → Cell.Item G → Prop :=
+fun {G} [Lift.Grp G] P Q A I J B b Z L t => ∃ x, Cell.Loose I J B b x ∧ ¬Cell.img Z L x ∧ Cell.Free P Q A b t x
+def Cell.Hard : {G : Type} →
+  [Lift.Grp G] →
+    (Nat → Nat → Prop) →
+      (Nat → Nat → G) →
+        Bi.Act G →
+          (Nat → Prop) →
+            (Nat → Prop) →
+              (Nat → Prop) →
+                (Nat → Prop) →
+                  (Cell.Item G → Prop) → (Cell.Item G → Lift.S G) → (Cell.Item G → Lift.S G) → Cell.Item G → Prop :=
+fun {G} [Lift.Grp G] P Q A I J D H Z L R t =>
+  Cell.Area I J t ∧ ¬Z t ∧ ¬Cell.Solo P Q A I J H false Z L t ∧ ¬Cell.Solo P Q A I J D true Z R t
+structure Cell.Deals {G : Type} [Lift.Grp G] (P : Nat → Nat → Prop) (Q : Nat → Nat → G) (A : Bi.Act G)
+  (I J D H : Nat → Prop) (Z : Cell.Item G → Prop) (L R : Cell.Item G → Lift.S G) : Prop
+number of parameters: 12
+fields:
+  Cell.Deals.lhs : Cell.MonoOn Z L
+  Cell.Deals.rhs : Cell.MonoOn Z R
+  Cell.Deals.real : ∀ (t : Cell.Item G),
+      Z t →
+        Cell.Area I J t ∧
+          Cell.Loose I J H false (L t) ∧ Cell.Loose I J D true (R t) ∧ Bi.prod P Q A (L t) (R t) = Cell.middle t
+constructor:
+  Cell.Deals.mk {G : Type} [Lift.Grp G] {P : Nat → Nat → Prop} {Q : Nat → Nat → G} {A : Bi.Act G} {I J D H : Nat → Prop}
+    {Z : Cell.Item G → Prop} {L R : Cell.Item G → Lift.S G} (lhs : Cell.MonoOn Z L) (rhs : Cell.MonoOn Z R)
+    (real :
+      ∀ (t : Cell.Item G),
+        Z t →
+          Cell.Area I J t ∧
+            Cell.Loose I J H false (L t) ∧ Cell.Loose I J D true (R t) ∧ Bi.prod P Q A (L t) (R t) = Cell.middle t) :
+    Cell.Deals P Q A I J D H Z L R
+def Cell.Rectangles : {G : Type} → [Lift.Numbered G] → (Cell.Item G → Prop) → Nat → Nat → Prop :=
+fun {G} [Lift.Numbered G] F a b =>
+  ∀ (I J : Nat → Prop) (U : Cell.Item G → Prop) (x y r : Nat),
+    Cell.Sz I x →
+      Cell.Sz J y →
+        Cell.Sz U r → (∀ (t : Cell.Item G), U t → F t ∧ Cell.Area I J t) → r ≤ (x * b + y * a) * Lift.Numbered.size G
+def Cell.Certificate : {G : Type} →
+  [Lift.Grp G] →
+    [Lift.Numbered G] →
+      (Nat → Nat → Prop) →
+        (Nat → Nat → G) → Bi.Act G → (Nat → Prop) → (Nat → Prop) → (Nat → Prop) → (Nat → Prop) → Nat → Nat → Prop :=
+fun {G} [Lift.Grp G] [Lift.Numbered G] P Q A I J D H a b =>
+  ∃ Z L R, Cell.Deals P Q A I J D H Z L R ∧ Cell.Rectangles (Cell.Hard P Q A I J D H Z L R) a b
+def Cell.CheckPatch : {G : Type} →
+  [Lift.Grp G] →
+    [Lift.Numbered G] →
+      (Nat → Nat → Prop) → (Nat → Nat → G) → Bi.Act G → (Nat → Prop) → (Nat → Prop) → Nat → Nat → Prop :=
+fun {G} [Lift.Grp G] [Lift.Numbered G] P Q A D H a b =>
+  Bi.Many A ∧
+    Bi.ManyR A ∧
+      ((∀ (i : Nat), ¬Cell.U A D i) ∨
+        (∀ (m : Nat), ¬Cell.V A H m) ∨
+          Bi.Bdd (Cell.U A D) ∧
+            Bi.Bdd (Cell.V A H) ∧ Cell.Certificate P Q A (Cell.First P A D H) (Cell.Last P A D H) D H a b)
+def Cell.stripped : Prop → Nat → Nat → Nat → Prop :=
+fun E c l j => l = 0 ∨ j = 0 ∨ E ∧ l = c ∧ j = c
+def Cell.folds : Nat → Bi.Act Unit :=
+fun n =>
+  { dom := fun x x_1 => True, a := fun x j => if j = 2 then n else j, u := fun x x_1 => (), ran := fun x x_1 => True,
+    b := fun x l => if 2 ≤ l ∧ l < n then n else l, v := fun x x_1 => () }
+def Two.Lines : {G : Type} → (Cell.Item G → Prop) → (Cell.Item G → Nat) → Prop → Prop :=
+fun {G} Z d light => ∃ f t, ∀ (i j : Cell.Item G), Z i → Z j → d i = d j → f i = f j → light ∨ (t i ↔ t j) → i = j
+def Two.Limit : {G : Type} →
+  [Lift.Numbered G] → (Cell.Item G → Prop) → (Cell.Item G → Nat) → (Nat → Prop) → Nat → Prop :=
+fun {G} [Lift.Numbered G] Z d Y a =>
+  ∀ (j : Nat), ¬Y j → ∃ m, Cell.Sz (fun t => Z t ∧ d t = j) m ∧ m ≤ a * Lift.Numbered.size G
+def Two.Total : {G : Type} →
+  (Cell.Item G → Prop) →
+    (Cell.Item G → Prop) → (Cell.Item G → Prop) → (Nat → Prop) → (Nat → Prop) → Cell.Item G → Prop :=
+fun {G} W L R X Y t => W t ∨ ¬Y t.fst.snd ∧ L t ∨ ¬X t.fst.fst ∧ R t
+structure Two.Map2 : Type
+number of parameters: 0
+fields:
+  Two.Map2.total : Nat
+  Two.Map2.split : Nat
+  Two.Map2.i : Nat → Nat
+  Two.Map2.m : Nat → Bool → Nat
+  Two.Map2.l : Nat → Nat
+  Two.Map2.j : Nat → Nat
+constructor:
+  Two.Map2.mk (total split : Nat) (i : Nat → Nat) (m : Nat → Bool → Nat) (l j : Nat → Nat) : Two.Map2
+structure Two.Plan (P : Nat → Nat → Prop) (X Y D H : Nat → Prop) (a b p q k : Nat) (d : Two.Map2) : Prop
+number of parameters: 11
+fields:
+  Two.Plan.len : k ≤ d.total
+  Two.Plan.src : ∀ (t : Nat), t < d.total → P (d.l t) (d.j t) ∧ ¬H (d.l t) ∧ ¬D (d.j t)
+  Two.Plan.rows : ∀ (t : Nat), t < k → X (d.i t)
+  Two.Plan.ext : ∀ (t : Nat), t < d.total → X (d.i t) ∨ ∃ l, ¬H l ∧ P l (d.i t)
+  Two.Plan.cols : ∀ (t : Nat) (c : Bool), t < d.total → Y (d.m t c)
+  Two.Plan.sep : ∀ (t w : Nat) (c e : Bool),
+      t < d.total → w < d.total → d.i t = d.i w → d.m t c = d.m w e → t = w ∧ c = e
+  Two.Plan.lin : ∀ (t w : Nat), t < d.total → w < d.total → d.i t = d.i w → d.l t = d.l w → t = w
+  Two.Plan.rin : ∀ (t w : Nat) (c : Bool), t < d.total → w < d.total → d.m t c = d.m w c → d.j t = d.j w → t = w
+  Two.Plan.row : ∀ (t w : Nat), t < k → w < k → d.i t = d.i w → k ≤ p ∨ (t < d.split ↔ w < d.split) → t = w
+  Two.Plan.col : ∀ (t w : Nat) (c : Bool),
+      t < k → w < k → d.m t c = d.m w c → k ≤ q ∨ (t < d.split ↔ w < d.split) → t = w
+  Two.Plan.lmax : ∀ (l : Nat), ¬Y l → Two.AtMost (Two.Occ d.l d.total l) a
+  Two.Plan.rmax : ∀ (j : Nat),
+      ¬X j → Two.AtMost (Two.Occ d.j d.total j) b ∨ Two.AtMost (Two.Occ d.j d.total j) (b + 1) ∧ Two.Saved d k j
+constructor:
+  Two.Plan.mk {P : Nat → Nat → Prop} {X Y D H : Nat → Prop} {a b p q k : Nat} {d : Two.Map2} (len : k ≤ d.total)
+    (src : ∀ (t : Nat), t < d.total → P (d.l t) (d.j t) ∧ ¬H (d.l t) ∧ ¬D (d.j t))
+    (rows : ∀ (t : Nat), t < k → X (d.i t)) (ext : ∀ (t : Nat), t < d.total → X (d.i t) ∨ ∃ l, ¬H l ∧ P l (d.i t))
+    (cols : ∀ (t : Nat) (c : Bool), t < d.total → Y (d.m t c))
+    (sep : ∀ (t w : Nat) (c e : Bool), t < d.total → w < d.total → d.i t = d.i w → d.m t c = d.m w e → t = w ∧ c = e)
+    (lin : ∀ (t w : Nat), t < d.total → w < d.total → d.i t = d.i w → d.l t = d.l w → t = w)
+    (rin : ∀ (t w : Nat) (c : Bool), t < d.total → w < d.total → d.m t c = d.m w c → d.j t = d.j w → t = w)
+    (row : ∀ (t w : Nat), t < k → w < k → d.i t = d.i w → k ≤ p ∨ (t < d.split ↔ w < d.split) → t = w)
+    (col : ∀ (t w : Nat) (c : Bool), t < k → w < k → d.m t c = d.m w c → k ≤ q ∨ (t < d.split ↔ w < d.split) → t = w)
+    (lmax : ∀ (l : Nat), ¬Y l → Two.AtMost (Two.Occ d.l d.total l) a)
+    (rmax :
+      ∀ (j : Nat),
+        ¬X j → Two.AtMost (Two.Occ d.j d.total j) b ∨ Two.AtMost (Two.Occ d.j d.total j) (b + 1) ∧ Two.Saved d k j) :
+    Two.Plan P X Y D H a b p q k d
+def Two.Saved : Two.Map2 → Nat → Nat → Prop :=
+fun d k j => k < d.total ∧ d.i k = j ∧ ∀ (c e : Bool), ∃ t, t < d.total ∧ d.j t = j ∧ d.m t e = d.m k c
+def Two.AtMost : (Nat → Prop) → Nat → Prop :=
+fun C a => ∃ f, Cell.Into C (fun i => i < a) f
+def Two.Caps : (Nat → Prop) → Nat → Nat → Nat → Nat → Nat → Nat → Prop :=
+fun Y a p l m u v => u ≤ p ∧ v ≤ p ∧ (l = m → u + v ≤ p) ∧ (¬Y l → u ≤ a) ∧ (¬Y m → v ≤ a) ∧ (l = m → ¬Y l → u + v ≤ a)
+structure Two.Shape (P : Nat → Nat → Prop) (D H : Nat → Prop) (l j m n : Nat) : Prop
+number of parameters: 7
+fields:
+  Two.Shape.one : Two.Edge P D H l j
+  Two.Shape.other : Two.Edge P D H m n
+  Two.Shape.cover : ∀ (t w : Nat), P t w → H t ∨ D w ∨ t = l ∧ w = j ∨ t = m ∧ w = n
+constructor:
+  Two.Shape.mk {P : Nat → Nat → Prop} {D H : Nat → Prop} {l j m n : Nat} (one : Two.Edge P D H l j)
+    (other : Two.Edge P D H m n) (cover : ∀ (t w : Nat), P t w → H t ∨ D w ∨ t = l ∧ w = j ∨ t = m ∧ w = n) :
+    Two.Shape P D H l j m n
+def Two.X0 : {G : Type} → Bi.Act G → (Nat → Prop) → Nat → Prop :=
+fun {G} A D i => D i ∨ Cell.U A D i
+def Two.Y0 : {G : Type} → Bi.Act G → (Nat → Prop) → Nat → Prop :=
+fun {G} A H i => H i ∨ Cell.V A H i
+def Two.weight : (Nat → Prop) → Nat → Nat → Nat → Nat :=
+fun Y a p l => if Y l then p else a
+def Two.sum : (Nat → Prop) → Nat → Nat → Nat → Nat → Nat :=
+fun Y a p l m => if l = m then Two.weight Y a p l else Two.weight Y a p l + Two.weight Y a p m
+def Two.Test : (Nat → Prop) → (Nat → Prop) → Nat → Nat → Nat → Nat → Nat → Nat → Nat → Nat → Prop :=
+fun X Y a b p q l j m n =>
+  have k := p * q - (p * b + q * a);
+  k ≤ Two.sum Y a p l m ∧
+    k ≤ Two.sum X b q j n ∧ (Y l → ¬Y m → ¬X n → k ≤ p + b + 1) ∧ (Y m → ¬Y l → ¬X j → k ≤ p + b + 1)
+def Two.Check : {G : Type} →
+  Bi.Act G → (Nat → Prop) → (Nat → Prop) → Nat → Nat → Nat → Nat → Nat → Nat → Nat → Nat → Prop :=
+fun {G} A D H a b r s l j m n =>
+  if a + r ≤ b + s then Two.Test (Two.X0 A D) (Two.Y0 A H) a b (a + r) (b + s) l j m n
+  else Two.Test (Two.Y0 A H) (Two.X0 A D) b a (b + s) (a + r) j l n m
+def Two.Criterion : {G : Type} → Bi.Act G → (Nat → Prop) → (Nat → Prop) → Nat → Nat → Nat → Nat → Nat → Nat → Prop :=
+fun {G} A D H a b l j m n =>
+  Bi.Many A ∧
+    Bi.ManyR A ∧
+      ((∀ (i : Nat), ¬Cell.U A D i) ∨
+        (∀ (i : Nat), ¬Cell.V A H i) ∨
+          ∃ r s, Cell.Sz (Cell.U A D) r ∧ Cell.Sz (Cell.V A H) s ∧ Two.Check A D H a b r s l j m n)
+def Two.mix : Nat → Nat → Nat → Prop :=
+fun a l j => l = 0 ∨ j < a ∨ l = 2 ∧ j = a + 1 ∨ l = 1 ∧ j = a
+def Two.fold : (G : Type) → [Lift.Grp G] → Nat → Nat → Bi.Act G :=
+fun G [Lift.Grp G] a n =>
+  { dom := fun x x_1 => True, a := fun x j => if j = a + 1 then a + 2 else j, u := fun x x_1 => Lift.Grp.one,
+    ran := fun x x_1 => True, b := fun x l => if 2 ≤ l ∧ l < n then n else l, v := fun x x_1 => Lift.Grp.one }

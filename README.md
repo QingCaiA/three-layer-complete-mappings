@@ -1,3 +1,15 @@
+## [Complete mappings of three-layer semigroups with two extra sandwich entries](TwoCells/README.md)
+
+三层半群夹心矩阵在十字外增加两格时的完全映射判据
+
+The top layer is a rectangular band with countably infinite row and column sets. The middle layer has two natural-number indices and a finite local group. The bottom is a nonempty finite right zero band with a designated fallback element. Assume the compatibility and common-action conditions in the report. For sandwich support consisting of finitely many full rows and columns (at least one of each) and exactly two further cells, we characterize the existence of a bijection F with xF(x) also bijective. The criterion uses the cross widths, infinitude of both action images counting only defined outputs, the sizes of the complements of each axis union its corresponding image, and endpoint weights. It includes a mixed cap when one extra cell hits both images and the other misses both. In a separate example on M₂(F₅), F and XF(X) are bijective with 617 distinct sums. The companion certificate attains 625 distinct sums while keeping F and XF(X) bijective.
+
+Research software and technical report. The verification notes specify the scope of formal proofs, finite checks and written arguments. AI systems assisted with research, drafting and review. This record makes no claim of priority or human peer review.
+
+[Report and source](TwoCells/README.md) · [Previous snapshot](https://github.com/QingCaiA/three-layer-complete-mappings/tree/a706673e462281ed8e3cf934ea06d283f9a2a6b9)
+
+---
+
 ## [Complete mappings of three-layer semigroups with one extra sandwich matrix entry](ExtraCell/README.md)
 
 三层半群十字支撑外增加一个非零格时的完全映射存在判据

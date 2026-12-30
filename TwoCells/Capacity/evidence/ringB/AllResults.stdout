@@ -1,0 +1,7 @@
+'Repair.duplicates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Repair.distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Repair.localAnswer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Improved.achieved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Joint.shortest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Joint.join' depends on axioms: [propext, Quot.sound]
+'Joint.charge' depends on axioms: [propext, Classical.choice, Quot.sound]

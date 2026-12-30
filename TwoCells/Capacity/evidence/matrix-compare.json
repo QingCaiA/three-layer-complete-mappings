@@ -1,0 +1,53 @@
+{
+ "version": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+ "tool": "f59b0c515f65dbf96526279d77fb43152f76bdd77f5fb94f387b75139fafe68c",
+ "nBase": 2765,
+ "declarations": 847,
+ "theorems": 318,
+ "modules": {
+  "R10Core": 166,
+  "FieldInstance": 17,
+  "SumFive": 65,
+  "Joint": 9,
+  "Obstacle": 30,
+  "Repair": 6,
+  "Fork": 32,
+  "Certificate": 415,
+  "Local": 25,
+  "Improved": 65,
+  "AllResults": 17
+ },
+ "probes": [
+  "Joint.shortest",
+  "Joint.transfer",
+  "Joint.join",
+  "Joint.charge",
+  "Joint.three",
+  "Repair.checkSound",
+  "Repair.accepted",
+  "Repair.incidences",
+  "Repair.local_iff",
+  "Repair.altNe",
+  "Repair.sharp",
+  "Repair.duplicates",
+  "Repair.distance",
+  "Repair.localAnswer",
+  "Repair.lower",
+  "Repair.fixed",
+  "Repair.six",
+  "Improved.achieved",
+  "SumFive.achieved"
+ ],
+ "axioms": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "passed": true,
+ "callsPerRound": 14,
+ "minFreeMiB": [
+  7744,
+  4279
+ ],
+ "externalHash": "61b2f722f915c6d60fd0c84da836bf43da753b745b8674dbde2a9bf33c44abee"
+}

@@ -1,0 +1,25 @@
+{
+ "source": "A-R39-R08-R29-20261229-T2-CELL",
+ "sameAsOriginal": 100,
+ "revision": "A-R39-20261229-REV-CELL",
+ "matrix": "A-R10-20261229-POLAR",
+ "matrixFiles": {
+  "mat.h": "17b9d084d9cd4e701128e154cefa2445faa78b3f3ead988842c7fcdf869f5cdc",
+  "direct.c": "081d263fa94edaa5b167a1e0f5038fd0db624c5c298351cc80508dcb08305aad",
+  "witness.json": "e0d8905cd08d53aef19915c37ca12fb274272b861c8890d28f2a6413b41a105d"
+ },
+ "matrixLean": {
+  "R10Core": "72617c2e6fbb4f579acd6e85705becedb59d6507f78c8e1e4e7298f8b3e7d499",
+  "FieldInstance": "8dc4da75d8852838f801c4a9c61360203d1e033a966bac20c0a23fe6f5263343",
+  "SumFive": "4d50b80d0bc774d1ded549d67198bab51cc05f7390cf675f4ba47f764f615dc5"
+ },
+ "revisionNote": "Documentation-only revision directory. All inherited Lean modules are from the original T2-CELL source.",
+ "revisionText": {
+  "README.md": "0fbc2680f18c0b455189718338f6a5f1d1a22de61af81b26edc0f7546f18005c",
+  "\u5355\u7aef\u547d\u4e2d.md": "bfa0dcdec19e81f34f17a45029f8ee7b632e06b8f30493fe88089b318b21208f",
+  "\u6570\u5b66\u8bc1\u660e.md": "b498011cd7b41e23072593ed6ee26395556763e5116fe99478a9e43c73cb52a6",
+  "\u6765\u6e90\u5bf9\u7167.md": "9fb0c07e8479b8fa27e6f049ec1007a2340f4cc1335cdbbde416527b5510089d",
+  "\u6838\u9a8c\u8bf4\u660e.md": "42b90e9b72ed544b8981ec55bcf4da270cad8fc9cb660b79a71eae164f0acab0",
+  "\u7814\u7a76\u7ed3\u8bba.md": "f7fc4890eec63517e47fe144dcff8089f72f16716a31d3abbb9cde1e425b7836"
+ }
+}
