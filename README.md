@@ -1,3 +1,18 @@
+# Complete mappings of layered regular semigroups
+
+The extensions below use a countably infinite rectangular band, a Rees layer over a finite group and a nonempty finite right-zero bottom layer. Each criterion requires the compatibility and action hypotheses in its report.
+
+**分层正则半群的完全映射**　两项扩展采用可数无限矩形带、有限群上的 Rees 中层和非空有限右零底层。各判据都要求报告列出的相容性与作用条件，一般无限正则半群分类仍开放。
+
+| Study · 专题 | Scope · 适用范围 |
+| --- | --- |
+| [Layer structure · 分层结构](#base-results) | Support, partial actions and the fallback rule determine the scope of the base model.<br>基础模型列明支撑、部分作用与零格跌落规则。 |
+| [One extra cell · 十字外一格](ExtraCell/README.md) | The Lean criterion uses capacity inequalities for common partial index actions. The mixed-endpoint extension for varying actions has a written proof only.<br>共同的部分指标作用下，用容量不等式判定存在性，已在 Lean 中形式化。变作用下的混合端点扩展仅有纸笔证明。 |
+| [Two extra cells · 十字外两格](TwoCells/README.md) | Under the common-action assumptions, the support consists of finitely many full rows and columns, at least one of each, plus exactly two cells. The criterion accounts for endpoint weights.<br>在共同作用等前提下，支撑由有限条整行与整列及十字外恰好两格构成，整行整列各至少一条。判据计入端点权重。 |
+
+<details>
+<summary>Study notes and verification · 研究说明与核验范围</summary>
+
 ## [Complete mappings of three-layer semigroups with two extra sandwich entries](TwoCells/README.md)
 
 三层半群夹心矩阵在十字外增加两格时的完全映射判据
@@ -20,9 +35,11 @@ OpenAI Codex generated mathematical arguments, Lean code and documentation. Gemi
 
 [Report and source](ExtraCell/README.md) · [Previous snapshot](https://github.com/QingCaiA/three-layer-complete-mappings/tree/276e821f4a826ff6a09e85467853d91365541e27)
 
----
+</details>
 
-# 分层正则半群的完全映射与底层障碍
+## Base results
+
+**分层正则半群的完全映射与底层障碍**
 
 **Complete mappings of a class of layered regular semigroups**
 
