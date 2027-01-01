@@ -1,4 +1,20 @@
-# [Minimum nonextendible partial complete mappings in three-layer semigroups](PartialAssignments/README.md)
+# Complete mappings of layered regular semigroups
+
+A complete mapping is a bijection F for which x ↦ xF(x) is also bijective. The studies below give existence criteria for three-layer models and determine when a prescribed set of pairs can first prevent extension in a special case. The model uses a countably infinite rectangular band, a Rees layer over a finite group and a nonempty finite right-zero bottom layer. Each result requires the compatibility and action hypotheses in its report.
+
+**分层正则半群的完全映射**　完全映射是使 x ↦ xF(x) 也为双射的双射 F。这里研究三层模型的存在判据，以及特定情形下阻止延拓所需的最少指定配对数。模型由可数无限矩形带、有限群上的 Rees 中层和非空有限右零底层构成。各项结论要求报告列出的相容性与作用条件，一般无限正则半群分类仍开放。
+
+| Study · 专题 | Scope · 适用范围 |
+| --- | --- |
+| [Layer structure · 分层结构](#base-results) | Support, partial actions and the fallback rule determine the scope of the base model.<br>基础模型列明支撑、部分作用与零格跌落规则。 |
+| [One extra cell · 十字外一格](ExtraCell/README.md) | The Lean criterion uses capacity inequalities for common partial index actions. The mixed-endpoint extension for varying actions has a written proof only.<br>共同的部分指标作用下，用容量不等式判定存在性，已在 Lean 中形式化。变作用下的混合端点扩展仅有纸笔证明。 |
+| [Two extra cells · 十字外两格](TwoCells/README.md) | Under the common-action assumptions, the support consists of finitely many full rows and columns, at least one of each, plus exactly two cells. The criterion accounts for endpoint weights.<br>在共同作用等前提下，支撑由有限条整行与整列及十字外恰好两格构成，整行整列各至少一条。判据计入端点权重。 |
+| [Partial assignments · 指定配对的延拓](PartialAssignments/README.md) | With trivial local group, identity actions on both sides, a full columns and b full rows (a, b ≥ 1), the smallest legal assignment that cannot extend has a + b + 1 pairs if the two extra cells share a row or column, and a + b + 2 otherwise. Written proof.<br>局部群平凡且双侧作用恒等时，设有 a 个完整列、b 个完整行，a、b 均为正。十字外两格若共行或共列，最短不可延拓合法预排有 a + b + 1 对，否则为 a + b + 2 对。此项为纸笔证明。 |
+
+<details>
+<summary>Study notes and verification · 研究说明与核验范围</summary>
+
+## [Minimum nonextendible partial complete mappings in three-layer semigroups](PartialAssignments/README.md)
 
 平凡局部群、双侧恒等作用下，确定十字外两格的最短失败预排长度。
 
@@ -7,23 +23,6 @@ With trivial local group and identity actions, a cross of widths a and b plus tw
 Technical report with a written proof. AI systems assisted with research, drafting and review. No claim of priority or human peer review is made.
 
 [Report, source and verification](PartialAssignments/README.md) · [Previous revision](https://github.com/QingCaiA/three-layer-complete-mappings/tree/bbcb9acffbb5055d2e4dbef37a22e17f71decdf6)
-
----
-
-# Complete mappings of layered regular semigroups
-
-The extensions below use a countably infinite rectangular band, a Rees layer over a finite group and a nonempty finite right-zero bottom layer. Each criterion requires the compatibility and action hypotheses in its report.
-
-**分层正则半群的完全映射**　两项扩展采用可数无限矩形带、有限群上的 Rees 中层和非空有限右零底层。各判据都要求报告列出的相容性与作用条件，一般无限正则半群分类仍开放。
-
-| Study · 专题 | Scope · 适用范围 |
-| --- | --- |
-| [Layer structure · 分层结构](#base-results) | Support, partial actions and the fallback rule determine the scope of the base model.<br>基础模型列明支撑、部分作用与零格跌落规则。 |
-| [One extra cell · 十字外一格](ExtraCell/README.md) | The Lean criterion uses capacity inequalities for common partial index actions. The mixed-endpoint extension for varying actions has a written proof only.<br>共同的部分指标作用下，用容量不等式判定存在性，已在 Lean 中形式化。变作用下的混合端点扩展仅有纸笔证明。 |
-| [Two extra cells · 十字外两格](TwoCells/README.md) | Under the common-action assumptions, the support consists of finitely many full rows and columns, at least one of each, plus exactly two cells. The criterion accounts for endpoint weights.<br>在共同作用等前提下，支撑由有限条整行与整列及十字外恰好两格构成，整行整列各至少一条。判据计入端点权重。 |
-
-<details>
-<summary>Study notes and verification · 研究说明与核验范围</summary>
 
 ## [Complete mappings of three-layer semigroups with two extra sandwich entries](TwoCells/README.md)
 
