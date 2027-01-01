@@ -1,3 +1,15 @@
+# [Minimum nonextendible partial complete mappings in three-layer semigroups](PartialAssignments/README.md)
+
+平凡局部群、双侧恒等作用下，确定十字外两格的最短失败预排长度。
+
+With trivial local group and identity actions, a cross of widths a and b plus two off-cross entries has minimum nonextendible seed size a+b+1 for a shared endpoint and a+b+2 otherwise.
+
+Technical report with a written proof. AI systems assisted with research, drafting and review. No claim of priority or human peer review is made.
+
+[Report, source and verification](PartialAssignments/README.md) · [Previous revision](https://github.com/QingCaiA/three-layer-complete-mappings/tree/bbcb9acffbb5055d2e4dbef37a22e17f71decdf6)
+
+---
+
 # Complete mappings of layered regular semigroups
 
 The extensions below use a countably infinite rectangular band, a Rees layer over a finite group and a nonempty finite right-zero bottom layer. Each criterion requires the compatibility and action hypotheses in its report.
